@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:30:41+00:00",
+  "generated_at": "2026-11-28T20:10:07+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -50,13 +50,13 @@
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
   "player_feature_rows": 674,
   "team_feature_rows": 20,
-  "raw_fixture_history_rows": 7236,
+  "raw_fixture_history_rows": 7910,
   "completed_fixture_history_rows": 7236,
   "fixture_projection_rows": 4044,
   "player_horizon_rows": 674,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 54952,
-  "active_external_context_signal_rows": 3472,
+  "active_external_context_signal_rows": 2888,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -176,6 +176,14 @@
       "expected_points_next_1": 4.355
     },
     {
+      "player_id": 426,
+      "web_name": "B.Fernandes",
+      "team_name": "Man Utd",
+      "position": "Midfielder",
+      "price": 11.6,
+      "expected_points_next_1": 4.327
+    },
+    {
       "player_id": 400,
       "web_name": "Doku",
       "team_name": "Man City",
@@ -214,14 +222,6 @@
       "position": "Midfielder",
       "price": 9.7,
       "expected_points_next_1": 4.215
-    },
-    {
-      "player_id": 566,
-      "web_name": "Silva",
-      "team_name": "Bournemouth",
-      "position": "Defender",
-      "price": 5.1,
-      "expected_points_next_1": 4.193
     }
   ],
   "top_next_three_gameweeks": [
@@ -280,6 +280,14 @@
       "position": "Midfielder",
       "price": 5.7,
       "expected_points_next_3": 13.687
+    },
+    {
+      "player_id": 426,
+      "web_name": "B.Fernandes",
+      "team_name": "Man Utd",
+      "position": "Midfielder",
+      "price": 11.6,
+      "expected_points_next_3": 13.637
     },
     {
       "player_id": 346,
@@ -376,14 +384,6 @@
       "position": "Midfielder",
       "price": 6.7,
       "expected_points_next_3": 12.355
-    },
-    {
-      "player_id": 480,
-      "web_name": "Gibbs-White",
-      "team_name": "Nott'm Forest",
-      "position": "Midfielder",
-      "price": 7.8,
-      "expected_points_next_3": 12.333
     }
   ],
   "component_top_next_gameweek": [
@@ -540,12 +540,12 @@
       "component_expected_points_next_1": 3.517
     },
     {
-      "player_id": 627,
-      "web_name": "Barcola",
-      "team_name": "Liverpool",
+      "player_id": 426,
+      "web_name": "B.Fernandes",
+      "team_name": "Man Utd",
       "position": "Midfielder",
-      "price": 8.1,
-      "component_expected_points_next_1": 3.483
+      "price": 11.6,
+      "component_expected_points_next_1": 3.515
     }
   ],
   "component_top_next_three_gameweeks": [
@@ -596,6 +596,14 @@
       "position": "Midfielder",
       "price": 7.8,
       "component_expected_points_next_3": 11.81
+    },
+    {
+      "player_id": 426,
+      "web_name": "B.Fernandes",
+      "team_name": "Man Utd",
+      "position": "Midfielder",
+      "price": 11.6,
+      "component_expected_points_next_3": 11.677
     },
     {
       "player_id": 124,
@@ -700,14 +708,6 @@
       "position": "Defender",
       "price": 6.4,
       "component_expected_points_next_3": 10.383
-    },
-    {
-      "player_id": 53,
-      "web_name": "Manzambi",
-      "team_name": "Aston Villa",
-      "position": "Midfielder",
-      "price": 6.2,
-      "component_expected_points_next_3": 10.343
     }
   ],
   "prediction_snapshot_created": null,
