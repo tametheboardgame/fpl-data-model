@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:00:06+00:00",
+  "generated_at": "2026-11-29T20:35:54+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -48,15 +48,15 @@
   },
   "simulations_per_player_fixture": 600,
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
-  "player_feature_rows": 674,
+  "player_feature_rows": 675,
   "team_feature_rows": 20,
   "raw_fixture_history_rows": 7910,
   "completed_fixture_history_rows": 7236,
-  "fixture_projection_rows": 4044,
-  "player_horizon_rows": 674,
+  "fixture_projection_rows": 4050,
+  "player_horizon_rows": 675,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 55208,
-  "active_external_context_signal_rows": 2840,
+  "active_external_context_signal_rows": 1256,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -144,14 +144,6 @@
       "expected_points_next_1": 4.59
     },
     {
-      "player_id": 542,
-      "web_name": "E.Le F\u00e9e",
-      "team_name": "Sunderland",
-      "position": "Midfielder",
-      "price": 5.7,
-      "expected_points_next_1": 4.512
-    },
-    {
       "player_id": 480,
       "web_name": "Gibbs-White",
       "team_name": "Nott'm Forest",
@@ -206,6 +198,14 @@
       "position": "Forward",
       "price": 7.3,
       "expected_points_next_1": 4.237
+    },
+    {
+      "player_id": 449,
+      "web_name": "Hall",
+      "team_name": "Newcastle",
+      "position": "Defender",
+      "price": 5.1,
+      "expected_points_next_1": 4.23
     },
     {
       "player_id": 183,
@@ -274,14 +274,6 @@
       "expected_points_next_3": 13.792
     },
     {
-      "player_id": 542,
-      "web_name": "E.Le F\u00e9e",
-      "team_name": "Sunderland",
-      "position": "Midfielder",
-      "price": 5.7,
-      "expected_points_next_3": 13.687
-    },
-    {
       "player_id": 426,
       "web_name": "B.Fernandes",
       "team_name": "Man Utd",
@@ -338,6 +330,14 @@
       "expected_points_next_3": 13.135
     },
     {
+      "player_id": 449,
+      "web_name": "Hall",
+      "team_name": "Newcastle",
+      "position": "Defender",
+      "price": 5.1,
+      "expected_points_next_3": 13.047
+    },
+    {
       "player_id": 566,
       "web_name": "Silva",
       "team_name": "Bournemouth",
@@ -370,20 +370,20 @@
       "expected_points_next_3": 12.522
     },
     {
-      "player_id": 504,
-      "web_name": "Vuskovic",
-      "team_name": "Brighton",
-      "position": "Defender",
-      "price": 5.4,
-      "expected_points_next_3": 12.448
-    },
-    {
       "player_id": 15,
       "web_name": "\u00d8degaard",
       "team_name": "Arsenal",
       "position": "Midfielder",
       "price": 6.7,
       "expected_points_next_3": 12.355
+    },
+    {
+      "player_id": 480,
+      "web_name": "Gibbs-White",
+      "team_name": "Nott'm Forest",
+      "position": "Midfielder",
+      "price": 7.8,
+      "expected_points_next_3": 12.333
     }
   ],
   "component_top_next_gameweek": [
@@ -638,14 +638,6 @@
       "component_expected_points_next_3": 11.375
     },
     {
-      "player_id": 542,
-      "web_name": "E.Le F\u00e9e",
-      "team_name": "Sunderland",
-      "position": "Midfielder",
-      "price": 5.7,
-      "component_expected_points_next_3": 11.345
-    },
-    {
       "player_id": 566,
       "web_name": "Silva",
       "team_name": "Bournemouth",
@@ -678,12 +670,12 @@
       "component_expected_points_next_3": 10.838
     },
     {
-      "player_id": 504,
-      "web_name": "Vuskovic",
-      "team_name": "Brighton",
+      "player_id": 449,
+      "web_name": "Hall",
+      "team_name": "Newcastle",
       "position": "Defender",
-      "price": 5.4,
-      "component_expected_points_next_3": 10.607
+      "price": 5.1,
+      "component_expected_points_next_3": 10.565
     },
     {
       "player_id": 579,
@@ -708,6 +700,14 @@
       "position": "Defender",
       "price": 6.4,
       "component_expected_points_next_3": 10.383
+    },
+    {
+      "player_id": 53,
+      "web_name": "Manzambi",
+      "team_name": "Aston Villa",
+      "position": "Midfielder",
+      "price": 6.2,
+      "component_expected_points_next_3": 10.343
     }
   ],
   "prediction_snapshot_created": null,

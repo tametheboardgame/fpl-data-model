@@ -1,9 +1,9 @@
 # FPL Gameweek 13 Deadline Report
 
 Status: ready
-Generated: 2026-11-29T08:00:06+00:00
+Generated: 2026-11-29T20:35:54+00:00
 UK deadline: 2026-12-01T18:30:00+00:00
-Hours remaining: 58.498
+Hours remaining: 45.902
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.421 xPts)
+- Verbruggen (Brighton, 3.344 xPts)
 - Van Hecke (Spurs, 5.312 xPts)
-- Hill (Bournemouth, 4.892 xPts)
-- Konsa (Arsenal, 4.124 xPts)
-- Tavernier (Bournemouth, 4.778 xPts)
-- Mbeumo (Man Utd, 4.446 xPts)
-- Haaland (Man City, 6.55 xPts)
-- Barry (Everton, 4.576 xPts)
-- Calvert-Lewin (Leeds, 4.113 xPts)
-- Groß (Brighton, 4.075 xPts)
-- Schade (Brentford, 2.748 xPts)
+- Hill (Bournemouth, 4.917 xPts)
+- Konsa (Arsenal, 4.161 xPts)
+- Tavernier (Bournemouth, 4.852 xPts)
+- Mbeumo (Man Utd, 4.324 xPts)
+- Haaland (Man City, 6.45 xPts)
+- Barry (Everton, 4.592 xPts)
+- Calvert-Lewin (Leeds, 4.128 xPts)
+- Groß (Brighton, 4.057 xPts)
+- Schade (Brentford, 2.791 xPts)
 
-Captain: Haaland (6.55 mean xPts; strategic score 7.7285)
-Vice-captain: Tavernier (4.778 mean xPts; strategic score 5.3025)
+Captain: Haaland (6.45 mean xPts; strategic score 7.6201)
+Vice-captain: Tavernier (4.852 mean xPts; strategic score 5.3832)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Guéhi (2.564 xPts)
-2. Slater (2.537 xPts)
-3. Thomas (2.52 xPts)
-4. Steele (0.011 xPts)
+1. Thomas (2.605 xPts)
+2. Slater (2.563 xPts)
+3. Guéhi (2.539 xPts)
+4. Steele (0.007 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -47,12 +47,13 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Bench order changed
+- Chip recommendation changed
 
 ## Warnings
 
 - [LOW] The starting XI contains negatively correlated opposing players: Hill / Groß, Verbruggen / Tavernier, Konsa / Schade. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 51984 external-context signals have expired and are excluded.
+- [LOW] 53952 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
