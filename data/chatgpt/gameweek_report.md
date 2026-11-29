@@ -1,9 +1,9 @@
 # FPL Gameweek 13 Deadline Report
 
 Status: ready
-Generated: 2026-11-29T07:32:17+00:00
+Generated: 2026-11-29T08:00:06+00:00
 UK deadline: 2026-12-01T18:30:00+00:00
-Hours remaining: 58.962
+Hours remaining: 58.498
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.359 xPts)
+- Verbruggen (Brighton, 3.421 xPts)
 - Van Hecke (Spurs, 5.312 xPts)
-- Hill (Bournemouth, 4.912 xPts)
-- Konsa (Arsenal, 4.067 xPts)
-- Tavernier (Bournemouth, 4.839 xPts)
-- Mbeumo (Man Utd, 4.347 xPts)
-- Haaland (Man City, 6.499 xPts)
-- Barry (Everton, 4.591 xPts)
-- Calvert-Lewin (Leeds, 4.114 xPts)
-- Groß (Brighton, 4.06 xPts)
-- Schade (Brentford, 2.78 xPts)
+- Hill (Bournemouth, 4.892 xPts)
+- Konsa (Arsenal, 4.124 xPts)
+- Tavernier (Bournemouth, 4.778 xPts)
+- Mbeumo (Man Utd, 4.446 xPts)
+- Haaland (Man City, 6.55 xPts)
+- Barry (Everton, 4.576 xPts)
+- Calvert-Lewin (Leeds, 4.113 xPts)
+- Groß (Brighton, 4.075 xPts)
+- Schade (Brentford, 2.748 xPts)
 
-Captain: Haaland (6.499 mean xPts; strategic score 7.6732)
-Vice-captain: Tavernier (4.839 mean xPts; strategic score 5.3691)
+Captain: Haaland (6.55 mean xPts; strategic score 7.7285)
+Vice-captain: Tavernier (4.778 mean xPts; strategic score 5.3025)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Thomas (2.597 xPts)
-2. Slater (2.56 xPts)
-3. Guéhi (2.558 xPts)
-4. Steele (0.008 xPts)
+1. Guéhi (2.564 xPts)
+2. Slater (2.537 xPts)
+3. Thomas (2.52 xPts)
+4. Steele (0.011 xPts)
 
 ## Blank/Double Gameweek monitor
 
