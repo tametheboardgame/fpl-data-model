@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T20:08:44+00:00",
+  "generated_at": "2026-11-29T07:31:23+00:00",
   "season": "2026/27",
   "current_gameweek": 12,
   "next_gameweek": 13,
-  "total_managers": 11343357,
+  "total_managers": 11344523,
   "team": {
     "team_id": 39395,
     "available": true,
     "team_name": "Let's get Herr Cutts",
     "overall_points": 646,
-    "overall_rank": 2905483
+    "overall_rank": 2908049
   },
   "top_total_points": [
     {
@@ -109,6 +109,14 @@
       "total_points": 63
     },
     {
+      "player_id": 87,
+      "web_name": "Ajer",
+      "team_name": "Brentford",
+      "position": "Defender",
+      "price": 4.5,
+      "total_points": 62
+    },
+    {
       "player_id": 1,
       "web_name": "Raya",
       "team_name": "Arsenal",
@@ -123,17 +131,17 @@
       "position": "Defender",
       "price": 4.6,
       "total_points": 61
-    },
+    }
+  ],
+  "top_form": [
     {
       "player_id": 87,
       "web_name": "Ajer",
       "team_name": "Brentford",
       "position": "Defender",
       "price": 4.5,
-      "total_points": 60
-    }
-  ],
-  "top_form": [
+      "form": "7.5"
+    },
     {
       "player_id": 366,
       "web_name": "Wirtz",
@@ -151,14 +159,6 @@
       "form": "7.0"
     },
     {
-      "player_id": 87,
-      "web_name": "Ajer",
-      "team_name": "Brentford",
-      "position": "Defender",
-      "price": 4.5,
-      "form": "7.0"
-    },
-    {
       "player_id": 249,
       "web_name": "Barry",
       "team_name": "Everton",
@@ -173,14 +173,6 @@
       "position": "Forward",
       "price": 5.5,
       "form": "6.8"
-    },
-    {
-      "player_id": 85,
-      "web_name": "Van den Berg",
-      "team_name": "Brentford",
-      "position": "Defender",
-      "price": 4.9,
-      "form": "6.5"
     },
     {
       "player_id": 112,
@@ -212,6 +204,14 @@
       "team_name": "Bournemouth",
       "position": "Forward",
       "price": 6.6,
+      "form": "6.0"
+    },
+    {
+      "player_id": 85,
+      "web_name": "Van den Berg",
+      "team_name": "Brentford",
+      "position": "Defender",
+      "price": 4.9,
       "form": "6.0"
     },
     {
@@ -262,7 +262,7 @@
       "team_name": "Liverpool",
       "position": "Midfielder",
       "price": 7.6,
-      "transfers_in_event": 90049
+      "transfers_in_event": 104622
     },
     {
       "player_id": 480,
@@ -270,7 +270,7 @@
       "team_name": "Nott'm Forest",
       "position": "Midfielder",
       "price": 7.8,
-      "transfers_in_event": 47012
+      "transfers_in_event": 54560
     },
     {
       "player_id": 379,
@@ -278,7 +278,7 @@
       "team_name": "Liverpool",
       "position": "Forward",
       "price": 9.4,
-      "transfers_in_event": 23481
+      "transfers_in_event": 29191
     },
     {
       "player_id": 112,
@@ -286,7 +286,7 @@
       "team_name": "Spurs",
       "position": "Defender",
       "price": 5.2,
-      "transfers_in_event": 21374
+      "transfers_in_event": 24727
     },
     {
       "player_id": 79,
@@ -294,7 +294,7 @@
       "team_name": "Bournemouth",
       "position": "Forward",
       "price": 6.6,
-      "transfers_in_event": 19799
+      "transfers_in_event": 24212
     },
     {
       "player_id": 68,
@@ -302,7 +302,7 @@
       "team_name": "Bournemouth",
       "position": "Midfielder",
       "price": 6.8,
-      "transfers_in_event": 16801
+      "transfers_in_event": 20024
     },
     {
       "player_id": 166,
@@ -310,39 +310,7 @@
       "team_name": "Aston Villa",
       "position": "Forward",
       "price": 7.3,
-      "transfers_in_event": 12602
-    },
-    {
-      "player_id": 115,
-      "web_name": "De Cuyper",
-      "team_name": "Brighton",
-      "position": "Defender",
-      "price": 5.6,
-      "transfers_in_event": 10887
-    },
-    {
-      "player_id": 170,
-      "web_name": "Emegha",
-      "team_name": "Chelsea",
-      "position": "Forward",
-      "price": 4.9,
-      "transfers_in_event": 10766
-    },
-    {
-      "player_id": 368,
-      "web_name": "Szoboszlai",
-      "team_name": "Liverpool",
-      "position": "Midfielder",
-      "price": 6.7,
-      "transfers_in_event": 10678
-    },
-    {
-      "player_id": 504,
-      "web_name": "Vuskovic",
-      "team_name": "Brighton",
-      "position": "Defender",
-      "price": 5.4,
-      "transfers_in_event": 10170
+      "transfers_in_event": 14683
     },
     {
       "player_id": 346,
@@ -350,7 +318,47 @@
       "team_name": "Leeds",
       "position": "Forward",
       "price": 6.1,
-      "transfers_in_event": 10056
+      "transfers_in_event": 13451
+    },
+    {
+      "player_id": 115,
+      "web_name": "De Cuyper",
+      "team_name": "Brighton",
+      "position": "Defender",
+      "price": 5.6,
+      "transfers_in_event": 13244
+    },
+    {
+      "player_id": 368,
+      "web_name": "Szoboszlai",
+      "team_name": "Liverpool",
+      "position": "Midfielder",
+      "price": 6.8,
+      "transfers_in_event": 12908
+    },
+    {
+      "player_id": 334,
+      "web_name": "Muharemović",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 5.2,
+      "transfers_in_event": 12830
+    },
+    {
+      "player_id": 170,
+      "web_name": "Emegha",
+      "team_name": "Chelsea",
+      "position": "Forward",
+      "price": 4.9,
+      "transfers_in_event": 12746
+    },
+    {
+      "player_id": 504,
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "Defender",
+      "price": 5.4,
+      "transfers_in_event": 12439
     },
     {
       "player_id": 4,
@@ -358,7 +366,7 @@
       "team_name": "Arsenal",
       "position": "Defender",
       "price": 8.1,
-      "transfers_in_event": 9894
+      "transfers_in_event": 11934
     },
     {
       "player_id": 60,
@@ -366,15 +374,7 @@
       "team_name": "Bournemouth",
       "position": "Defender",
       "price": 5.7,
-      "transfers_in_event": 9065
-    },
-    {
-      "player_id": 124,
-      "web_name": "Groß",
-      "team_name": "Brighton",
-      "position": "Midfielder",
-      "price": 6.4,
-      "transfers_in_event": 8932
+      "transfers_in_event": 10769
     }
   ]
 }
