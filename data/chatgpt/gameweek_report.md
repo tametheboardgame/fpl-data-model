@@ -1,9 +1,9 @@
 # FPL Gameweek 13 Deadline Report
 
 Status: ready
-Generated: 2026-11-28T20:38:27+00:00
+Generated: 2026-11-29T07:32:17+00:00
 UK deadline: 2026-12-01T18:30:00+00:00
-Hours remaining: 69.859
+Hours remaining: 58.962
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.431 xPts)
+- Verbruggen (Brighton, 3.359 xPts)
 - Van Hecke (Spurs, 5.312 xPts)
-- Hill (Bournemouth, 4.889 xPts)
-- Konsa (Arsenal, 4.144 xPts)
-- Tavernier (Bournemouth, 4.769 xPts)
-- Mbeumo (Man Utd, 4.461 xPts)
-- Haaland (Man City, 6.608 xPts)
-- Barry (Everton, 4.577 xPts)
-- Calvert-Lewin (Leeds, 4.093 xPts)
-- Groß (Brighton, 4.077 xPts)
-- Schade (Brentford, 2.739 xPts)
+- Hill (Bournemouth, 4.912 xPts)
+- Konsa (Arsenal, 4.067 xPts)
+- Tavernier (Bournemouth, 4.839 xPts)
+- Mbeumo (Man Utd, 4.347 xPts)
+- Haaland (Man City, 6.499 xPts)
+- Barry (Everton, 4.591 xPts)
+- Calvert-Lewin (Leeds, 4.114 xPts)
+- Groß (Brighton, 4.06 xPts)
+- Schade (Brentford, 2.78 xPts)
 
-Captain: Haaland (6.608 mean xPts; strategic score 7.7914)
-Vice-captain: Tavernier (4.769 mean xPts; strategic score 5.2927)
+Captain: Haaland (6.499 mean xPts; strategic score 7.6732)
+Vice-captain: Tavernier (4.839 mean xPts; strategic score 5.3691)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Guéhi (2.589 xPts)
-2. Slater (2.537 xPts)
-3. Thomas (2.521 xPts)
-4. Steele (0.012 xPts)
+1. Thomas (2.597 xPts)
+2. Slater (2.56 xPts)
+3. Guéhi (2.558 xPts)
+4. Steele (0.008 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -52,7 +52,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 - [LOW] The starting XI contains negatively correlated opposing players: Hill / Groß, Verbruggen / Tavernier, Konsa / Schade. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 51672 external-context signals have expired and are excluded.
+- [LOW] 51984 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
