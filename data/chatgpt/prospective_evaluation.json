@@ -1,46 +1,46 @@
 {
   "prospective_version": "fpl-prospective-1.1",
-  "generated_at": "2026-11-30T09:07:57+00:00",
+  "generated_at": "2026-12-01T02:14:39+00:00",
   "status": "ready",
-  "evaluated_gameweeks": 10,
-  "skipped_unfinalised_gameweeks": 1,
+  "evaluated_gameweeks": 11,
+  "skipped_unfinalised_gameweeks": 0,
   "minimum_gameweeks_for_evidence": 10,
   "arms": [
     {
       "arm_id": "full_context_selection",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 528.0,
-      "average_actual_points": 52.8
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 579.0,
+      "average_actual_points": 52.636
     },
     {
       "arm_id": "no_external_selection",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 528.0,
-      "average_actual_points": 52.8
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 581.0,
+      "average_actual_points": 52.818
     },
     {
       "arm_id": "no_odds_selection",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 528.0,
-      "average_actual_points": 52.8
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 581.0,
+      "average_actual_points": 52.818
     },
     {
       "arm_id": "ownership_baseline",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 536.0,
-      "average_actual_points": 53.6
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 589.0,
+      "average_actual_points": 53.545
     },
     {
       "arm_id": "quantitative_only_selection",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 528.0,
-      "average_actual_points": 52.8
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 581.0,
+      "average_actual_points": 52.818
     },
     {
       "arm_id": "system_strategy",
-      "evaluated_gameweeks": 10,
-      "total_actual_points": 573.0,
-      "average_actual_points": 57.3
+      "evaluated_gameweeks": 11,
+      "total_actual_points": 626.0,
+      "average_actual_points": 56.909
     }
   ],
   "comparisons": [
@@ -48,8 +48,8 @@
       "comparison_id": "all_context_value",
       "treatment": "full_context_selection",
       "control": "no_external_selection",
-      "paired_gameweeks": 10,
-      "average_points_delta": 0.0,
+      "paired_gameweeks": 11,
+      "average_points_delta": -0.182,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -57,8 +57,8 @@
       "comparison_id": "odds_value",
       "treatment": "full_context_selection",
       "control": "no_odds_selection",
-      "paired_gameweeks": 10,
-      "average_points_delta": 0.0,
+      "paired_gameweeks": 11,
+      "average_points_delta": -0.182,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -66,7 +66,7 @@
       "comparison_id": "qualitative_value",
       "treatment": "no_external_selection",
       "control": "quantitative_only_selection",
-      "paired_gameweeks": 10,
+      "paired_gameweeks": 11,
       "average_points_delta": 0.0,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
@@ -75,8 +75,8 @@
       "comparison_id": "model_vs_ownership",
       "treatment": "full_context_selection",
       "control": "ownership_baseline",
-      "paired_gameweeks": 10,
-      "average_points_delta": -0.8,
+      "paired_gameweeks": 11,
+      "average_points_delta": -0.909,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -84,13 +84,13 @@
       "comparison_id": "strategy_vs_ownership",
       "treatment": "system_strategy",
       "control": "ownership_baseline",
-      "paired_gameweeks": 10,
-      "average_points_delta": 3.7,
-      "treatment_win_rate": 0.7,
+      "paired_gameweeks": 11,
+      "average_points_delta": 3.364,
+      "treatment_win_rate": 0.6364,
       "status": "positive_evidence"
     }
   ],
-  "latest_gameweek": 11,
+  "latest_gameweek": 12,
   "finality_requirement": "finished=true and data_checked=true",
   "finality_source": "raw/latest/bootstrap-static.json",
   "governance": "Evidence is reported prospectively; source weights are not changed automatically."

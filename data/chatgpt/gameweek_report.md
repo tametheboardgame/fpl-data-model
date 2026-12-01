@@ -1,11 +1,11 @@
 # FPL Gameweek 13 Deadline Report
 
 Status: ready
-Generated: 2026-11-30T09:06:16+00:00
+Generated: 2026-12-01T02:13:31+00:00
 UK deadline: 2026-12-01T18:30:00+00:00
-Hours remaining: 33.396
-Advice level: provisional
-Firm advice allowed: False
+Hours remaining: 16.275
+Advice level: firm
+Firm advice allowed: True
 
 ## Recommended action
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.31 xPts)
-- Van Hecke (Spurs, 5.312 xPts)
-- Hill (Bournemouth, 4.987 xPts)
-- Konsa (Arsenal, 4.181 xPts)
-- Tavernier (Bournemouth, 4.889 xPts)
-- Mbeumo (Man Utd, 4.394 xPts)
-- Haaland (Man City, 6.546 xPts)
-- Barry (Everton, 4.578 xPts)
-- Calvert-Lewin (Leeds, 4.139 xPts)
-- Groß (Brighton, 4.002 xPts)
-- Schade (Brentford, 2.778 xPts)
+- Verbruggen (Brighton, 3.228 xPts)
+- Van Hecke (Spurs, 5.188 xPts)
+- Hill (Bournemouth, 4.892 xPts)
+- Konsa (Arsenal, 3.62 xPts)
+- Tavernier (Bournemouth, 5.274 xPts)
+- Groß (Brighton, 3.968 xPts)
+- Haaland (Man City, 6.617 xPts)
+- Barry (Everton, 4.387 xPts)
+- Calvert-Lewin (Leeds, 3.99 xPts)
+- Mbeumo (Man Utd, 3.602 xPts)
+- Guéhi (Man City, 3.042 xPts)
 
-Captain: Haaland (6.546 mean xPts; strategic score 7.7242)
-Vice-captain: Tavernier (4.889 mean xPts; strategic score 5.427)
+Captain: Haaland (6.617 mean xPts; strategic score 7.8007)
+Vice-captain: Tavernier (5.274 mean xPts; strategic score 5.9131)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Slater (2.546 xPts)
-2. Guéhi (2.54 xPts)
-3. Thomas (2.509 xPts)
-4. Steele (0.005 xPts)
+1. Thomas (3.033 xPts)
+2. Slater (2.876 xPts)
+3. Schade (2.397 xPts)
+4. Steele (0.004 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,17 +46,22 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
+- Starting XI changed
 - Bench order changed
+- Chip recommendation changed
+- Deadline advice stage changed
+- Firm-advice safety gate changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
-- [LOW] The starting XI contains negatively correlated opposing players: Hill / Groß, Verbruggen / Tavernier, Konsa / Schade. This affects variance, not mean expected points.
+- [LOW] The starting XI contains negatively correlated opposing players: Hill / Groß, Verbruggen / Tavernier, Guéhi / Calvert-Lewin. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 53952 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
-Status: not_due
+Status: required_before_action
 API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation.
 
 ## Deadline snapshot
