@@ -1,9 +1,9 @@
 # FPL Gameweek 14 Deadline Report
 
 Status: ready
-Generated: 2026-12-02T02:40:55+00:00
+Generated: 2026-12-02T03:40:40+00:00
 UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 80.318
+Hours remaining: 79.322
 Advice level: provisional
 Firm advice allowed: False
 
@@ -12,31 +12,31 @@ Firm advice allowed: False
 Transfers: Egan to Gabriel
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Hold
+Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.821 xPts)
-- Hill (Bournemouth, 5.175 xPts)
+- Verbruggen (Brighton, 3.746 xPts)
+- Hill (Bournemouth, 5.257 xPts)
 - Gabriel (Arsenal, 4.875 xPts)
-- Konsa (Arsenal, 3.725 xPts)
-- Tavernier (Bournemouth, 6.062 xPts)
-- Groß (Brighton, 4.5 xPts)
-- Haaland (Man City, 5.989 xPts)
-- Calvert-Lewin (Leeds, 4.963 xPts)
-- Barry (Everton, 4.604 xPts)
-- Wirtz (Liverpool, 4.489 xPts)
-- Slater (Hull City, 2.799 xPts)
+- Konsa (Arsenal, 3.853 xPts)
+- Tavernier (Bournemouth, 6.263 xPts)
+- Wirtz (Liverpool, 4.56 xPts)
+- Haaland (Man City, 6.225 xPts)
+- Calvert-Lewin (Leeds, 5.084 xPts)
+- Barry (Everton, 4.767 xPts)
+- Groß (Brighton, 4.48 xPts)
+- Slater (Hull City, 2.768 xPts)
 
-Captain: Haaland (5.989 mean xPts; strategic score 7.1754)
-Vice-captain: Tavernier (6.062 mean xPts; strategic score 6.8409)
+Captain: Haaland (6.225 mean xPts; strategic score 7.4348)
+Vice-captain: Tavernier (6.263 mean xPts; strategic score 7.0612)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (2.608 xPts)
-2. Guéhi (2.527 xPts)
-3. Thomas (2.09 xPts)
+1. Guéhi (2.587 xPts)
+2. Schade (2.579 xPts)
+3. Thomas (1.872 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -46,16 +46,9 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Target Gameweek changed
-- Deadline changed
 - Starting XI changed
 - Bench order changed
-- Transfer recommendation changed
 - Chip recommendation changed
-- Fixture information changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
-- Starting XI correlation exposure changed
 
 ## Warnings
 
