@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:40:40+00:00",
+  "generated_at": "2026-12-03T07:30:09+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -48,15 +48,15 @@
   },
   "simulations_per_player_fixture": 600,
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
-  "player_feature_rows": 675,
+  "player_feature_rows": 677,
   "team_feature_rows": 20,
-  "raw_fixture_history_rows": 8586,
+  "raw_fixture_history_rows": 8588,
   "completed_fixture_history_rows": 7911,
-  "fixture_projection_rows": 4050,
-  "player_horizon_rows": 675,
+  "fixture_projection_rows": 4062,
+  "player_horizon_rows": 677,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 55760,
-  "active_external_context_signal_rows": 1680,
+  "active_external_context_signal_rows": 400,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -88,11 +88,19 @@
       "expected_points_next_1": 5.225
     },
     {
+      "player_id": 330,
+      "web_name": "Bogle",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 4.9,
+      "expected_points_next_1": 5.142
+    },
+    {
       "player_id": 60,
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "expected_points_next_1": 5.125
     },
     {
@@ -172,7 +180,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 7.7,
+      "price": 7.8,
       "expected_points_next_1": 4.447
     },
     {
@@ -180,7 +188,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.1,
+      "price": 6.2,
       "expected_points_next_1": 4.43
     },
     {
@@ -214,14 +222,6 @@
       "position": "Defender",
       "price": 5.4,
       "expected_points_next_1": 4.32
-    },
-    {
-      "player_id": 166,
-      "web_name": "N.Jackson",
-      "team_name": "Aston Villa",
-      "position": "Forward",
-      "price": 7.3,
-      "expected_points_next_1": 4.283
     }
   ],
   "top_next_three_gameweeks": [
@@ -246,7 +246,7 @@
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "expected_points_next_3": 14.908
     },
     {
@@ -318,7 +318,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 7.7,
+      "price": 7.8,
       "expected_points_next_3": 13.853
     },
     {
@@ -330,12 +330,28 @@
       "expected_points_next_3": 13.813
     },
     {
+      "player_id": 330,
+      "web_name": "Bogle",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 4.9,
+      "expected_points_next_3": 13.793
+    },
+    {
       "player_id": 334,
       "web_name": "Muharemovi\u0107",
       "team_name": "Leeds",
       "position": "Defender",
       "price": 5.2,
       "expected_points_next_3": 13.537
+    },
+    {
+      "player_id": 504,
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "Defender",
+      "price": 5.4,
+      "expected_points_next_3": 13.497
     },
     {
       "player_id": 385,
@@ -350,7 +366,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.1,
+      "price": 6.2,
       "expected_points_next_3": 13.3
     },
     {
@@ -366,24 +382,8 @@
       "web_name": "N.Jackson",
       "team_name": "Aston Villa",
       "position": "Forward",
-      "price": 7.3,
+      "price": 7.2,
       "expected_points_next_3": 12.66
-    },
-    {
-      "player_id": 356,
-      "web_name": "Virgil",
-      "team_name": "Liverpool",
-      "position": "Defender",
-      "price": 6.4,
-      "expected_points_next_3": 12.588
-    },
-    {
-      "player_id": 400,
-      "web_name": "Doku",
-      "team_name": "Man City",
-      "position": "Midfielder",
-      "price": 7.5,
-      "expected_points_next_3": 12.39
     }
   ],
   "component_top_next_gameweek": [
@@ -412,6 +412,14 @@
       "component_expected_points_next_1": 4.598
     },
     {
+      "player_id": 330,
+      "web_name": "Bogle",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 4.9,
+      "component_expected_points_next_1": 4.398
+    },
+    {
       "player_id": 346,
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
@@ -424,7 +432,7 @@
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "component_expected_points_next_1": 4.285
     },
     {
@@ -464,7 +472,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.1,
+      "price": 6.2,
       "component_expected_points_next_1": 4.035
     },
     {
@@ -500,11 +508,19 @@
       "component_expected_points_next_1": 3.857
     },
     {
+      "player_id": 504,
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "Defender",
+      "price": 5.4,
+      "component_expected_points_next_1": 3.843
+    },
+    {
       "player_id": 166,
       "web_name": "N.Jackson",
       "team_name": "Aston Villa",
       "position": "Forward",
-      "price": 7.3,
+      "price": 7.2,
       "component_expected_points_next_1": 3.767
     },
     {
@@ -530,22 +546,6 @@
       "position": "Defender",
       "price": 5.6,
       "component_expected_points_next_1": 3.632
-    },
-    {
-      "player_id": 67,
-      "web_name": "Rayan",
-      "team_name": "Bournemouth",
-      "position": "Midfielder",
-      "price": 6.3,
-      "component_expected_points_next_1": 3.602
-    },
-    {
-      "player_id": 426,
-      "web_name": "B.Fernandes",
-      "team_name": "Man Utd",
-      "position": "Midfielder",
-      "price": 11.6,
-      "component_expected_points_next_1": 3.565
     }
   ],
   "component_top_next_three_gameweeks": [
@@ -598,6 +598,14 @@
       "component_expected_points_next_3": 12.183
     },
     {
+      "player_id": 330,
+      "web_name": "Bogle",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 4.9,
+      "component_expected_points_next_3": 12.15
+    },
+    {
       "player_id": 112,
       "web_name": "Van Hecke",
       "team_name": "Spurs",
@@ -610,7 +618,7 @@
       "web_name": "Hill",
       "team_name": "Bournemouth",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "component_expected_points_next_3": 12.053
     },
     {
@@ -620,6 +628,14 @@
       "position": "Defender",
       "price": 5.6,
       "component_expected_points_next_3": 11.973
+    },
+    {
+      "player_id": 504,
+      "web_name": "Vuskovic",
+      "team_name": "Brighton",
+      "position": "Defender",
+      "price": 5.4,
+      "component_expected_points_next_3": 11.842
     },
     {
       "player_id": 332,
@@ -642,7 +658,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 7.7,
+      "price": 7.8,
       "component_expected_points_next_3": 11.23
     },
     {
@@ -650,7 +666,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.1,
+      "price": 6.2,
       "component_expected_points_next_3": 11.215
     },
     {
@@ -682,7 +698,7 @@
       "web_name": "N.Jackson",
       "team_name": "Aston Villa",
       "position": "Forward",
-      "price": 7.3,
+      "price": 7.2,
       "component_expected_points_next_3": 11.072
     },
     {
@@ -690,24 +706,8 @@
       "web_name": "Ayari",
       "team_name": "Brighton",
       "position": "Midfielder",
-      "price": 5.5,
+      "price": 5.4,
       "component_expected_points_next_3": 10.56
-    },
-    {
-      "player_id": 127,
-      "web_name": "Gomez",
-      "team_name": "Brighton",
-      "position": "Midfielder",
-      "price": 5.1,
-      "component_expected_points_next_3": 10.5
-    },
-    {
-      "player_id": 385,
-      "web_name": "Trafford",
-      "team_name": "Leeds",
-      "position": "Goalkeeper",
-      "price": 5.1,
-      "component_expected_points_next_3": 10.438
     }
   ],
   "prediction_snapshot_created": null,
