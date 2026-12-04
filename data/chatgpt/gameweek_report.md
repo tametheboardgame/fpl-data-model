@@ -1,9 +1,9 @@
 # FPL Gameweek 14 Deadline Report
 
 Status: ready
-Generated: 2026-12-03T08:21:46+00:00
+Generated: 2026-12-04T07:59:18+00:00
 UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 50.637
+Hours remaining: 27.012
 Advice level: provisional
 Firm advice allowed: False
 
@@ -12,31 +12,31 @@ Firm advice allowed: False
 Transfers: Egan to Gabriel
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Triple Captain
+Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.768 xPts)
-- Hill (Bournemouth, 5.279 xPts)
+- Verbruggen (Brighton, 3.832 xPts)
+- Hill (Bournemouth, 5.187 xPts)
 - Gabriel (Arsenal, 4.875 xPts)
-- Konsa (Arsenal, 3.86 xPts)
-- Tavernier (Bournemouth, 6.241 xPts)
-- Wirtz (Liverpool, 4.589 xPts)
-- Haaland (Man City, 6.181 xPts)
-- Calvert-Lewin (Leeds, 5.13 xPts)
-- Barry (Everton, 4.775 xPts)
-- Groß (Brighton, 4.459 xPts)
-- Slater (Hull City, 2.764 xPts)
+- Konsa (Arsenal, 3.728 xPts)
+- Tavernier (Bournemouth, 6.055 xPts)
+- Wirtz (Liverpool, 4.504 xPts)
+- Haaland (Man City, 5.978 xPts)
+- Calvert-Lewin (Leeds, 4.985 xPts)
+- Barry (Everton, 4.606 xPts)
+- Groß (Brighton, 4.494 xPts)
+- Slater (Hull City, 2.796 xPts)
 
-Captain: Haaland (6.181 mean xPts; strategic score 7.3864)
-Vice-captain: Tavernier (6.241 mean xPts; strategic score 7.0427)
+Captain: Haaland (5.978 mean xPts; strategic score 7.1634)
+Vice-captain: Tavernier (6.055 mean xPts; strategic score 6.8434)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (2.592 xPts)
-2. Guéhi (2.562 xPts)
-3. Thomas (1.888 xPts)
+1. Schade (2.613 xPts)
+2. Guéhi (2.517 xPts)
+3. Thomas (2.095 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -46,14 +46,13 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Starting XI changed
 - Chip recommendation changed
 
 ## Warnings
 
 - [LOW] The starting XI contains negatively correlated opposing players: Hill / Slater. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 55360 external-context signals have expired and are excluded.
+- [LOW] 55528 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
