@@ -1,9 +1,9 @@
 # FPL Gameweek 14 Deadline Report
 
 Status: ready
-Generated: 2026-12-04T20:54:36+00:00
+Generated: 2026-12-04T21:15:24+00:00
 UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 14.09
+Hours remaining: 13.743
 Advice level: firm
 Firm advice allowed: True
 
@@ -12,31 +12,31 @@ Firm advice allowed: True
 Transfers: Egan to Gabriel
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Hold
+Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.907 xPts)
-- Hill (Bournemouth, 5.294 xPts)
+- Verbruggen (Brighton, 3.913 xPts)
+- Hill (Bournemouth, 5.47 xPts)
 - Gabriel (Arsenal, 4.967 xPts)
-- Konsa (Arsenal, 2.838 xPts)
-- Tavernier (Bournemouth, 4.96 xPts)
-- Wirtz (Liverpool, 4.684 xPts)
-- Haaland (Man City, 5.863 xPts)
-- Calvert-Lewin (Leeds, 4.953 xPts)
-- Groß (Brighton, 4.65 xPts)
-- Barry (Everton, 4.644 xPts)
-- Slater (Hull City, 2.986 xPts)
+- Konsa (Arsenal, 2.927 xPts)
+- Tavernier (Bournemouth, 5.123 xPts)
+- Wirtz (Liverpool, 4.714 xPts)
+- Haaland (Man City, 5.977 xPts)
+- Calvert-Lewin (Leeds, 5.114 xPts)
+- Barry (Everton, 4.694 xPts)
+- Groß (Brighton, 4.661 xPts)
+- Slater (Hull City, 2.935 xPts)
 
-Captain: Haaland (5.863 mean xPts; strategic score 6.9546)
-Vice-captain: Tavernier (4.96 mean xPts; strategic score 5.7231)
+Captain: Haaland (5.977 mean xPts; strategic score 7.0786)
+Vice-captain: Tavernier (5.123 mean xPts; strategic score 5.9067)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
 1. Schade (2.89 xPts)
-2. Guéhi (2.686 xPts)
-3. Thomas (2.433 xPts)
+2. Guéhi (2.69 xPts)
+3. Thomas (2.295 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -48,9 +48,6 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 - Starting XI changed
 - Chip recommendation changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
-- Starting XI correlation exposure changed
 
 ## Warnings
 
