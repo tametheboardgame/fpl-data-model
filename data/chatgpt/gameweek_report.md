@@ -1,42 +1,42 @@
 # FPL Gameweek 14 Deadline Report
 
 Status: ready
-Generated: 2026-12-04T08:12:22+00:00
+Generated: 2026-12-04T20:54:36+00:00
 UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 26.794
-Advice level: provisional
-Firm advice allowed: False
+Hours remaining: 14.09
+Advice level: firm
+Firm advice allowed: True
 
 ## Recommended action
 
 Transfers: Egan to Gabriel
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Triple Captain
+Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.796 xPts)
-- Hill (Bournemouth, 5.292 xPts)
-- Gabriel (Arsenal, 4.875 xPts)
-- Konsa (Arsenal, 3.912 xPts)
-- Tavernier (Bournemouth, 6.246 xPts)
-- Wirtz (Liverpool, 4.601 xPts)
-- Haaland (Man City, 6.207 xPts)
-- Calvert-Lewin (Leeds, 5.135 xPts)
-- Barry (Everton, 4.757 xPts)
-- Groß (Brighton, 4.463 xPts)
-- Slater (Hull City, 2.76 xPts)
+- Verbruggen (Brighton, 3.907 xPts)
+- Hill (Bournemouth, 5.294 xPts)
+- Gabriel (Arsenal, 4.967 xPts)
+- Konsa (Arsenal, 2.838 xPts)
+- Tavernier (Bournemouth, 4.96 xPts)
+- Wirtz (Liverpool, 4.684 xPts)
+- Haaland (Man City, 5.863 xPts)
+- Calvert-Lewin (Leeds, 4.953 xPts)
+- Groß (Brighton, 4.65 xPts)
+- Barry (Everton, 4.644 xPts)
+- Slater (Hull City, 2.986 xPts)
 
-Captain: Haaland (6.207 mean xPts; strategic score 7.415)
-Vice-captain: Tavernier (6.246 mean xPts; strategic score 7.0527)
+Captain: Haaland (5.863 mean xPts; strategic score 6.9546)
+Vice-captain: Tavernier (4.96 mean xPts; strategic score 5.7231)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (2.592 xPts)
-2. Guéhi (2.564 xPts)
-3. Thomas (1.895 xPts)
+1. Schade (2.89 xPts)
+2. Guéhi (2.686 xPts)
+3. Thomas (2.433 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -46,7 +46,11 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
+- Starting XI changed
 - Chip recommendation changed
+- Deadline advice stage changed
+- Firm-advice safety gate changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
@@ -56,7 +60,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Manual late-news check
 
-Status: not_due
+Status: required_before_action
 API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation.
 
 ## Deadline snapshot

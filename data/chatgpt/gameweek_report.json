@@ -1,6 +1,6 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-04T08:12:22+00:00",
+  "generated_at": "2026-12-04T20:54:36+00:00",
   "status": "ready",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
@@ -8,7 +8,7 @@
   "deadline": {
     "deadline_time": "2026-12-05T11:00:00+00:00",
     "deadline_time_uk": "2026-12-05T11:00:00+00:00",
-    "hours_remaining": 26.794
+    "hours_remaining": 14.09
   },
   "recommendation": {
     "selection_source": "registered_team",
@@ -20,7 +20,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 4.8,
-        "expected_points": 3.796,
+        "expected_points": 3.907,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -33,7 +33,7 @@
         "team_name": "Bournemouth",
         "position": "Defender",
         "price": 5.8,
-        "expected_points": 5.292,
+        "expected_points": 5.294,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -46,7 +46,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.1,
-        "expected_points": 4.875,
+        "expected_points": 4.967,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -59,7 +59,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.8,
-        "expected_points": 3.912,
+        "expected_points": 2.838,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -72,7 +72,7 @@
         "team_name": "Bournemouth",
         "position": "Midfielder",
         "price": 6.9,
-        "expected_points": 6.246,
+        "expected_points": 4.96,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -85,7 +85,7 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 7.8,
-        "expected_points": 4.601,
+        "expected_points": 4.684,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -98,7 +98,7 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.7,
-        "expected_points": 6.207,
+        "expected_points": 5.863,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -111,24 +111,11 @@
         "team_name": "Leeds",
         "position": "Forward",
         "price": 6.1,
-        "expected_points": 5.135,
+        "expected_points": 4.953,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
         "news_added": "2026-11-05T18:30:07.960444Z"
-      },
-      {
-        "player_id": 249,
-        "web_name": "Barry",
-        "team_id": 9,
-        "team_name": "Everton",
-        "position": "Forward",
-        "price": 5.7,
-        "expected_points": 4.757,
-        "availability_status": "a",
-        "chance_of_playing": null,
-        "news": "",
-        "news_added": ""
       },
       {
         "player_id": 124,
@@ -137,7 +124,20 @@
         "team_name": "Brighton",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 4.463,
+        "expected_points": 4.65,
+        "availability_status": "a",
+        "chance_of_playing": null,
+        "news": "",
+        "news_added": ""
+      },
+      {
+        "player_id": 249,
+        "web_name": "Barry",
+        "team_id": 9,
+        "team_name": "Everton",
+        "position": "Forward",
+        "price": 5.7,
+        "expected_points": 4.644,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -150,7 +150,7 @@
         "team_name": "Hull City",
         "position": "Midfielder",
         "price": 4.5,
-        "expected_points": 2.76,
+        "expected_points": 2.986,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -165,7 +165,7 @@
         "team_name": "Brentford",
         "position": "Midfielder",
         "price": 6.0,
-        "expected_points": 2.592,
+        "expected_points": 2.89,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -178,7 +178,7 @@
         "team_name": "Man City",
         "position": "Defender",
         "price": 5.9,
-        "expected_points": 2.564,
+        "expected_points": 2.686,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 4.0,
-        "expected_points": 1.895,
+        "expected_points": 2.433,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -218,7 +218,7 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.7,
-      "expected_points": 6.207,
+      "expected_points": 5.863,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -231,7 +231,7 @@
       "team_name": "Bournemouth",
       "position": "Midfielder",
       "price": 6.9,
-      "expected_points": 6.246,
+      "expected_points": 4.96,
       "availability_status": "a",
       "chance_of_playing": null,
       "news": "",
@@ -253,9 +253,9 @@
     "free_transfers_before": 1,
     "hit_cost": 0,
     "bank_after": 4.3,
-    "expected_points": 58.633,
-    "net_expected_points": 58.633,
-    "six_gameweek_net_gain_vs_hold": 28.098,
+    "expected_points": 55.827,
+    "net_expected_points": 55.827,
+    "six_gameweek_net_gain_vs_hold": 31.05,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
       "opposing_pairs": [
@@ -267,13 +267,13 @@
           "attacker_player_id": 290,
           "attacker": "Slater",
           "attacker_team_id": 11,
-          "clean_sheet_expected_points": 1.2933,
+          "clean_sheet_expected_points": 1.1533,
           "attacking_return_probability": 0.0767,
-          "negative_correlation_exposure": 0.0992
+          "negative_correlation_exposure": 0.0885
         }
       ],
       "opposing_pair_count": 1,
-      "negative_correlation_exposure": 0.0992,
+      "negative_correlation_exposure": 0.0885,
       "principle": "Opposing attackers and defenders do not change mean expected points, but they reduce line-up variance and ceiling. Balanced selection keeps mean points primary; aggressive selection applies a bounded exposure penalty."
     },
     "squad_player_ids": [
@@ -299,23 +299,23 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 6.207,
-      "risk_adjusted_mean_input": 6.207,
-      "strategic_score": 7.415,
+      "displayed_mean_xpts": 5.863,
+      "risk_adjusted_mean_input": 5.863,
+      "strategic_score": 6.9546,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.208,
-        "ceiling_contribution": 0.758,
+        "bounded_strategic_bonus": 1.0916,
+        "ceiling_contribution": 0.6416,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
-        "expected_minutes": 88.88,
+        "expected_minutes": 88.95,
         "availability_confidence": 1.0,
-        "points_p90": 11.6913,
-        "probability_10_plus": 0.135,
-        "probability_15_plus": 0.0217,
-        "ownership_percent": 76.4
+        "points_p90": 10.4547,
+        "probability_10_plus": 0.1183,
+        "probability_15_plus": 0.02,
+        "ownership_percent": 76.5
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
@@ -323,23 +323,23 @@
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 68,
-      "displayed_mean_xpts": 6.246,
-      "risk_adjusted_mean_input": 6.246,
-      "strategic_score": 7.0527,
+      "displayed_mean_xpts": 4.96,
+      "risk_adjusted_mean_input": 4.96,
+      "strategic_score": 5.7231,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.8067,
-        "ceiling_contribution": 0.7797,
-        "rank_pressure_contribution": 0.027,
+        "bounded_strategic_bonus": 0.7631,
+        "ceiling_contribution": 0.7282,
+        "rank_pressure_contribution": 0.0349,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
-        "expected_minutes": 87.59,
+        "expected_minutes": 71.52,
         "availability_confidence": 1.0,
-        "points_p90": 11.5862,
-        "probability_10_plus": 0.155,
-        "probability_15_plus": 0.0367,
-        "ownership_percent": 37.4
+        "points_p90": 10.5532,
+        "probability_10_plus": 0.1017,
+        "probability_15_plus": 0.0117,
+        "ownership_percent": 38.1
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
@@ -349,13 +349,18 @@
     "principle": "Strategic captain utility selects who is doubled; ceiling, haul, ownership and uncertainty terms are never added to displayed or route expected points."
   },
   "chip_recommendation": {
-    "action": "play",
-    "chip": "3xc",
-    "chip_name": "Triple Captain",
+    "action": "hold",
+    "chip": null,
+    "chip_name": null,
     "gameweek": 14,
-    "incremental_expected_points": 6.207,
-    "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
-    "captain_player_id": 411
+    "incremental_expected_points": null,
+    "reason": "No available chip has a sufficient edge in the target Gameweek.",
+    "next_planned_use": {
+      "chip": "3xc",
+      "chip_name": "Triple Captain",
+      "gameweek": 16,
+      "incremental_expected_points": 6.403
+    }
   },
   "six_gameweek_plan": {
     "status": "ready",
@@ -367,7 +372,7 @@
       18,
       19
     ],
-    "net_gain_vs_hold": 28.098,
+    "net_gain_vs_hold": 31.05,
     "gameweek_plan": [
       {
         "gameweek": 14,
@@ -384,8 +389,8 @@
         "free_transfers_before": 1,
         "hit_cost": 0,
         "bank_after": 4.3,
-        "lineup_expected_points": 58.633,
-        "net_expected_points": 58.633,
+        "lineup_expected_points": 55.827,
+        "net_expected_points": 55.827,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
@@ -397,8 +402,8 @@
           366,
           411,
           346,
-          249,
           124,
+          249,
           290
         ]
       },
@@ -406,33 +411,33 @@
         "gameweek": 15,
         "transfers": [
           {
-            "sell_player_id": 173,
-            "buy_player_id": 112,
-            "sell_price": 4.0,
-            "buy_price": 5.3,
-            "sell": "Thomas",
-            "buy": "Van Hecke"
+            "sell_player_id": 290,
+            "buy_player_id": 480,
+            "sell_price": 4.5,
+            "buy_price": 7.9,
+            "sell": "Slater",
+            "buy": "Gibbs-White"
           }
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 3.0,
-        "lineup_expected_points": 56.525,
-        "net_expected_points": 56.525,
+        "bank_after": 0.9,
+        "lineup_expected_points": 53.235,
+        "net_expected_points": 53.235,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           109,
-          112,
           4,
           60,
+          388,
           366,
-          124,
+          480,
           411,
-          68,
-          346,
+          124,
           249,
-          31
+          346,
+          68
         ]
       },
       {
@@ -440,97 +445,97 @@
         "transfers": [
           {
             "sell_player_id": 388,
-            "buy_player_id": 332,
+            "buy_player_id": 566,
             "sell_price": 5.9,
-            "buy_price": 4.6,
+            "buy_price": 5.2,
             "sell": "Guéhi",
-            "buy": "Justin"
+            "buy": "Silva"
           }
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 4.3,
-        "lineup_expected_points": 61.872,
-        "net_expected_points": 61.872,
+        "bank_after": 1.6,
+        "lineup_expected_points": 61.715,
+        "net_expected_points": 61.715,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           109,
           60,
-          332,
+          566,
           4,
-          68,
+          480,
           124,
           411,
-          346,
           366,
+          346,
           249,
-          112
+          68
         ]
       },
       {
         "gameweek": 17,
         "transfers": [
           {
-            "sell_player_id": 249,
-            "buy_player_id": 379,
-            "sell_price": 5.7,
-            "buy_price": 9.5,
-            "sell": "Barry",
-            "buy": "Isak"
+            "sell_player_id": 94,
+            "buy_player_id": 453,
+            "sell_price": 6.0,
+            "buy_price": 6.2,
+            "sell": "Schade",
+            "buy": "Barnes"
           }
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 0.5,
-        "lineup_expected_points": 58.685,
-        "net_expected_points": 58.685,
+        "bank_after": 1.4,
+        "lineup_expected_points": 58.003,
+        "net_expected_points": 58.003,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           109,
           4,
           60,
-          112,
-          68,
+          566,
           366,
+          480,
           411,
-          379,
+          453,
+          249,
           124,
-          346,
-          332
+          68
         ]
       },
       {
         "gameweek": 18,
         "transfers": [
           {
-            "sell_player_id": 109,
+            "sell_player_id": 111,
             "buy_player_id": 385,
-            "sell_price": 4.8,
+            "sell_price": 3.9,
             "buy_price": 5.1,
-            "sell": "Verbruggen",
+            "sell": "Steele",
             "buy": "Trafford"
           }
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
         "bank_after": 0.2,
-        "lineup_expected_points": 60.697,
-        "net_expected_points": 60.697,
+        "lineup_expected_points": 59.802,
+        "net_expected_points": 59.802,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           385,
           60,
           4,
-          332,
-          68,
-          366,
+          566,
+          453,
+          480,
           411,
-          379,
+          366,
           346,
-          112,
+          68,
           124
         ]
       },
@@ -540,22 +545,22 @@
         "free_transfers_before": 1,
         "hit_cost": 0,
         "bank_after": 0.2,
-        "lineup_expected_points": 61.805,
-        "net_expected_points": 61.805,
+        "lineup_expected_points": 60.232,
+        "net_expected_points": 60.232,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           385,
           4,
           60,
-          31,
-          68,
+          566,
+          480,
           366,
           411,
-          379,
+          453,
           346,
-          332,
-          124
+          124,
+          249
         ]
       }
     ]
@@ -597,13 +602,13 @@
     }
   ],
   "source_freshness": {
-    "official_fpl_generated_at": "2026-12-04T07:57:52+00:00",
-    "external_context_generated_at": "2026-12-04T08:12:22+00:00",
+    "official_fpl_generated_at": "2026-12-04T20:53:39+00:00",
+    "external_context_generated_at": "2026-12-04T20:54:36+00:00",
     "active_external_signals": 560,
     "expired_external_signals": 55528
   },
   "fixture_schedule_monitor": {
-    "generated_at": "2026-12-04T07:57:52+00:00",
+    "generated_at": "2026-12-04T20:53:39+00:00",
     "status": "ready",
     "source": "official_fpl_fixture_schedule",
     "monitored_from_gameweek": 14,
@@ -1496,13 +1501,13 @@
     "principle": "GW1 uses launch validation; later Gameweeks validate the registered squad, legal weekly selection and transfer robustness directly."
   },
   "operational_readiness": {
-    "advice_level": "provisional",
-    "firm_advice_allowed": false,
+    "advice_level": "firm",
+    "firm_advice_allowed": true,
     "validation_passed": true,
     "blocking_reasons": [],
     "late_team_news_review": {
-      "status": "not_due",
-      "required": false,
+      "status": "required_before_action",
+      "required": true,
       "reason": "API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation."
     }
   },
@@ -1510,9 +1515,48 @@
   "automatic_fpl_actions": false,
   "material_changes": [
     {
+      "type": "starting_xi",
+      "summary": "Starting XI changed",
+      "before": [
+        109,
+        60,
+        4,
+        31,
+        68,
+        366,
+        411,
+        346,
+        249,
+        124,
+        290
+      ],
+      "after": [
+        109,
+        60,
+        4,
+        31,
+        68,
+        366,
+        411,
+        346,
+        124,
+        249,
+        290
+      ]
+    },
+    {
       "type": "chip",
       "summary": "Chip recommendation changed",
       "before": {
+        "action": "play",
+        "chip": "3xc",
+        "chip_name": "Triple Captain",
+        "gameweek": 14,
+        "incremental_expected_points": 6.207,
+        "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
+        "captain_player_id": 411
+      },
+      "after": {
         "action": "hold",
         "chip": null,
         "chip_name": null,
@@ -1523,23 +1567,32 @@
           "chip": "3xc",
           "chip_name": "Triple Captain",
           "gameweek": 16,
-          "incremental_expected_points": 6.685
+          "incremental_expected_points": 6.403
         }
-      },
-      "after": {
-        "action": "play",
-        "chip": "3xc",
-        "chip_name": "Triple Captain",
-        "gameweek": 14,
-        "incremental_expected_points": 6.207,
-        "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
-        "captain_player_id": 411
       }
+    },
+    {
+      "type": "advice_level",
+      "summary": "Deadline advice stage changed",
+      "before": "provisional",
+      "after": "firm"
+    },
+    {
+      "type": "firm_advice_allowed",
+      "summary": "Firm-advice safety gate changed",
+      "before": false,
+      "after": true
+    },
+    {
+      "type": "lineup_correlation",
+      "summary": "Starting XI correlation exposure changed",
+      "before": 0.0992,
+      "after": 0.0885
     }
   ],
   "material_change": true,
-  "change_summary": "Chip recommendation changed",
-  "decision_fingerprint": "94b100a9d3b956a1cef9c70602b3dc91b9ac8275c687aaa89534848fa06e475e",
-  "archive_created_this_run": "operations/gw14/20261204T081222Z.json",
-  "archive_markdown_created_this_run": "operations/gw14/20261204T081222Z.md"
+  "change_summary": "Starting XI changed Chip recommendation changed Deadline advice stage changed Firm-advice safety gate changed Starting XI correlation exposure changed",
+  "decision_fingerprint": "b0365757871a8e999a1b08b58a61fe539ba9ef459a5a7cb61f0f0541e92a0a27",
+  "archive_created_this_run": "operations/gw14/20261204T205436Z.json",
+  "archive_markdown_created_this_run": "operations/gw14/20261204T205436Z.md"
 }
