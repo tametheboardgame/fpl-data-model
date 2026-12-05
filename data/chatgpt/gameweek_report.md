@@ -1,43 +1,43 @@
-# FPL Gameweek 14 Deadline Report
+# FPL Gameweek 15 Deadline Report
 
 Status: ready
-Generated: 2026-12-05T08:31:13+00:00
-UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 2.48
-Advice level: final
-Firm advice allowed: True
+Generated: 2026-12-05T20:33:59+00:00
+UK deadline: 2026-12-12T13:30:00+00:00
+Hours remaining: 160.934
+Advice level: provisional
+Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Egan to Gabriel
+Transfers: Slater to Gibbs-White
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Triple Captain
+Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.976 xPts)
-- Hill (Bournemouth, 5.518 xPts)
-- Gabriel (Arsenal, 4.967 xPts)
-- Konsa (Arsenal, 2.93 xPts)
-- Tavernier (Bournemouth, 5.112 xPts)
-- Wirtz (Liverpool, 4.743 xPts)
-- Haaland (Man City, 5.985 xPts)
-- Calvert-Lewin (Leeds, 5.089 xPts)
-- Barry (Everton, 4.693 xPts)
-- Groß (Brighton, 4.658 xPts)
-- Slater (Hull City, 2.926 xPts)
+- Verbruggen (Brighton, 4.285 xPts)
+- Gabriel (Arsenal, 5.009 xPts)
+- Hill (Bournemouth, 4.069 xPts)
+- Konsa (Arsenal, 3.003 xPts)
+- Wirtz (Liverpool, 5.02 xPts)
+- Gibbs-White (Nott'm Forest, 4.745 xPts)
+- Haaland (Man City, 5.988 xPts)
+- Groß (Brighton, 4.585 xPts)
+- Barry (Everton, 4.049 xPts)
+- Calvert-Lewin (Leeds, 4.003 xPts)
+- Tavernier (Bournemouth, 3.42 xPts)
 
-Captain: Haaland (5.985 mean xPts; strategic score 7.0873)
-Vice-captain: Tavernier (5.112 mean xPts; strategic score 5.8999)
+Captain: Haaland (5.988 mean xPts; strategic score 7.0871)
+Vice-captain: Wirtz (5.02 mean xPts; strategic score 5.5667)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (2.888 xPts)
-2. Guéhi (2.694 xPts)
-3. Thomas (2.304 xPts)
-4. Steele (0.004 xPts)
+1. Schade (3.123 xPts)
+2. Guéhi (2.955 xPts)
+3. Thomas (2.679 xPts)
+4. Steele (0.008 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,23 +46,31 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
+- Target Gameweek changed
+- Deadline changed
 - Starting XI changed
+- Vice-captain changed
+- Transfer recommendation changed
 - Chip recommendation changed
+- Fixture information changed
+- Deadline advice stage changed
+- Firm-advice safety gate changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
-- [LOW] The starting XI contains negatively correlated opposing players: Hill / Slater. This affects variance, not mean expected points.
+- [LOW] The starting XI contains negatively correlated opposing players: Verbruggen / Barry, Konsa / Tavernier, Gabriel / Tavernier. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 55528 external-context signals have expired and are excluded.
+- [LOW] 55808 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
-Status: required_before_action
+Status: not_due
 API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation.
 
 ## Deadline snapshot
 
-Freeze status: frozen
-Immutable snapshot: prospective/gw14/20261205T083113Z.json
+Freeze status: waiting_for_freeze_window
+Immutable snapshot: Not yet available
 
 This report is advisory only. No transfers, chips or team changes are made automatically.

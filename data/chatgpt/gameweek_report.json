@@ -1,14 +1,14 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-05T08:31:13+00:00",
+  "generated_at": "2026-12-05T20:33:59+00:00",
   "status": "ready",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
-  "target_gameweek": 14,
+  "target_gameweek": 15,
   "deadline": {
-    "deadline_time": "2026-12-05T11:00:00+00:00",
-    "deadline_time_uk": "2026-12-05T11:00:00+00:00",
-    "hours_remaining": 2.48
+    "deadline_time": "2026-12-12T13:30:00+00:00",
+    "deadline_time_uk": "2026-12-12T13:30:00+00:00",
+    "hours_remaining": 160.934
   },
   "recommendation": {
     "selection_source": "registered_team",
@@ -20,20 +20,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 4.8,
-        "expected_points": 3.976,
-        "availability_status": "a",
-        "chance_of_playing": null,
-        "news": "",
-        "news_added": ""
-      },
-      {
-        "player_id": 60,
-        "web_name": "Hill",
-        "team_id": 3,
-        "team_name": "Bournemouth",
-        "position": "Defender",
-        "price": 5.8,
-        "expected_points": 5.518,
+        "expected_points": 4.285,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -46,7 +33,20 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.2,
-        "expected_points": 4.967,
+        "expected_points": 5.009,
+        "availability_status": "a",
+        "chance_of_playing": null,
+        "news": "",
+        "news_added": ""
+      },
+      {
+        "player_id": 60,
+        "web_name": "Hill",
+        "team_id": 3,
+        "team_name": "Bournemouth",
+        "position": "Defender",
+        "price": 5.8,
+        "expected_points": 4.069,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -59,24 +59,11 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.8,
-        "expected_points": 2.93,
+        "expected_points": 3.003,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
         "news_added": "2026-11-05T20:30:09.025008Z"
-      },
-      {
-        "player_id": 68,
-        "web_name": "Tavernier",
-        "team_id": 3,
-        "team_name": "Bournemouth",
-        "position": "Midfielder",
-        "price": 7.0,
-        "expected_points": 5.112,
-        "availability_status": "a",
-        "chance_of_playing": null,
-        "news": "",
-        "news_added": ""
       },
       {
         "player_id": 366,
@@ -85,11 +72,24 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 7.9,
-        "expected_points": 4.743,
+        "expected_points": 5.02,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
         "news_added": "2026-10-25T17:00:09.888666Z"
+      },
+      {
+        "player_id": 480,
+        "web_name": "Gibbs-White",
+        "team_id": 18,
+        "team_name": "Nott'm Forest",
+        "position": "Midfielder",
+        "price": 7.9,
+        "expected_points": 4.745,
+        "availability_status": "a",
+        "chance_of_playing": 100,
+        "news": "",
+        "news_added": "2026-10-16T17:30:09.546992Z"
       },
       {
         "player_id": 411,
@@ -98,37 +98,11 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.7,
-        "expected_points": 5.985,
+        "expected_points": 5.988,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
         "news_added": "2026-10-19T13:00:10.543876Z"
-      },
-      {
-        "player_id": 346,
-        "web_name": "Calvert-Lewin",
-        "team_id": 13,
-        "team_name": "Leeds",
-        "position": "Forward",
-        "price": 6.2,
-        "expected_points": 5.089,
-        "availability_status": "a",
-        "chance_of_playing": 100,
-        "news": "",
-        "news_added": "2026-11-05T18:30:07.960444Z"
-      },
-      {
-        "player_id": 249,
-        "web_name": "Barry",
-        "team_id": 9,
-        "team_name": "Everton",
-        "position": "Forward",
-        "price": 5.7,
-        "expected_points": 4.693,
-        "availability_status": "a",
-        "chance_of_playing": null,
-        "news": "",
-        "news_added": ""
       },
       {
         "player_id": 124,
@@ -137,20 +111,46 @@
         "team_name": "Brighton",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 4.658,
+        "expected_points": 4.585,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
         "news_added": ""
       },
       {
-        "player_id": 290,
-        "web_name": "Slater",
-        "team_id": 11,
-        "team_name": "Hull City",
+        "player_id": 249,
+        "web_name": "Barry",
+        "team_id": 9,
+        "team_name": "Everton",
+        "position": "Forward",
+        "price": 5.7,
+        "expected_points": 4.049,
+        "availability_status": "a",
+        "chance_of_playing": null,
+        "news": "",
+        "news_added": ""
+      },
+      {
+        "player_id": 346,
+        "web_name": "Calvert-Lewin",
+        "team_id": 13,
+        "team_name": "Leeds",
+        "position": "Forward",
+        "price": 6.2,
+        "expected_points": 4.003,
+        "availability_status": "a",
+        "chance_of_playing": 100,
+        "news": "",
+        "news_added": "2026-11-05T18:30:07.960444Z"
+      },
+      {
+        "player_id": 68,
+        "web_name": "Tavernier",
+        "team_id": 3,
+        "team_name": "Bournemouth",
         "position": "Midfielder",
-        "price": 4.5,
-        "expected_points": 2.926,
+        "price": 7.0,
+        "expected_points": 3.42,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -165,7 +165,7 @@
         "team_name": "Brentford",
         "position": "Midfielder",
         "price": 5.9,
-        "expected_points": 2.888,
+        "expected_points": 3.123,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -178,7 +178,7 @@
         "team_name": "Man City",
         "position": "Defender",
         "price": 5.9,
-        "expected_points": 2.694,
+        "expected_points": 2.955,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 4.0,
-        "expected_points": 2.304,
+        "expected_points": 2.679,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -204,7 +204,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 3.9,
-        "expected_points": 0.004,
+        "expected_points": 0.008,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -218,62 +218,86 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.7,
-      "expected_points": 5.985,
+      "expected_points": 5.988,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
       "news_added": "2026-10-19T13:00:10.543876Z"
     },
     "vice_captain": {
-      "player_id": 68,
-      "web_name": "Tavernier",
-      "team_id": 3,
-      "team_name": "Bournemouth",
+      "player_id": 366,
+      "web_name": "Wirtz",
+      "team_id": 14,
+      "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 7.0,
-      "expected_points": 5.112,
+      "price": 7.9,
+      "expected_points": 5.02,
       "availability_status": "a",
-      "chance_of_playing": null,
+      "chance_of_playing": 100,
       "news": "",
-      "news_added": ""
+      "news_added": "2026-10-25T17:00:09.888666Z"
     },
     "captain_selection_basis": "route_strategic_utility",
     "vice_captain_selection_basis": "decision_strategic_utility",
     "transfers": [
       {
-        "sell_player_id": 277,
-        "sell": "Egan",
-        "buy_player_id": 4,
-        "buy": "Gabriel",
-        "sell_price": 3.9,
-        "buy_price": 8.2
+        "sell_player_id": 290,
+        "sell": "Slater",
+        "buy_player_id": 480,
+        "buy": "Gibbs-White",
+        "sell_price": 4.5,
+        "buy_price": 7.9
       }
     ],
     "transfer_action": "make_transfers",
     "free_transfers_before": 1,
     "hit_cost": 0,
-    "bank_after": 4.1,
-    "expected_points": 56.934,
-    "net_expected_points": 56.934,
-    "six_gameweek_net_gain_vs_hold": 31.176,
+    "bank_after": 0.9,
+    "expected_points": 54.271,
+    "net_expected_points": 54.271,
+    "six_gameweek_net_gain_vs_hold": 21.621,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
       "opposing_pairs": [
         {
-          "fixture_id": 132,
-          "defender_player_id": 60,
-          "defender": "Hill",
-          "defender_team_id": 3,
-          "attacker_player_id": 290,
-          "attacker": "Slater",
-          "attacker_team_id": 11,
-          "clean_sheet_expected_points": 1.1533,
-          "attacking_return_probability": 0.0767,
-          "negative_correlation_exposure": 0.0885
+          "fixture_id": 142,
+          "defender_player_id": 109,
+          "defender": "Verbruggen",
+          "defender_team_id": 5,
+          "attacker_player_id": 249,
+          "attacker": "Barry",
+          "attacker_team_id": 9,
+          "clean_sheet_expected_points": 0.84,
+          "attacking_return_probability": 0.31,
+          "negative_correlation_exposure": 0.2604
+        },
+        {
+          "fixture_id": 141,
+          "defender_player_id": 31,
+          "defender": "Konsa",
+          "defender_team_id": 1,
+          "attacker_player_id": 68,
+          "attacker": "Tavernier",
+          "attacker_team_id": 3,
+          "clean_sheet_expected_points": 0.94,
+          "attacking_return_probability": 0.2117,
+          "negative_correlation_exposure": 0.199
+        },
+        {
+          "fixture_id": 141,
+          "defender_player_id": 4,
+          "defender": "Gabriel",
+          "defender_team_id": 1,
+          "attacker_player_id": 68,
+          "attacker": "Tavernier",
+          "attacker_team_id": 3,
+          "clean_sheet_expected_points": 0.8533,
+          "attacking_return_probability": 0.2117,
+          "negative_correlation_exposure": 0.1806
         }
       ],
-      "opposing_pair_count": 1,
-      "negative_correlation_exposure": 0.0885,
+      "opposing_pair_count": 3,
+      "negative_correlation_exposure": 0.64,
       "principle": "Opposing attackers and defenders do not change mean expected points, but they reduce line-up variance and ceiling. Balanced selection keeps mean points primary; aggressive selection applies a bounded exposure penalty."
     },
     "squad_player_ids": [
@@ -287,11 +311,11 @@
       124,
       173,
       249,
-      290,
       346,
       366,
       388,
-      411
+      411,
+      480
     ]
   },
   "captaincy_audit": {
@@ -299,47 +323,47 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 5.985,
-      "risk_adjusted_mean_input": 5.985,
-      "strategic_score": 7.0873,
+      "displayed_mean_xpts": 5.988,
+      "risk_adjusted_mean_input": 5.988,
+      "strategic_score": 7.0871,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.1023,
-        "ceiling_contribution": 0.6523,
+        "bounded_strategic_bonus": 1.0991,
+        "ceiling_contribution": 0.6491,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
-        "expected_minutes": 88.95,
+        "expected_minutes": 88.81,
         "availability_confidence": 1.0,
-        "points_p90": 10.6723,
-        "probability_10_plus": 0.1183,
-        "probability_15_plus": 0.02,
-        "ownership_percent": 76.5
+        "points_p90": 10.5795,
+        "probability_10_plus": 0.1217,
+        "probability_15_plus": 0.0233,
+        "ownership_percent": 76.8
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
     },
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
-      "player_id": 68,
-      "displayed_mean_xpts": 5.112,
-      "risk_adjusted_mean_input": 5.112,
-      "strategic_score": 5.8999,
+      "player_id": 366,
+      "displayed_mean_xpts": 5.02,
+      "risk_adjusted_mean_input": 5.02,
+      "strategic_score": 5.5667,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.7879,
-        "ceiling_contribution": 0.7474,
-        "rank_pressure_contribution": 0.0405,
+        "bounded_strategic_bonus": 0.5467,
+        "ceiling_contribution": 0.5467,
+        "rank_pressure_contribution": 0.0,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
-        "expected_minutes": 71.52,
+        "expected_minutes": 85.01,
         "availability_confidence": 1.0,
-        "points_p90": 10.8766,
-        "probability_10_plus": 0.1017,
-        "probability_15_plus": 0.0117,
-        "ownership_percent": 38.6
+        "points_p90": 9.2639,
+        "probability_10_plus": 0.0683,
+        "probability_15_plus": 0.01,
+        "ownership_percent": 32.3
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
@@ -349,59 +373,31 @@
     "principle": "Strategic captain utility selects who is doubled; ceiling, haul, ownership and uncertainty terms are never added to displayed or route expected points."
   },
   "chip_recommendation": {
-    "action": "play",
-    "chip": "3xc",
-    "chip_name": "Triple Captain",
-    "gameweek": 14,
-    "incremental_expected_points": 5.985,
-    "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
-    "captain_player_id": 411
+    "action": "hold",
+    "chip": null,
+    "chip_name": null,
+    "gameweek": 15,
+    "incremental_expected_points": null,
+    "reason": "No available chip has a sufficient edge in the target Gameweek.",
+    "next_planned_use": {
+      "chip": "3xc",
+      "chip_name": "Triple Captain",
+      "gameweek": 16,
+      "incremental_expected_points": 6.403
+    }
   },
   "six_gameweek_plan": {
     "status": "ready",
     "horizon_gameweeks": [
-      14,
       15,
       16,
       17,
       18,
-      19
+      19,
+      20
     ],
-    "net_gain_vs_hold": 31.176,
+    "net_gain_vs_hold": 21.621,
     "gameweek_plan": [
-      {
-        "gameweek": 14,
-        "transfers": [
-          {
-            "sell_player_id": 277,
-            "buy_player_id": 4,
-            "sell_price": 3.9,
-            "buy_price": 8.2,
-            "sell": "Egan",
-            "buy": "Gabriel"
-          }
-        ],
-        "free_transfers_before": 1,
-        "hit_cost": 0,
-        "bank_after": 4.1,
-        "lineup_expected_points": 56.934,
-        "net_expected_points": 56.934,
-        "captain_player_id": 411,
-        "captain": "Haaland",
-        "starter_player_ids": [
-          109,
-          60,
-          4,
-          31,
-          68,
-          366,
-          411,
-          346,
-          249,
-          124,
-          290
-        ]
-      },
       {
         "gameweek": 15,
         "transfers": [
@@ -416,16 +412,16 @@
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 0.7,
-        "lineup_expected_points": 53.235,
-        "net_expected_points": 53.235,
+        "bank_after": 0.9,
+        "lineup_expected_points": 54.271,
+        "net_expected_points": 54.271,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
           109,
           4,
           60,
-          388,
+          31,
           366,
           480,
           411,
@@ -449,7 +445,7 @@
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 1.4,
+        "bank_after": 1.6,
         "lineup_expected_points": 61.715,
         "net_expected_points": 61.715,
         "captain_player_id": 411,
@@ -482,7 +478,7 @@
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 1.0,
+        "bank_after": 1.2,
         "lineup_expected_points": 58.003,
         "net_expected_points": 58.003,
         "captain_player_id": 411,
@@ -515,7 +511,7 @@
         ],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 0.6,
+        "bank_after": 0.8,
         "lineup_expected_points": 59.802,
         "net_expected_points": 59.802,
         "captain_player_id": 411,
@@ -539,7 +535,7 @@
         "transfers": [],
         "free_transfers_before": 1,
         "hit_cost": 0,
-        "bank_after": 0.6,
+        "bank_after": 0.8,
         "lineup_expected_points": 60.232,
         "net_expected_points": 60.232,
         "captain_player_id": 411,
@@ -557,6 +553,30 @@
           124,
           249
         ]
+      },
+      {
+        "gameweek": 20,
+        "transfers": [],
+        "free_transfers_before": 2,
+        "hit_cost": 0,
+        "bank_after": 0.8,
+        "lineup_expected_points": 57.863,
+        "net_expected_points": 57.863,
+        "captain_player_id": 411,
+        "captain": "Haaland",
+        "starter_player_ids": [
+          385,
+          4,
+          60,
+          566,
+          480,
+          366,
+          411,
+          453,
+          249,
+          346,
+          124
+        ]
       }
     ]
   },
@@ -565,7 +585,7 @@
     {
       "code": "opposing_player_correlation",
       "severity": "low",
-      "message": "The starting XI contains negatively correlated opposing players: Hill / Slater. This affects variance, not mean expected points."
+      "message": "The starting XI contains negatively correlated opposing players: Verbruggen / Barry, Konsa / Tavernier, Gabriel / Tavernier. This affects variance, not mean expected points."
     },
     {
       "code": "provider_plan_blocked",
@@ -575,7 +595,7 @@
     {
       "code": "expired_context",
       "severity": "low",
-      "message": "55528 external-context signals have expired and are excluded."
+      "message": "55808 external-context signals have expired and are excluded."
     }
   ],
   "providers": [
@@ -597,16 +617,16 @@
     }
   ],
   "source_freshness": {
-    "official_fpl_generated_at": "2026-12-05T07:51:55+00:00",
-    "external_context_generated_at": "2026-12-05T08:31:13+00:00",
-    "active_external_signals": 880,
-    "expired_external_signals": 55528
+    "official_fpl_generated_at": "2026-12-05T20:32:49+00:00",
+    "external_context_generated_at": "2026-12-05T20:33:59+00:00",
+    "active_external_signals": 600,
+    "expired_external_signals": 55808
   },
   "fixture_schedule_monitor": {
-    "generated_at": "2026-12-05T07:51:55+00:00",
+    "generated_at": "2026-12-05T20:32:49+00:00",
     "status": "ready",
     "source": "official_fpl_fixture_schedule",
-    "monitored_from_gameweek": 14,
+    "monitored_from_gameweek": 15,
     "monitored_through_gameweek": 38,
     "next_double_gameweek": null,
     "next_blank_gameweek": null,
@@ -631,146 +651,6 @@
   },
   "fixture_signature": [
     [
-      14,
-      "131",
-      2,
-      8,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "131",
-      8,
-      2,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "132",
-      3,
-      11,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "132",
-      11,
-      3,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "133",
-      4,
-      15,
-      "2026-12-05T20:00:00Z"
-    ],
-    [
-      14,
-      "133",
-      15,
-      4,
-      "2026-12-05T20:00:00Z"
-    ],
-    [
-      14,
-      "134",
-      6,
-      14,
-      "2026-12-05T12:30:00Z"
-    ],
-    [
-      14,
-      "134",
-      14,
-      6,
-      "2026-12-05T12:30:00Z"
-    ],
-    [
-      14,
-      "135",
-      9,
-      10,
-      "2026-12-06T14:00:00Z"
-    ],
-    [
-      14,
-      "135",
-      10,
-      9,
-      "2026-12-06T14:00:00Z"
-    ],
-    [
-      14,
-      "136",
-      12,
-      13,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "136",
-      13,
-      12,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "137",
-      7,
-      16,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "137",
-      16,
-      7,
-      "2026-12-05T15:00:00Z"
-    ],
-    [
-      14,
-      "138",
-      17,
-      20,
-      "2026-12-06T14:00:00Z"
-    ],
-    [
-      14,
-      "138",
-      20,
-      17,
-      "2026-12-06T14:00:00Z"
-    ],
-    [
-      14,
-      "139",
-      5,
-      18,
-      "2026-12-05T17:30:00Z"
-    ],
-    [
-      14,
-      "139",
-      18,
-      5,
-      "2026-12-05T17:30:00Z"
-    ],
-    [
-      14,
-      "140",
-      1,
-      19,
-      "2026-12-06T16:30:00Z"
-    ],
-    [
-      14,
-      "140",
-      19,
-      1,
-      "2026-12-06T16:30:00Z"
-    ],
-    [
       15,
       "141",
       1,
@@ -1469,13 +1349,152 @@
       20,
       11,
       "2027-01-02T15:00:00Z"
+    ],
+    [
+      20,
+      "191",
+      1,
+      4,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "191",
+      4,
+      1,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "192",
+      3,
+      5,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "192",
+      5,
+      3,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "193",
+      6,
+      8,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "193",
+      8,
+      6,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "194",
+      2,
+      9,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "194",
+      9,
+      2,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "195",
+      10,
+      19,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "195",
+      19,
+      10,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "196",
+      7,
+      12,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "196",
+      12,
+      7,
+      "2027-01-06T19:30:00Z"
+    ],
+    [
+      20,
+      "197",
+      13,
+      15,
+      "2027-01-06T20:15:00Z"
+    ],
+    [
+      20,
+      "197",
+      15,
+      13,
+      "2027-01-06T20:15:00Z"
+    ],
+    [
+      20,
+      "198",
+      16,
+      17,
+      "2027-01-07T20:00:00Z"
+    ],
+    [
+      20,
+      "198",
+      17,
+      16,
+      "2027-01-07T20:00:00Z"
+    ],
+    [
+      20,
+      "199",
+      11,
+      18,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "199",
+      18,
+      11,
+      "2027-01-05T19:30:00Z"
+    ],
+    [
+      20,
+      "200",
+      14,
+      20,
+      "2027-01-05T20:15:00Z"
+    ],
+    [
+      20,
+      "200",
+      20,
+      14,
+      "2027-01-05T20:15:00Z"
     ]
   ],
   "deadline_freeze": {
-    "status": "frozen",
+    "status": "waiting_for_freeze_window",
     "window_hours": 8,
-    "immutable_snapshot": "prospective/gw14/20261205T083113Z.json",
-    "snapshot_created_this_run": "prospective/gw14/20261205T083113Z.json"
+    "immutable_snapshot": null
   },
   "decision_validation": {
     "status": "passed",
@@ -1497,19 +1516,31 @@
     "principle": "GW1 uses launch validation; later Gameweeks validate the registered squad, legal weekly selection and transfer robustness directly."
   },
   "operational_readiness": {
-    "advice_level": "final",
-    "firm_advice_allowed": true,
+    "advice_level": "provisional",
+    "firm_advice_allowed": false,
     "validation_passed": true,
     "blocking_reasons": [],
     "late_team_news_review": {
-      "status": "required_before_action",
-      "required": true,
+      "status": "not_due",
+      "required": false,
       "reason": "API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation."
     }
   },
   "advisory_only": true,
   "automatic_fpl_actions": false,
   "material_changes": [
+    {
+      "type": "target_gameweek",
+      "summary": "Target Gameweek changed",
+      "before": 14,
+      "after": 15
+    },
+    {
+      "type": "deadline_time",
+      "summary": "Deadline changed",
+      "before": "2026-12-05T11:00:00+00:00",
+      "after": "2026-12-12T13:30:00+00:00"
+    },
     {
       "type": "starting_xi",
       "summary": "Starting XI changed",
@@ -1522,32 +1553,63 @@
         366,
         411,
         346,
-        124,
         249,
+        124,
         290
       ],
       "after": [
         109,
-        60,
         4,
+        60,
         31,
-        68,
         366,
+        480,
         411,
-        346,
-        249,
         124,
-        290
+        249,
+        346,
+        68
+      ]
+    },
+    {
+      "type": "vice_captain",
+      "summary": "Vice-captain changed",
+      "before": 68,
+      "after": 366
+    },
+    {
+      "type": "transfers",
+      "summary": "Transfer recommendation changed",
+      "before": [
+        [
+          277,
+          4
+        ]
+      ],
+      "after": [
+        [
+          290,
+          480
+        ]
       ]
     },
     {
       "type": "chip",
       "summary": "Chip recommendation changed",
       "before": {
+        "action": "play",
+        "chip": "3xc",
+        "chip_name": "Triple Captain",
+        "gameweek": 14,
+        "incremental_expected_points": 5.985,
+        "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
+        "captain_player_id": 411
+      },
+      "after": {
         "action": "hold",
         "chip": null,
         "chip_name": null,
-        "gameweek": 14,
+        "gameweek": 15,
         "incremental_expected_points": null,
         "reason": "No available chip has a sufficient edge in the target Gameweek.",
         "next_planned_use": {
@@ -1556,21 +1618,1718 @@
           "gameweek": 16,
           "incremental_expected_points": 6.403
         }
-      },
-      "after": {
-        "action": "play",
-        "chip": "3xc",
-        "chip_name": "Triple Captain",
-        "gameweek": 14,
-        "incremental_expected_points": 5.985,
-        "reason": "The single-Gameweek projected gain clears the save threshold; Bench Boost and Triple Captain do not require a Double Gameweek.",
-        "captain_player_id": 411
       }
+    },
+    {
+      "type": "fixture_signature",
+      "summary": "Fixture information changed",
+      "before": [
+        [
+          14,
+          "131",
+          2,
+          8,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "131",
+          8,
+          2,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "132",
+          3,
+          11,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "132",
+          11,
+          3,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "133",
+          4,
+          15,
+          "2026-12-05T20:00:00Z"
+        ],
+        [
+          14,
+          "133",
+          15,
+          4,
+          "2026-12-05T20:00:00Z"
+        ],
+        [
+          14,
+          "134",
+          6,
+          14,
+          "2026-12-05T12:30:00Z"
+        ],
+        [
+          14,
+          "134",
+          14,
+          6,
+          "2026-12-05T12:30:00Z"
+        ],
+        [
+          14,
+          "135",
+          9,
+          10,
+          "2026-12-06T14:00:00Z"
+        ],
+        [
+          14,
+          "135",
+          10,
+          9,
+          "2026-12-06T14:00:00Z"
+        ],
+        [
+          14,
+          "136",
+          12,
+          13,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "136",
+          13,
+          12,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "137",
+          7,
+          16,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "137",
+          16,
+          7,
+          "2026-12-05T15:00:00Z"
+        ],
+        [
+          14,
+          "138",
+          17,
+          20,
+          "2026-12-06T14:00:00Z"
+        ],
+        [
+          14,
+          "138",
+          20,
+          17,
+          "2026-12-06T14:00:00Z"
+        ],
+        [
+          14,
+          "139",
+          5,
+          18,
+          "2026-12-05T17:30:00Z"
+        ],
+        [
+          14,
+          "139",
+          18,
+          5,
+          "2026-12-05T17:30:00Z"
+        ],
+        [
+          14,
+          "140",
+          1,
+          19,
+          "2026-12-06T16:30:00Z"
+        ],
+        [
+          14,
+          "140",
+          19,
+          1,
+          "2026-12-06T16:30:00Z"
+        ],
+        [
+          15,
+          "141",
+          1,
+          3,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "141",
+          3,
+          1,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "142",
+          5,
+          9,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "142",
+          9,
+          5,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "143",
+          2,
+          7,
+          "2026-12-13T16:30:00Z"
+        ],
+        [
+          15,
+          "143",
+          7,
+          2,
+          "2026-12-13T16:30:00Z"
+        ],
+        [
+          15,
+          "144",
+          8,
+          16,
+          "2026-12-13T19:00:00Z"
+        ],
+        [
+          15,
+          "144",
+          16,
+          8,
+          "2026-12-13T19:00:00Z"
+        ],
+        [
+          15,
+          "145",
+          4,
+          10,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "145",
+          10,
+          4,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "146",
+          11,
+          19,
+          "2026-12-14T20:00:00Z"
+        ],
+        [
+          15,
+          "146",
+          19,
+          11,
+          "2026-12-14T20:00:00Z"
+        ],
+        [
+          15,
+          "147",
+          12,
+          17,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "147",
+          17,
+          12,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "148",
+          13,
+          14,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "148",
+          14,
+          13,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "149",
+          6,
+          15,
+          "2026-12-12T17:30:00Z"
+        ],
+        [
+          15,
+          "149",
+          15,
+          6,
+          "2026-12-12T17:30:00Z"
+        ],
+        [
+          15,
+          "150",
+          18,
+          20,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "150",
+          20,
+          18,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          16,
+          "151",
+          1,
+          16,
+          "2026-12-20T16:30:00Z"
+        ],
+        [
+          16,
+          "151",
+          16,
+          1,
+          "2026-12-20T16:30:00Z"
+        ],
+        [
+          16,
+          "152",
+          3,
+          7,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "152",
+          7,
+          3,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "153",
+          4,
+          17,
+          "2026-12-19T12:30:00Z"
+        ],
+        [
+          16,
+          "153",
+          17,
+          4,
+          "2026-12-19T12:30:00Z"
+        ],
+        [
+          16,
+          "154",
+          5,
+          12,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "154",
+          12,
+          5,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "155",
+          2,
+          6,
+          "2026-12-21T20:00:00Z"
+        ],
+        [
+          16,
+          "155",
+          6,
+          2,
+          "2026-12-21T20:00:00Z"
+        ],
+        [
+          16,
+          "156",
+          10,
+          13,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "156",
+          13,
+          10,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "157",
+          14,
+          19,
+          "2026-12-19T17:30:00Z"
+        ],
+        [
+          16,
+          "157",
+          19,
+          14,
+          "2026-12-19T17:30:00Z"
+        ],
+        [
+          16,
+          "158",
+          11,
+          15,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "158",
+          15,
+          11,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "159",
+          9,
+          18,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "159",
+          18,
+          9,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "160",
+          8,
+          20,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "160",
+          20,
+          8,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          17,
+          "161",
+          2,
+          13,
+          "2026-12-26T12:30:00Z"
+        ],
+        [
+          17,
+          "161",
+          13,
+          2,
+          "2026-12-26T12:30:00Z"
+        ],
+        [
+          17,
+          "162",
+          6,
+          7,
+          "2026-12-27T14:00:00Z"
+        ],
+        [
+          17,
+          "162",
+          7,
+          6,
+          "2026-12-27T14:00:00Z"
+        ],
+        [
+          17,
+          "163",
+          1,
+          8,
+          "2026-12-27T19:00:00Z"
+        ],
+        [
+          17,
+          "163",
+          8,
+          1,
+          "2026-12-27T19:00:00Z"
+        ],
+        [
+          17,
+          "164",
+          9,
+          20,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "164",
+          20,
+          9,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "165",
+          5,
+          10,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "165",
+          10,
+          5,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "166",
+          11,
+          14,
+          "2026-12-26T17:30:00Z"
+        ],
+        [
+          17,
+          "166",
+          14,
+          11,
+          "2026-12-26T17:30:00Z"
+        ],
+        [
+          17,
+          "167",
+          4,
+          12,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "167",
+          12,
+          4,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "168",
+          16,
+          18,
+          "2026-12-27T16:30:00Z"
+        ],
+        [
+          17,
+          "168",
+          18,
+          16,
+          "2026-12-27T16:30:00Z"
+        ],
+        [
+          17,
+          "169",
+          15,
+          17,
+          "2026-12-26T20:00:00Z"
+        ],
+        [
+          17,
+          "169",
+          17,
+          15,
+          "2026-12-26T20:00:00Z"
+        ],
+        [
+          17,
+          "170",
+          3,
+          19,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "170",
+          19,
+          3,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          18,
+          "171",
+          2,
+          14,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "171",
+          14,
+          2,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "172",
+          4,
+          7,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "172",
+          7,
+          4,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "173",
+          3,
+          8,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "173",
+          8,
+          3,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "174",
+          9,
+          15,
+          "2026-12-29T20:15:00Z"
+        ],
+        [
+          18,
+          "174",
+          15,
+          9,
+          "2026-12-29T20:15:00Z"
+        ],
+        [
+          18,
+          "175",
+          1,
+          10,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "175",
+          10,
+          1,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "176",
+          11,
+          13,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "176",
+          13,
+          11,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "177",
+          6,
+          12,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "177",
+          12,
+          6,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "178",
+          16,
+          20,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "178",
+          20,
+          16,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "179",
+          17,
+          18,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "179",
+          18,
+          17,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "180",
+          5,
+          19,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "180",
+          19,
+          5,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          19,
+          "181",
+          1,
+          12,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "181",
+          12,
+          1,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "182",
+          2,
+          3,
+          "2027-01-02T17:30:00Z"
+        ],
+        [
+          19,
+          "182",
+          3,
+          2,
+          "2027-01-02T17:30:00Z"
+        ],
+        [
+          19,
+          "183",
+          4,
+          8,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "183",
+          8,
+          4,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "184",
+          5,
+          16,
+          "2027-01-02T12:30:00Z"
+        ],
+        [
+          19,
+          "184",
+          16,
+          5,
+          "2027-01-02T12:30:00Z"
+        ],
+        [
+          19,
+          "185",
+          6,
+          17,
+          "2027-01-03T14:00:00Z"
+        ],
+        [
+          19,
+          "185",
+          17,
+          6,
+          "2027-01-03T14:00:00Z"
+        ],
+        [
+          19,
+          "186",
+          9,
+          13,
+          "2027-01-01T20:00:00Z"
+        ],
+        [
+          19,
+          "186",
+          13,
+          9,
+          "2027-01-01T20:00:00Z"
+        ],
+        [
+          19,
+          "187",
+          7,
+          14,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "187",
+          14,
+          7,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "188",
+          15,
+          19,
+          "2027-01-03T16:30:00Z"
+        ],
+        [
+          19,
+          "188",
+          19,
+          15,
+          "2027-01-03T16:30:00Z"
+        ],
+        [
+          19,
+          "189",
+          10,
+          18,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "189",
+          18,
+          10,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "190",
+          11,
+          20,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "190",
+          20,
+          11,
+          "2027-01-02T15:00:00Z"
+        ]
+      ],
+      "after": [
+        [
+          15,
+          "141",
+          1,
+          3,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "141",
+          3,
+          1,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "142",
+          5,
+          9,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "142",
+          9,
+          5,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "143",
+          2,
+          7,
+          "2026-12-13T16:30:00Z"
+        ],
+        [
+          15,
+          "143",
+          7,
+          2,
+          "2026-12-13T16:30:00Z"
+        ],
+        [
+          15,
+          "144",
+          8,
+          16,
+          "2026-12-13T19:00:00Z"
+        ],
+        [
+          15,
+          "144",
+          16,
+          8,
+          "2026-12-13T19:00:00Z"
+        ],
+        [
+          15,
+          "145",
+          4,
+          10,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "145",
+          10,
+          4,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "146",
+          11,
+          19,
+          "2026-12-14T20:00:00Z"
+        ],
+        [
+          15,
+          "146",
+          19,
+          11,
+          "2026-12-14T20:00:00Z"
+        ],
+        [
+          15,
+          "147",
+          12,
+          17,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "147",
+          17,
+          12,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "148",
+          13,
+          14,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "148",
+          14,
+          13,
+          "2026-12-12T15:00:00Z"
+        ],
+        [
+          15,
+          "149",
+          6,
+          15,
+          "2026-12-12T17:30:00Z"
+        ],
+        [
+          15,
+          "149",
+          15,
+          6,
+          "2026-12-12T17:30:00Z"
+        ],
+        [
+          15,
+          "150",
+          18,
+          20,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          15,
+          "150",
+          20,
+          18,
+          "2026-12-13T14:00:00Z"
+        ],
+        [
+          16,
+          "151",
+          1,
+          16,
+          "2026-12-20T16:30:00Z"
+        ],
+        [
+          16,
+          "151",
+          16,
+          1,
+          "2026-12-20T16:30:00Z"
+        ],
+        [
+          16,
+          "152",
+          3,
+          7,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "152",
+          7,
+          3,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "153",
+          4,
+          17,
+          "2026-12-19T12:30:00Z"
+        ],
+        [
+          16,
+          "153",
+          17,
+          4,
+          "2026-12-19T12:30:00Z"
+        ],
+        [
+          16,
+          "154",
+          5,
+          12,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "154",
+          12,
+          5,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "155",
+          2,
+          6,
+          "2026-12-21T20:00:00Z"
+        ],
+        [
+          16,
+          "155",
+          6,
+          2,
+          "2026-12-21T20:00:00Z"
+        ],
+        [
+          16,
+          "156",
+          10,
+          13,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "156",
+          13,
+          10,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "157",
+          14,
+          19,
+          "2026-12-19T17:30:00Z"
+        ],
+        [
+          16,
+          "157",
+          19,
+          14,
+          "2026-12-19T17:30:00Z"
+        ],
+        [
+          16,
+          "158",
+          11,
+          15,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "158",
+          15,
+          11,
+          "2026-12-19T15:00:00Z"
+        ],
+        [
+          16,
+          "159",
+          9,
+          18,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "159",
+          18,
+          9,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "160",
+          8,
+          20,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          16,
+          "160",
+          20,
+          8,
+          "2026-12-20T14:00:00Z"
+        ],
+        [
+          17,
+          "161",
+          2,
+          13,
+          "2026-12-26T12:30:00Z"
+        ],
+        [
+          17,
+          "161",
+          13,
+          2,
+          "2026-12-26T12:30:00Z"
+        ],
+        [
+          17,
+          "162",
+          6,
+          7,
+          "2026-12-27T14:00:00Z"
+        ],
+        [
+          17,
+          "162",
+          7,
+          6,
+          "2026-12-27T14:00:00Z"
+        ],
+        [
+          17,
+          "163",
+          1,
+          8,
+          "2026-12-27T19:00:00Z"
+        ],
+        [
+          17,
+          "163",
+          8,
+          1,
+          "2026-12-27T19:00:00Z"
+        ],
+        [
+          17,
+          "164",
+          9,
+          20,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "164",
+          20,
+          9,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "165",
+          5,
+          10,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "165",
+          10,
+          5,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "166",
+          11,
+          14,
+          "2026-12-26T17:30:00Z"
+        ],
+        [
+          17,
+          "166",
+          14,
+          11,
+          "2026-12-26T17:30:00Z"
+        ],
+        [
+          17,
+          "167",
+          4,
+          12,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "167",
+          12,
+          4,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "168",
+          16,
+          18,
+          "2026-12-27T16:30:00Z"
+        ],
+        [
+          17,
+          "168",
+          18,
+          16,
+          "2026-12-27T16:30:00Z"
+        ],
+        [
+          17,
+          "169",
+          15,
+          17,
+          "2026-12-26T20:00:00Z"
+        ],
+        [
+          17,
+          "169",
+          17,
+          15,
+          "2026-12-26T20:00:00Z"
+        ],
+        [
+          17,
+          "170",
+          3,
+          19,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          17,
+          "170",
+          19,
+          3,
+          "2026-12-26T15:00:00Z"
+        ],
+        [
+          18,
+          "171",
+          2,
+          14,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "171",
+          14,
+          2,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "172",
+          4,
+          7,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "172",
+          7,
+          4,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "173",
+          3,
+          8,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "173",
+          8,
+          3,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "174",
+          9,
+          15,
+          "2026-12-29T20:15:00Z"
+        ],
+        [
+          18,
+          "174",
+          15,
+          9,
+          "2026-12-29T20:15:00Z"
+        ],
+        [
+          18,
+          "175",
+          1,
+          10,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "175",
+          10,
+          1,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "176",
+          11,
+          13,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "176",
+          13,
+          11,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "177",
+          6,
+          12,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "177",
+          12,
+          6,
+          "2026-12-30T20:15:00Z"
+        ],
+        [
+          18,
+          "178",
+          16,
+          20,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "178",
+          20,
+          16,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "179",
+          17,
+          18,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "179",
+          18,
+          17,
+          "2026-12-30T19:30:00Z"
+        ],
+        [
+          18,
+          "180",
+          5,
+          19,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          18,
+          "180",
+          19,
+          5,
+          "2026-12-29T19:30:00Z"
+        ],
+        [
+          19,
+          "181",
+          1,
+          12,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "181",
+          12,
+          1,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "182",
+          2,
+          3,
+          "2027-01-02T17:30:00Z"
+        ],
+        [
+          19,
+          "182",
+          3,
+          2,
+          "2027-01-02T17:30:00Z"
+        ],
+        [
+          19,
+          "183",
+          4,
+          8,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "183",
+          8,
+          4,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "184",
+          5,
+          16,
+          "2027-01-02T12:30:00Z"
+        ],
+        [
+          19,
+          "184",
+          16,
+          5,
+          "2027-01-02T12:30:00Z"
+        ],
+        [
+          19,
+          "185",
+          6,
+          17,
+          "2027-01-03T14:00:00Z"
+        ],
+        [
+          19,
+          "185",
+          17,
+          6,
+          "2027-01-03T14:00:00Z"
+        ],
+        [
+          19,
+          "186",
+          9,
+          13,
+          "2027-01-01T20:00:00Z"
+        ],
+        [
+          19,
+          "186",
+          13,
+          9,
+          "2027-01-01T20:00:00Z"
+        ],
+        [
+          19,
+          "187",
+          7,
+          14,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "187",
+          14,
+          7,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "188",
+          15,
+          19,
+          "2027-01-03T16:30:00Z"
+        ],
+        [
+          19,
+          "188",
+          19,
+          15,
+          "2027-01-03T16:30:00Z"
+        ],
+        [
+          19,
+          "189",
+          10,
+          18,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "189",
+          18,
+          10,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "190",
+          11,
+          20,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          19,
+          "190",
+          20,
+          11,
+          "2027-01-02T15:00:00Z"
+        ],
+        [
+          20,
+          "191",
+          1,
+          4,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "191",
+          4,
+          1,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "192",
+          3,
+          5,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "192",
+          5,
+          3,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "193",
+          6,
+          8,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "193",
+          8,
+          6,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "194",
+          2,
+          9,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "194",
+          9,
+          2,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "195",
+          10,
+          19,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "195",
+          19,
+          10,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "196",
+          7,
+          12,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "196",
+          12,
+          7,
+          "2027-01-06T19:30:00Z"
+        ],
+        [
+          20,
+          "197",
+          13,
+          15,
+          "2027-01-06T20:15:00Z"
+        ],
+        [
+          20,
+          "197",
+          15,
+          13,
+          "2027-01-06T20:15:00Z"
+        ],
+        [
+          20,
+          "198",
+          16,
+          17,
+          "2027-01-07T20:00:00Z"
+        ],
+        [
+          20,
+          "198",
+          17,
+          16,
+          "2027-01-07T20:00:00Z"
+        ],
+        [
+          20,
+          "199",
+          11,
+          18,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "199",
+          18,
+          11,
+          "2027-01-05T19:30:00Z"
+        ],
+        [
+          20,
+          "200",
+          14,
+          20,
+          "2027-01-05T20:15:00Z"
+        ],
+        [
+          20,
+          "200",
+          20,
+          14,
+          "2027-01-05T20:15:00Z"
+        ]
+      ]
+    },
+    {
+      "type": "advice_level",
+      "summary": "Deadline advice stage changed",
+      "before": "final",
+      "after": "provisional"
+    },
+    {
+      "type": "firm_advice_allowed",
+      "summary": "Firm-advice safety gate changed",
+      "before": true,
+      "after": false
+    },
+    {
+      "type": "lineup_correlation",
+      "summary": "Starting XI correlation exposure changed",
+      "before": 0.0885,
+      "after": 0.64
     }
   ],
   "material_change": true,
-  "change_summary": "Starting XI changed Chip recommendation changed",
-  "decision_fingerprint": "0467dfd902c4be9324393f300c9100bfc704d8607837f6920bf588cc0d537126",
-  "archive_created_this_run": "operations/gw14/20261205T083113Z.json",
-  "archive_markdown_created_this_run": "operations/gw14/20261205T083113Z.md"
+  "change_summary": "Target Gameweek changed Deadline changed Starting XI changed Vice-captain changed Transfer recommendation changed Chip recommendation changed Fixture information changed Deadline advice stage changed Firm-advice safety gate changed Starting XI correlation exposure changed",
+  "decision_fingerprint": "381f4c254fd2d7fa3b1e1165f869366e3e31a941a853b29c32d2047c71a9d849",
+  "archive_created_this_run": "operations/gw15/20261205T203359Z.json",
+  "archive_markdown_created_this_run": "operations/gw15/20261205T203359Z.md"
 }
