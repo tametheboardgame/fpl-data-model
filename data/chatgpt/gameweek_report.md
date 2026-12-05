@@ -1,9 +1,9 @@
 # FPL Gameweek 15 Deadline Report
 
 Status: ready
-Generated: 2026-12-05T20:33:59+00:00
+Generated: 2026-12-05T20:57:56+00:00
 UK deadline: 2026-12-12T13:30:00+00:00
-Hours remaining: 160.934
+Hours remaining: 160.534
 Advice level: provisional
 Firm advice allowed: False
 
@@ -12,32 +12,32 @@ Firm advice allowed: False
 Transfers: Slater to Gibbs-White
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Hold
+Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.285 xPts)
-- Gabriel (Arsenal, 5.009 xPts)
-- Hill (Bournemouth, 4.069 xPts)
-- Konsa (Arsenal, 3.003 xPts)
-- Wirtz (Liverpool, 5.02 xPts)
+- Verbruggen (Brighton, 4.342 xPts)
+- Gabriel (Arsenal, 5.157 xPts)
+- Hill (Bournemouth, 4.022 xPts)
+- Konsa (Arsenal, 3.141 xPts)
+- Wirtz (Liverpool, 5.016 xPts)
 - Gibbs-White (Nott'm Forest, 4.745 xPts)
-- Haaland (Man City, 5.988 xPts)
-- Groß (Brighton, 4.585 xPts)
-- Barry (Everton, 4.049 xPts)
-- Calvert-Lewin (Leeds, 4.003 xPts)
-- Tavernier (Bournemouth, 3.42 xPts)
+- Haaland (Man City, 6.164 xPts)
+- Groß (Brighton, 4.635 xPts)
+- Barry (Everton, 3.99 xPts)
+- Calvert-Lewin (Leeds, 3.981 xPts)
+- Tavernier (Bournemouth, 3.329 xPts)
 
-Captain: Haaland (5.988 mean xPts; strategic score 7.0871)
-Vice-captain: Wirtz (5.02 mean xPts; strategic score 5.5667)
+Captain: Haaland (6.164 mean xPts; strategic score 7.2782)
+Vice-captain: Wirtz (5.016 mean xPts; strategic score 5.5623)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (3.123 xPts)
-2. Guéhi (2.955 xPts)
-3. Thomas (2.679 xPts)
-4. Steele (0.008 xPts)
+1. Schade (3.163 xPts)
+2. Guéhi (2.985 xPts)
+3. Thomas (2.605 xPts)
+4. Steele (0.012 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,16 +46,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Target Gameweek changed
-- Deadline changed
-- Starting XI changed
-- Vice-captain changed
-- Transfer recommendation changed
 - Chip recommendation changed
-- Fixture information changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
-- Starting XI correlation exposure changed
 
 ## Warnings
 
