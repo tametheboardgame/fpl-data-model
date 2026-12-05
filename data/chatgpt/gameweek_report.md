@@ -1,9 +1,9 @@
 # FPL Gameweek 14 Deadline Report
 
 Status: ready
-Generated: 2026-12-05T07:52:47+00:00
+Generated: 2026-12-05T08:31:13+00:00
 UK deadline: 2026-12-05T11:00:00+00:00
-Hours remaining: 3.12
+Hours remaining: 2.48
 Advice level: final
 Firm advice allowed: True
 
@@ -12,32 +12,32 @@ Firm advice allowed: True
 Transfers: Egan to Gabriel
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Hold
+Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.918 xPts)
-- Hill (Bournemouth, 5.336 xPts)
+- Verbruggen (Brighton, 3.976 xPts)
+- Hill (Bournemouth, 5.518 xPts)
 - Gabriel (Arsenal, 4.967 xPts)
-- Konsa (Arsenal, 2.85 xPts)
-- Tavernier (Bournemouth, 4.981 xPts)
-- Wirtz (Liverpool, 4.685 xPts)
-- Haaland (Man City, 5.853 xPts)
-- Calvert-Lewin (Leeds, 4.987 xPts)
-- Groß (Brighton, 4.664 xPts)
-- Barry (Everton, 4.653 xPts)
-- Slater (Hull City, 2.975 xPts)
+- Konsa (Arsenal, 2.93 xPts)
+- Tavernier (Bournemouth, 5.112 xPts)
+- Wirtz (Liverpool, 4.743 xPts)
+- Haaland (Man City, 5.985 xPts)
+- Calvert-Lewin (Leeds, 5.089 xPts)
+- Barry (Everton, 4.693 xPts)
+- Groß (Brighton, 4.658 xPts)
+- Slater (Hull City, 2.926 xPts)
 
-Captain: Haaland (5.853 mean xPts; strategic score 6.9438)
-Vice-captain: Tavernier (4.981 mean xPts; strategic score 5.7524)
+Captain: Haaland (5.985 mean xPts; strategic score 7.0873)
+Vice-captain: Tavernier (5.112 mean xPts; strategic score 5.8999)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (2.895 xPts)
-2. Guéhi (2.678 xPts)
-3. Thomas (2.415 xPts)
-4. Steele (0.0 xPts)
+1. Schade (2.888 xPts)
+2. Guéhi (2.694 xPts)
+3. Thomas (2.304 xPts)
+4. Steele (0.004 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -48,7 +48,6 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 - Starting XI changed
 - Chip recommendation changed
-- Deadline advice stage changed
 
 ## Warnings
 
@@ -64,6 +63,6 @@ API-Football is plan-blocked, so check official club news and trusted predicted 
 ## Deadline snapshot
 
 Freeze status: frozen
-Immutable snapshot: prospective/gw14/20261205T075247Z.json
+Immutable snapshot: prospective/gw14/20261205T083113Z.json
 
 This report is advisory only. No transfers, chips or team changes are made automatically.
