@@ -1,9 +1,9 @@
 # FPL Gameweek 15 Deadline Report
 
 Status: ready
-Generated: 2026-12-06T08:17:24+00:00
+Generated: 2026-12-06T20:36:11+00:00
 UK deadline: 2026-12-12T13:30:00+00:00
-Hours remaining: 149.21
+Hours remaining: 136.897
 Advice level: provisional
 Firm advice allowed: False
 
@@ -12,32 +12,32 @@ Firm advice allowed: False
 Transfers: Slater to Gibbs-White
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Triple Captain
+Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.34 xPts)
-- Gabriel (Arsenal, 5.154 xPts)
-- Hill (Bournemouth, 4.023 xPts)
-- Konsa (Arsenal, 3.139 xPts)
-- Wirtz (Liverpool, 5.016 xPts)
+- Verbruggen (Brighton, 4.28 xPts)
+- Gabriel (Arsenal, 5.012 xPts)
+- Hill (Bournemouth, 4.067 xPts)
+- Konsa (Arsenal, 3.005 xPts)
+- Wirtz (Liverpool, 4.963 xPts)
 - Gibbs-White (Nott'm Forest, 4.745 xPts)
-- Haaland (Man City, 6.167 xPts)
-- Groß (Brighton, 4.634 xPts)
-- Barry (Everton, 3.991 xPts)
-- Calvert-Lewin (Leeds, 3.982 xPts)
-- Tavernier (Bournemouth, 3.331 xPts)
+- Haaland (Man City, 5.976 xPts)
+- Groß (Brighton, 4.581 xPts)
+- Barry (Everton, 4.054 xPts)
+- Calvert-Lewin (Leeds, 4.029 xPts)
+- Tavernier (Bournemouth, 3.418 xPts)
 
-Captain: Haaland (6.167 mean xPts; strategic score 7.2815)
-Vice-captain: Wirtz (5.016 mean xPts; strategic score 5.5623)
+Captain: Haaland (5.976 mean xPts; strategic score 7.0741)
+Vice-captain: Wirtz (4.963 mean xPts; strategic score 5.5043)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (3.163 xPts)
-2. Guéhi (2.991 xPts)
-3. Thomas (2.609 xPts)
-4. Steele (0.012 xPts)
+1. Schade (3.12 xPts)
+2. Guéhi (2.952 xPts)
+3. Thomas (2.688 xPts)
+4. Steele (0.007 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -52,7 +52,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 - [LOW] The starting XI contains negatively correlated opposing players: Verbruggen / Barry, Konsa / Tavernier, Gabriel / Tavernier. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 55920 external-context signals have expired and are excluded.
+- [LOW] 56136 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
