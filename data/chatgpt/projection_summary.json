@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:57:56+00:00",
+  "generated_at": "2026-12-06T07:40:08+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -48,15 +48,15 @@
   },
   "simulations_per_player_fixture": 600,
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
-  "player_feature_rows": 677,
+  "player_feature_rows": 679,
   "team_feature_rows": 20,
   "raw_fixture_history_rows": 9265,
   "completed_fixture_history_rows": 8588,
-  "fixture_projection_rows": 4062,
-  "player_horizon_rows": 677,
+  "fixture_projection_rows": 4074,
+  "player_horizon_rows": 679,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 56544,
-  "active_external_context_signal_rows": 736,
+  "active_external_context_signal_rows": 624,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -84,7 +84,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.3,
+      "price": 6.4,
       "expected_points_next_1": 4.88
     },
     {
@@ -132,7 +132,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.6,
+      "price": 5.7,
       "expected_points_next_1": 4.522
     },
     {
@@ -180,7 +180,7 @@
       "web_name": "Hall",
       "team_name": "Newcastle",
       "position": "Defender",
-      "price": 5.1,
+      "price": 5.2,
       "expected_points_next_1": 4.205
     },
     {
@@ -278,7 +278,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.6,
+      "price": 5.7,
       "expected_points_next_3": 14.123
     },
     {
@@ -286,7 +286,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.3,
+      "price": 6.4,
       "expected_points_next_3": 14.072
     },
     {
@@ -400,7 +400,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.3,
+      "price": 6.4,
       "component_expected_points_next_1": 4.503
     },
     {
@@ -456,7 +456,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.6,
+      "price": 5.7,
       "component_expected_points_next_1": 3.813
     },
     {
@@ -528,7 +528,7 @@
       "web_name": "Hall",
       "team_name": "Newcastle",
       "position": "Defender",
-      "price": 5.1,
+      "price": 5.2,
       "component_expected_points_next_1": 3.523
     },
     {
@@ -578,7 +578,7 @@
       "web_name": "Barnes",
       "team_name": "Newcastle",
       "position": "Midfielder",
-      "price": 6.3,
+      "price": 6.4,
       "component_expected_points_next_3": 12.373
     },
     {
@@ -602,7 +602,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.6,
+      "price": 5.7,
       "component_expected_points_next_3": 12.282
     },
     {
