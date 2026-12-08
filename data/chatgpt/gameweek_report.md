@@ -1,43 +1,43 @@
 # FPL Gameweek 15 Deadline Report
 
 Status: ready
-Generated: 2026-12-07T09:03:51+00:00
+Generated: 2026-12-08T02:06:07+00:00
 UK deadline: 2026-12-12T13:30:00+00:00
-Hours remaining: 124.436
+Hours remaining: 107.398
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Slater to Gibbs-White
+Transfers: Schade to Barnes
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.333 xPts)
-- Gabriel (Arsenal, 5.166 xPts)
-- Hill (Bournemouth, 4.028 xPts)
-- Konsa (Arsenal, 3.153 xPts)
-- Wirtz (Liverpool, 5.006 xPts)
-- Gibbs-White (Nott'm Forest, 4.745 xPts)
-- Haaland (Man City, 6.119 xPts)
-- Groß (Brighton, 4.641 xPts)
-- Barry (Everton, 3.998 xPts)
-- Calvert-Lewin (Leeds, 3.993 xPts)
-- Tavernier (Bournemouth, 3.323 xPts)
+- Verbruggen (Brighton, 4.259 xPts)
+- Gabriel (Arsenal, 5.06 xPts)
+- Hill (Bournemouth, 4.239 xPts)
+- Konsa (Arsenal, 2.915 xPts)
+- Wirtz (Liverpool, 5.138 xPts)
+- Barnes (Newcastle, 4.853 xPts)
+- Haaland (Man City, 5.616 xPts)
+- Calvert-Lewin (Leeds, 4.216 xPts)
+- Barry (Everton, 4.173 xPts)
+- Groß (Brighton, 4.12 xPts)
+- Tavernier (Bournemouth, 3.46 xPts)
 
-Captain: Haaland (6.119 mean xPts; strategic score 7.2293)
-Vice-captain: Wirtz (5.006 mean xPts; strategic score 5.5514)
+Captain: Haaland (5.616 mean xPts; strategic score 6.7258)
+Vice-captain: Wirtz (5.138 mean xPts; strategic score 5.6705)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Schade (3.209 xPts)
-2. Guéhi (2.97 xPts)
-3. Thomas (2.603 xPts)
-4. Steele (0.011 xPts)
+1. Slater (3.007 xPts)
+2. Guéhi (2.852 xPts)
+3. Thomas (2.577 xPts)
+4. Steele (0.009 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,7 +46,11 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- No material changes
+- Starting XI changed
+- Bench order changed
+- Transfer recommendation changed
+- Chip recommendation changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
