@@ -1,14 +1,14 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-11T15:03:49+00:00",
-  "status": "review_required",
+  "generated_at": "2026-12-11T15:12:49+00:00",
+  "status": "ready",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
   "target_gameweek": 15,
   "deadline": {
     "deadline_time": "2026-12-12T13:30:00+00:00",
     "deadline_time_uk": "2026-12-12T13:30:00+00:00",
-    "hours_remaining": 22.436
+    "hours_remaining": 22.286
   },
   "recommendation": {
     "selection_source": "registered_team",
@@ -20,7 +20,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 4.8,
-        "expected_points": 4.25,
+        "expected_points": 4.249,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -33,7 +33,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.2,
-        "expected_points": 5.073,
+        "expected_points": 5.072,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -59,7 +59,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.8,
-        "expected_points": 2.93,
+        "expected_points": 2.929,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -72,7 +72,7 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 8.0,
-        "expected_points": 5.145,
+        "expected_points": 5.144,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -85,7 +85,7 @@
         "team_name": "Newcastle",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 5.016,
+        "expected_points": 5.015,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -98,7 +98,7 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.8,
-        "expected_points": 5.62,
+        "expected_points": 5.619,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -124,7 +124,7 @@
         "team_name": "Everton",
         "position": "Forward",
         "price": 5.7,
-        "expected_points": 4.18,
+        "expected_points": 4.181,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -137,7 +137,7 @@
         "team_name": "Brighton",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 4.11,
+        "expected_points": 4.109,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -150,7 +150,7 @@
         "team_name": "Bournemouth",
         "position": "Midfielder",
         "price": 7.0,
-        "expected_points": 3.451,
+        "expected_points": 3.452,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 4.0,
-        "expected_points": 2.583,
+        "expected_points": 2.584,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -218,7 +218,7 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.8,
-      "expected_points": 5.62,
+      "expected_points": 5.619,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -231,7 +231,7 @@
       "team_name": "Liverpool",
       "position": "Midfielder",
       "price": 8.0,
-      "expected_points": 5.145,
+      "expected_points": 5.144,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -244,8 +244,8 @@
     "free_transfers_before": 0,
     "hit_cost": 0,
     "bank_after": 3.8,
-    "expected_points": 53.853,
-    "net_expected_points": 53.853,
+    "expected_points": 53.847,
+    "net_expected_points": 53.847,
     "six_gameweek_net_gain_vs_hold": 12.498,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
@@ -314,23 +314,23 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 5.62,
-      "risk_adjusted_mean_input": 5.62,
-      "strategic_score": 6.7302,
+      "displayed_mean_xpts": 5.619,
+      "risk_adjusted_mean_input": 5.619,
+      "strategic_score": 6.7291,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.1102,
-        "ceiling_contribution": 0.6602,
+        "bounded_strategic_bonus": 1.1101,
+        "ceiling_contribution": 0.6601,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 88.87,
         "availability_confidence": 1.0,
-        "points_p90": 10.3978,
+        "points_p90": 10.3959,
         "probability_10_plus": 0.1267,
         "probability_15_plus": 0.0133,
-        "ownership_percent": 77.1
+        "ownership_percent": 77.2
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
@@ -338,23 +338,23 @@
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 366,
-      "displayed_mean_xpts": 5.145,
-      "risk_adjusted_mean_input": 5.145,
-      "strategic_score": 5.6781,
+      "displayed_mean_xpts": 5.144,
+      "risk_adjusted_mean_input": 5.144,
+      "strategic_score": 5.677,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.5331,
-        "ceiling_contribution": 0.5331,
+        "bounded_strategic_bonus": 0.533,
+        "ceiling_contribution": 0.533,
         "rank_pressure_contribution": 0.0,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 86.24,
         "availability_confidence": 1.0,
-        "points_p90": 9.1839,
+        "points_p90": 9.1821,
         "probability_10_plus": 0.085,
         "probability_15_plus": 0.0067,
-        "ownership_percent": 34.0
+        "ownership_percent": 34.4
       },
       "strategic_utility_available": true,
       "strategic_bonus_is_expected_points": false
@@ -395,8 +395,8 @@
         "free_transfers_before": 0,
         "hit_cost": 0,
         "bank_after": 3.8,
-        "lineup_expected_points": 53.853,
-        "net_expected_points": 53.853,
+        "lineup_expected_points": 53.847,
+        "net_expected_points": 53.847,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
@@ -565,11 +565,6 @@
   "availability_risks": [],
   "warnings": [
     {
-      "code": "stale_fpl_data",
-      "severity": "high",
-      "message": "Official FPL data is 16.2 hours old; maximum permitted age is 8 hours."
-    },
-    {
       "code": "opposing_player_correlation",
       "severity": "low",
       "message": "The starting XI contains negatively correlated opposing players: Verbruggen / Barry, Konsa / Tavernier, Gabriel / Tavernier. This affects variance, not mean expected points."
@@ -604,13 +599,13 @@
     }
   ],
   "source_freshness": {
-    "official_fpl_generated_at": "2026-12-10T22:51:01+00:00",
-    "external_context_generated_at": "2026-12-11T15:03:49+00:00",
+    "official_fpl_generated_at": "2026-12-11T15:11:54+00:00",
+    "external_context_generated_at": "2026-12-11T15:12:49+00:00",
     "active_external_signals": 1616,
     "expired_external_signals": 56136
   },
   "fixture_schedule_monitor": {
-    "generated_at": "2026-12-10T22:51:01+00:00",
+    "generated_at": "2026-12-11T15:11:54+00:00",
     "status": "ready",
     "source": "official_fpl_fixture_schedule",
     "monitored_from_gameweek": 15,
@@ -1503,12 +1498,10 @@
     "principle": "GW1 uses launch validation; later Gameweeks validate the registered squad, legal weekly selection and transfer robustness directly."
   },
   "operational_readiness": {
-    "advice_level": "blocked",
-    "firm_advice_allowed": false,
+    "advice_level": "firm",
+    "firm_advice_allowed": true,
     "validation_passed": true,
-    "blocking_reasons": [
-      "stale_fpl_data"
-    ],
+    "blocking_reasons": [],
     "late_team_news_review": {
       "status": "required_before_action",
       "required": true,
@@ -1521,49 +1514,8 @@
     {
       "type": "status",
       "summary": "Operational readiness changed",
-      "before": "ready",
-      "after": "review_required"
-    },
-    {
-      "type": "starting_xi",
-      "summary": "Starting XI changed",
-      "before": [
-        109,
-        4,
-        60,
-        31,
-        366,
-        453,
-        411,
-        124,
-        346,
-        249,
-        68
-      ],
-      "after": [
-        109,
-        4,
-        60,
-        31,
-        366,
-        453,
-        411,
-        346,
-        249,
-        124,
-        68
-      ]
-    },
-    {
-      "type": "transfers",
-      "summary": "Transfer recommendation changed",
-      "before": [
-        [
-          94,
-          453
-        ]
-      ],
-      "after": []
+      "before": "review_required",
+      "after": "ready"
     },
     {
       "type": "warning_codes",
@@ -1580,6 +1532,10 @@
         [
           "provider_plan_blocked",
           "low"
+        ],
+        [
+          "stale_fpl_data",
+          "high"
         ]
       ],
       "after": [
@@ -1594,23 +1550,25 @@
         [
           "provider_plan_blocked",
           "low"
-        ],
-        [
-          "stale_fpl_data",
-          "high"
         ]
       ]
     },
     {
       "type": "advice_level",
       "summary": "Deadline advice stage changed",
-      "before": "provisional",
-      "after": "blocked"
+      "before": "blocked",
+      "after": "firm"
+    },
+    {
+      "type": "firm_advice_allowed",
+      "summary": "Firm-advice safety gate changed",
+      "before": false,
+      "after": true
     }
   ],
   "material_change": true,
-  "change_summary": "Operational readiness changed Starting XI changed Transfer recommendation changed Data-quality warning state changed Deadline advice stage changed",
-  "decision_fingerprint": "2211a74c41e65bda9b86c558bf47087cb473d129ca939bca2e8d1dd086a4677a",
-  "archive_created_this_run": "operations/gw15/20261211T150349Z.json",
-  "archive_markdown_created_this_run": "operations/gw15/20261211T150349Z.md"
+  "change_summary": "Operational readiness changed Data-quality warning state changed Deadline advice stage changed Firm-advice safety gate changed",
+  "decision_fingerprint": "85bcb20af477ab691397ad2a3586cd5ee8f44d6e13bb598a40cedc601ad2568c",
+  "archive_created_this_run": "operations/gw15/20261211T151249Z.json",
+  "archive_markdown_created_this_run": "operations/gw15/20261211T151249Z.md"
 }
