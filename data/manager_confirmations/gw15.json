@@ -1,0 +1,101 @@
+{
+  "schema": "fpl-manager-current-squad-v1",
+  "season": "2026/27",
+  "team_id": 39395,
+  "target_gameweek": 15,
+  "captured_date_uk": "2026-12-11",
+  "source": "Explicit manager confirmation that team is done and attached FPL Pick Team screenshot.",
+  "verification_status": "user_confirmed_pending_public_reconciliation",
+  "bank_millions": 3.8,
+  "bank_verification_status": "estimated from GW14 bank and latest model transfer prices; not visible in screenshot",
+  "free_transfers": 0,
+  "free_transfer_verification_status": "inferred from one reconstructed free transfer and confirmed squad change",
+  "transfer_cost_points": 0,
+  "registered_squad_player_ids": [
+    109,
+    4,
+    31,
+    60,
+    366,
+    68,
+    124,
+    453,
+    346,
+    411,
+    249,
+    111,
+    290,
+    388,
+    173
+  ],
+  "players_by_position": {
+    "goalkeepers": [
+      "Verbruggen",
+      "Steele"
+    ],
+    "defenders": [
+      "Gabriel",
+      "Konsa",
+      "Hill",
+      "Guéhi",
+      "Thomas"
+    ],
+    "midfielders": [
+      "Wirtz",
+      "Tavernier",
+      "Groß",
+      "Barnes",
+      "Slater"
+    ],
+    "forwards": [
+      "Calvert-Lewin",
+      "Haaland",
+      "Barry"
+    ]
+  },
+  "completed_gameweek": {
+    "gameweek": 15,
+    "status": "manager_confirmed_done",
+    "transfer": {
+      "out": "Schade",
+      "out_player_id": 94,
+      "in": "Barnes",
+      "in_player_id": 453,
+      "cost_points": 0
+    },
+    "formation": "3-4-3",
+    "starting_xi_player_ids": [
+      109,
+      4,
+      31,
+      60,
+      366,
+      68,
+      124,
+      453,
+      346,
+      411,
+      249
+    ],
+    "captain_player_id": 411,
+    "vice_captain_player_id": 68,
+    "bench_player_ids_in_order": [
+      111,
+      290,
+      388,
+      173
+    ],
+    "remaining_free_transfers": 0,
+    "bank_millions": 3.8,
+    "bank_verified": false,
+    "chip_used": null,
+    "saved_lineup": true
+  },
+  "operator_notification_policy": {
+    "gw15_action_complete": true,
+    "suppress_routine_gw15_notifications": true,
+    "exception": "Only alert before GW15 deadline if drastic, credible new availability information genuinely requires a starting XI/bench substitution or bench reordering. No routine reminders, unchanged advice, final checklist, speculative rotation alerts or repeat vice-captain advice.",
+    "resume_standard_policy_from_gameweek": 16
+  },
+  "notes": "Screenshot shows Tavernier as vice-captain, not Wirtz. Wirtz suggested once in response; do not assume changed until confirmation. Both Bench Boost and Triple Captain remain unused. Provisional targets: TC GW16 Haaland vs Hull and BB GW18. Reconcile actual bank, free transfers, picks and chip history following deadline. No automatic team changes."
+}
