@@ -1,14 +1,14 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-10T23:37:20+00:00",
-  "status": "ready",
+  "generated_at": "2026-12-11T15:03:49+00:00",
+  "status": "review_required",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
   "target_gameweek": 15,
   "deadline": {
     "deadline_time": "2026-12-12T13:30:00+00:00",
     "deadline_time_uk": "2026-12-12T13:30:00+00:00",
-    "hours_remaining": 37.878
+    "hours_remaining": 22.436
   },
   "recommendation": {
     "selection_source": "registered_team",
@@ -20,7 +20,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 4.8,
-        "expected_points": 4.351,
+        "expected_points": 4.25,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -33,7 +33,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.2,
-        "expected_points": 5.261,
+        "expected_points": 5.073,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -46,7 +46,7 @@
         "team_name": "Bournemouth",
         "position": "Defender",
         "price": 5.8,
-        "expected_points": 4.175,
+        "expected_points": 4.243,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -59,7 +59,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.8,
-        "expected_points": 3.105,
+        "expected_points": 2.93,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -72,7 +72,7 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 8.0,
-        "expected_points": 5.228,
+        "expected_points": 5.145,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -85,7 +85,7 @@
         "team_name": "Newcastle",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 4.853,
+        "expected_points": 5.016,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -98,24 +98,11 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.8,
-        "expected_points": 5.795,
+        "expected_points": 5.62,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
         "news_added": "2026-10-19T13:00:10.543876Z"
-      },
-      {
-        "player_id": 124,
-        "web_name": "Groß",
-        "team_id": 5,
-        "team_name": "Brighton",
-        "position": "Midfielder",
-        "price": 6.4,
-        "expected_points": 4.168,
-        "availability_status": "a",
-        "chance_of_playing": null,
-        "news": "",
-        "news_added": ""
       },
       {
         "player_id": 346,
@@ -124,7 +111,7 @@
         "team_name": "Leeds",
         "position": "Forward",
         "price": 6.3,
-        "expected_points": 4.139,
+        "expected_points": 4.216,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -137,7 +124,20 @@
         "team_name": "Everton",
         "position": "Forward",
         "price": 5.7,
-        "expected_points": 4.076,
+        "expected_points": 4.18,
+        "availability_status": "a",
+        "chance_of_playing": null,
+        "news": "",
+        "news_added": ""
+      },
+      {
+        "player_id": 124,
+        "web_name": "Groß",
+        "team_id": 5,
+        "team_name": "Brighton",
+        "position": "Midfielder",
+        "price": 6.4,
+        "expected_points": 4.11,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -150,7 +150,7 @@
         "team_name": "Bournemouth",
         "position": "Midfielder",
         "price": 7.0,
-        "expected_points": 3.341,
+        "expected_points": 3.451,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -165,7 +165,7 @@
         "team_name": "Hull City",
         "position": "Midfielder",
         "price": 4.5,
-        "expected_points": 2.973,
+        "expected_points": 3.0,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -178,7 +178,7 @@
         "team_name": "Man City",
         "position": "Defender",
         "price": 5.9,
-        "expected_points": 2.91,
+        "expected_points": 2.827,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 4.0,
-        "expected_points": 2.538,
+        "expected_points": 2.583,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -204,7 +204,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 3.9,
-        "expected_points": 0.016,
+        "expected_points": 0.009,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -218,7 +218,7 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.8,
-      "expected_points": 5.795,
+      "expected_points": 5.62,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -231,7 +231,7 @@
       "team_name": "Liverpool",
       "position": "Midfielder",
       "price": 8.0,
-      "expected_points": 5.228,
+      "expected_points": 5.145,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -239,23 +239,14 @@
     },
     "captain_selection_basis": "route_strategic_utility",
     "vice_captain_selection_basis": "decision_strategic_utility",
-    "transfers": [
-      {
-        "sell_player_id": 94,
-        "sell": "Schade",
-        "buy_player_id": 453,
-        "buy": "Barnes",
-        "sell_price": 5.9,
-        "buy_price": 6.4
-      }
-    ],
-    "transfer_action": "make_transfers",
-    "free_transfers_before": 1,
+    "transfers": [],
+    "transfer_action": "roll_or_hold",
+    "free_transfers_before": 0,
     "hit_cost": 0,
     "bank_after": 3.8,
-    "expected_points": 54.582,
-    "net_expected_points": 54.582,
-    "six_gameweek_net_gain_vs_hold": 22.859,
+    "expected_points": 53.853,
+    "net_expected_points": 53.853,
+    "six_gameweek_net_gain_vs_hold": 12.498,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
       "opposing_pairs": [
@@ -323,20 +314,20 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 5.795,
-      "risk_adjusted_mean_input": 5.795,
-      "strategic_score": 6.9218,
+      "displayed_mean_xpts": 5.62,
+      "risk_adjusted_mean_input": 5.62,
+      "strategic_score": 6.7302,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.1268,
-        "ceiling_contribution": 0.6768,
+        "bounded_strategic_bonus": 1.1102,
+        "ceiling_contribution": 0.6602,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 88.87,
         "availability_confidence": 1.0,
-        "points_p90": 10.7216,
+        "points_p90": 10.3978,
         "probability_10_plus": 0.1267,
         "probability_15_plus": 0.0133,
         "ownership_percent": 77.1
@@ -347,20 +338,20 @@
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 366,
-      "displayed_mean_xpts": 5.228,
-      "risk_adjusted_mean_input": 5.228,
-      "strategic_score": 5.7684,
+      "displayed_mean_xpts": 5.145,
+      "risk_adjusted_mean_input": 5.145,
+      "strategic_score": 5.6781,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.5404,
-        "ceiling_contribution": 0.5404,
+        "bounded_strategic_bonus": 0.5331,
+        "ceiling_contribution": 0.5331,
         "rank_pressure_contribution": 0.0,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 86.24,
         "availability_confidence": 1.0,
-        "points_p90": 9.332,
+        "points_p90": 9.1839,
         "probability_10_plus": 0.085,
         "probability_15_plus": 0.0067,
         "ownership_percent": 34.0
@@ -396,25 +387,16 @@
       19,
       20
     ],
-    "net_gain_vs_hold": 22.859,
+    "net_gain_vs_hold": 12.498,
     "gameweek_plan": [
       {
         "gameweek": 15,
-        "transfers": [
-          {
-            "sell_player_id": 94,
-            "buy_player_id": 453,
-            "sell_price": 5.9,
-            "buy_price": 6.4,
-            "sell": "Schade",
-            "buy": "Barnes"
-          }
-        ],
-        "free_transfers_before": 1,
+        "transfers": [],
+        "free_transfers_before": 0,
         "hit_cost": 0,
         "bank_after": 3.8,
-        "lineup_expected_points": 54.582,
-        "net_expected_points": 54.582,
+        "lineup_expected_points": 53.853,
+        "net_expected_points": 53.853,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
@@ -425,9 +407,9 @@
           366,
           453,
           411,
-          124,
           346,
           249,
+          124,
           68
         ]
       },
@@ -583,6 +565,11 @@
   "availability_risks": [],
   "warnings": [
     {
+      "code": "stale_fpl_data",
+      "severity": "high",
+      "message": "Official FPL data is 16.2 hours old; maximum permitted age is 8 hours."
+    },
+    {
       "code": "opposing_player_correlation",
       "severity": "low",
       "message": "The starting XI contains negatively correlated opposing players: Verbruggen / Barry, Konsa / Tavernier, Gabriel / Tavernier. This affects variance, not mean expected points."
@@ -618,7 +605,7 @@
   ],
   "source_freshness": {
     "official_fpl_generated_at": "2026-12-10T22:51:01+00:00",
-    "external_context_generated_at": "2026-12-10T23:37:20+00:00",
+    "external_context_generated_at": "2026-12-11T15:03:49+00:00",
     "active_external_signals": 1616,
     "expired_external_signals": 56136
   },
@@ -1516,19 +1503,27 @@
     "principle": "GW1 uses launch validation; later Gameweeks validate the registered squad, legal weekly selection and transfer robustness directly."
   },
   "operational_readiness": {
-    "advice_level": "provisional",
+    "advice_level": "blocked",
     "firm_advice_allowed": false,
     "validation_passed": true,
-    "blocking_reasons": [],
+    "blocking_reasons": [
+      "stale_fpl_data"
+    ],
     "late_team_news_review": {
-      "status": "not_due",
-      "required": false,
+      "status": "required_before_action",
+      "required": true,
       "reason": "API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation."
     }
   },
   "advisory_only": true,
   "automatic_fpl_actions": false,
   "material_changes": [
+    {
+      "type": "status",
+      "summary": "Operational readiness changed",
+      "before": "ready",
+      "after": "review_required"
+    },
     {
       "type": "starting_xi",
       "summary": "Starting XI changed",
@@ -1540,9 +1535,9 @@
         366,
         453,
         411,
+        124,
         346,
         249,
-        124,
         68
       ],
       "after": [
@@ -1553,16 +1548,69 @@
         366,
         453,
         411,
-        124,
         346,
         249,
+        124,
         68
       ]
+    },
+    {
+      "type": "transfers",
+      "summary": "Transfer recommendation changed",
+      "before": [
+        [
+          94,
+          453
+        ]
+      ],
+      "after": []
+    },
+    {
+      "type": "warning_codes",
+      "summary": "Data-quality warning state changed",
+      "before": [
+        [
+          "expired_context",
+          "low"
+        ],
+        [
+          "opposing_player_correlation",
+          "low"
+        ],
+        [
+          "provider_plan_blocked",
+          "low"
+        ]
+      ],
+      "after": [
+        [
+          "expired_context",
+          "low"
+        ],
+        [
+          "opposing_player_correlation",
+          "low"
+        ],
+        [
+          "provider_plan_blocked",
+          "low"
+        ],
+        [
+          "stale_fpl_data",
+          "high"
+        ]
+      ]
+    },
+    {
+      "type": "advice_level",
+      "summary": "Deadline advice stage changed",
+      "before": "provisional",
+      "after": "blocked"
     }
   ],
   "material_change": true,
-  "change_summary": "Starting XI changed",
-  "decision_fingerprint": "10bf47d69551897723d120806e98f269bbf0f50aafbdffbc5721ce725255c141",
-  "archive_created_this_run": "operations/gw15/20261210T233720Z.json",
-  "archive_markdown_created_this_run": "operations/gw15/20261210T233720Z.md"
+  "change_summary": "Operational readiness changed Starting XI changed Transfer recommendation changed Data-quality warning state changed Deadline advice stage changed",
+  "decision_fingerprint": "2211a74c41e65bda9b86c558bf47087cb473d129ca939bca2e8d1dd086a4677a",
+  "archive_created_this_run": "operations/gw15/20261211T150349Z.json",
+  "archive_markdown_created_this_run": "operations/gw15/20261211T150349Z.md"
 }
