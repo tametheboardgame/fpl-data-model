@@ -1,10 +1,10 @@
 # FPL Gameweek 15 Deadline Report
 
 Status: ready
-Generated: 2026-12-11T15:52:39+00:00
+Generated: 2026-12-12T09:39:50+00:00
 UK deadline: 2026-12-12T13:30:00+00:00
-Hours remaining: 21.622
-Advice level: firm
+Hours remaining: 3.836
+Advice level: final
 Firm advice allowed: True
 
 ## Recommended action
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.351 xPts)
-- Gabriel (Arsenal, 5.277 xPts)
-- Hill (Bournemouth, 4.164 xPts)
-- Konsa (Arsenal, 3.117 xPts)
-- Wirtz (Liverpool, 5.194 xPts)
-- Barnes (Newcastle, 5.139 xPts)
-- Haaland (Man City, 5.798 xPts)
-- Groß (Brighton, 4.169 xPts)
-- Calvert-Lewin (Leeds, 4.146 xPts)
-- Barry (Everton, 4.076 xPts)
-- Tavernier (Bournemouth, 3.335 xPts)
+- Verbruggen (Brighton, 4.239 xPts)
+- Gabriel (Arsenal, 5.061 xPts)
+- Hill (Bournemouth, 4.244 xPts)
+- Konsa (Arsenal, 2.918 xPts)
+- Wirtz (Liverpool, 5.119 xPts)
+- Barnes (Newcastle, 4.997 xPts)
+- Haaland (Man City, 5.603 xPts)
+- Calvert-Lewin (Leeds, 4.228 xPts)
+- Barry (Everton, 4.191 xPts)
+- Groß (Brighton, 4.103 xPts)
+- Tavernier (Bournemouth, 3.46 xPts)
 
-Captain: Haaland (5.798 mean xPts; strategic score 6.9251)
-Vice-captain: Wirtz (5.194 mean xPts; strategic score 5.7314)
+Captain: Haaland (5.603 mean xPts; strategic score 6.7115)
+Vice-captain: Wirtz (5.119 mean xPts; strategic score 5.6543)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Slater (2.97 xPts)
-2. Guéhi (2.909 xPts)
-3. Thomas (2.533 xPts)
-4. Steele (0.016 xPts)
+1. Slater (3.001 xPts)
+2. Guéhi (2.818 xPts)
+3. Thomas (2.586 xPts)
+4. Steele (0.008 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -47,6 +47,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Starting XI changed
+- Deadline advice stage changed
 
 ## Warnings
 
@@ -61,7 +62,7 @@ API-Football is plan-blocked, so check official club news and trusted predicted 
 
 ## Deadline snapshot
 
-Freeze status: waiting_for_freeze_window
-Immutable snapshot: Not yet available
+Freeze status: frozen
+Immutable snapshot: prospective/gw15/20261212T093950Z.json
 
 This report is advisory only. No transfers, chips or team changes are made automatically.
