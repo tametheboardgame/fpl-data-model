@@ -12,11 +12,11 @@
       },
       "gameweek_1_is_next": {
         "passed": false,
-        "observed": 15
+        "observed": 16
       },
       "gameweek_1_deadline": {
         "passed": true,
-        "observed": "2026-12-12T13:30:00Z"
+        "observed": "2026-12-19T11:00:00Z"
       },
       "twenty_clubs": {
         "passed": true,
@@ -24,31 +24,31 @@
       },
       "complete_player_pool": {
         "passed": true,
-        "observed": 679,
+        "observed": 682,
         "minimum": 300
       },
       "unique_player_ids": {
         "passed": true,
-        "observed": 679
+        "observed": 682
       },
       "position_coverage": {
         "passed": true,
         "observed": {
           "Goalkeeper": 77,
-          "Defender": 221,
-          "Midfielder": 302,
-          "Forward": 79
+          "Defender": 222,
+          "Midfielder": 303,
+          "Forward": 80
         }
       },
       "future_fixture_horizon": {
         "passed": false,
         "observed": [
-          15,
           16,
           17,
           18,
           19,
-          20
+          20,
+          21
         ],
         "minimum_gameweeks": 3
       },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:59:08+00:00",
+  "generated_at": "2026-12-13T04:33:52+00:00",
   "evaluated_gameweeks": 13,
   "skipped_unfinalised_gameweeks": 1,
   "finality_requirement": "finished=true and data_checked=true",
@@ -16,33 +16,9 @@
     "mean_bias": -0.1318,
     "average_predicted_points": 1.2197,
     "average_actual_points": 1.3516,
-    "managed_team": {
-      "gameweek": 14,
-      "selected_xi_players_evaluated": 11,
-      "selected_xi_mean_absolute_error": 3.0555,
-      "selected_xi_mean_bias": -1.0346,
-      "starting_xi_predicted_points_before_captain": 48.619,
-      "starting_xi_actual_points_before_captain": 60.0,
-      "submitted_team_predicted_points": 54.227,
-      "submitted_team_actual_points": 66.0,
-      "official_manager_points": 66.0,
-      "captain_player_id": 411,
-      "bench_actual_points": 4.0
-    }
+    "managed_team": null
   },
-  "managed_team_latest": {
-    "gameweek": 14,
-    "selected_xi_players_evaluated": 11,
-    "selected_xi_mean_absolute_error": 3.0555,
-    "selected_xi_mean_bias": -1.0346,
-    "starting_xi_predicted_points_before_captain": 48.619,
-    "starting_xi_actual_points_before_captain": 60.0,
-    "submitted_team_predicted_points": 54.227,
-    "submitted_team_actual_points": 66.0,
-    "official_manager_points": 66.0,
-    "captain_player_id": 411,
-    "bench_actual_points": 4.0
-  },
+  "managed_team_latest": null,
   "history": [
     {
       "gameweek": 1,
@@ -224,19 +200,7 @@
       "mean_bias": -0.1318,
       "average_predicted_points": 1.2197,
       "average_actual_points": 1.3516,
-      "managed_team": {
-        "gameweek": 14,
-        "selected_xi_players_evaluated": 11,
-        "selected_xi_mean_absolute_error": 3.0555,
-        "selected_xi_mean_bias": -1.0346,
-        "starting_xi_predicted_points_before_captain": 48.619,
-        "starting_xi_actual_points_before_captain": 60.0,
-        "submitted_team_predicted_points": 54.227,
-        "submitted_team_actual_points": 66.0,
-        "official_manager_points": 66.0,
-        "captain_player_id": 411,
-        "bench_actual_points": 4.0
-      }
+      "managed_team": null
     }
   ]
 }
