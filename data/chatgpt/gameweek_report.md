@@ -1,9 +1,9 @@
 # FPL Gameweek 16 Deadline Report
 
 Status: ready
-Generated: 2026-12-13T04:31:59+00:00
+Generated: 2026-12-13T04:57:09+00:00
 UK deadline: 2026-12-19T11:00:00+00:00
-Hours remaining: 150.467
+Hours remaining: 150.048
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.475 xPts)
-- Hill (Bournemouth, 5.466 xPts)
-- Gabriel (Arsenal, 5.248 xPts)
+- Verbruggen (Brighton, 4.492 xPts)
+- Hill (Bournemouth, 5.571 xPts)
+- Gabriel (Arsenal, 5.417 xPts)
 - Silva (Bournemouth, 4.99 xPts)
-- Wirtz (Liverpool, 5.028 xPts)
-- Tavernier (Bournemouth, 4.651 xPts)
-- Haaland (Man City, 6.827 xPts)
-- Calvert-Lewin (Leeds, 4.776 xPts)
-- Barry (Everton, 4.608 xPts)
-- Barnes (Newcastle, 4.505 xPts)
-- Groß (Brighton, 4.399 xPts)
+- Wirtz (Liverpool, 5.138 xPts)
+- Tavernier (Bournemouth, 4.792 xPts)
+- Haaland (Man City, 7.449 xPts)
+- Calvert-Lewin (Leeds, 4.815 xPts)
+- Groß (Brighton, 4.592 xPts)
+- Barnes (Newcastle, 4.482 xPts)
+- Barry (Everton, 4.443 xPts)
 
-Captain: Haaland (6.827 mean xPts; strategic score 8.0709)
-Vice-captain: Wirtz (5.028 mean xPts; strategic score 5.5941)
+Captain: Haaland (7.449 mean xPts; strategic score 8.747)
+Vice-captain: Wirtz (5.138 mean xPts; strategic score 5.7144)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Konsa (3.257 xPts)
-2. Slater (2.704 xPts)
-3. Thomas (2.476 xPts)
-4. Steele (0.001 xPts)
+1. Konsa (3.415 xPts)
+2. Slater (2.639 xPts)
+3. Thomas (2.382 xPts)
+4. Steele (0.002 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,18 +46,8 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Target Gameweek changed
-- Deadline changed
 - Starting XI changed
-- Bench order changed
-- Vice-captain changed
-- Transfer recommendation changed
 - Chip recommendation changed
-- Fixture information changed
-- Data-quality warning state changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
-- Starting XI correlation exposure changed
 
 ## Warnings
 
