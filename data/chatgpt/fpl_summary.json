@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T14:12:49+00:00",
+  "generated_at": "2026-12-15T13:58:47+00:00",
   "season": "2026/27",
   "current_gameweek": 15,
   "next_gameweek": 16,
-  "total_managers": 11419909,
+  "total_managers": 11424560,
   "team": {
     "team_id": 39395,
     "available": true,
     "team_name": "Let's get Herr Cutts",
-    "overall_points": 873,
-    "overall_rank": 1485492
+    "overall_points": 874,
+    "overall_rank": 1594455
   },
   "top_total_points": [
     {
@@ -45,6 +45,14 @@
       "total_points": 89
     },
     {
+      "player_id": 572,
+      "web_name": "Tzolakis",
+      "team_name": "Hull City",
+      "position": "Goalkeeper",
+      "price": 4.7,
+      "total_points": 84
+    },
+    {
       "player_id": 4,
       "web_name": "Gabriel",
       "team_name": "Arsenal",
@@ -65,7 +73,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.0,
+      "price": 8.1,
       "total_points": 82
     },
     {
@@ -105,7 +113,7 @@
       "web_name": "Muharemović",
       "team_name": "Leeds",
       "position": "Defender",
-      "price": 5.3,
+      "price": 5.4,
       "total_points": 79
     },
     {
@@ -123,14 +131,6 @@
       "position": "Goalkeeper",
       "price": 5.2,
       "total_points": 77
-    },
-    {
-      "player_id": 15,
-      "web_name": "Ødegaard",
-      "team_name": "Arsenal",
-      "position": "Midfielder",
-      "price": 6.6,
-      "total_points": 75
     }
   ],
   "top_form": [
@@ -139,7 +139,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.0,
+      "price": 8.1,
       "form": "7.2"
     },
     {
@@ -164,6 +164,22 @@
       "team_name": "Brentford",
       "position": "Midfielder",
       "price": 6.3,
+      "form": "7.0"
+    },
+    {
+      "player_id": 295,
+      "web_name": "McBurnie",
+      "team_name": "Hull City",
+      "position": "Forward",
+      "price": 5.6,
+      "form": "7.0"
+    },
+    {
+      "player_id": 572,
+      "web_name": "Tzolakis",
+      "team_name": "Hull City",
+      "position": "Goalkeeper",
+      "price": 4.7,
       "form": "7.0"
     },
     {
@@ -207,14 +223,6 @@
       "form": "6.4"
     },
     {
-      "player_id": 295,
-      "web_name": "McBurnie",
-      "team_name": "Hull City",
-      "position": "Forward",
-      "price": 5.6,
-      "form": "6.2"
-    },
-    {
       "player_id": 411,
       "web_name": "Haaland",
       "team_name": "Man City",
@@ -245,14 +253,6 @@
       "position": "Midfielder",
       "price": 5.5,
       "form": "6.0"
-    },
-    {
-      "player_id": 445,
-      "web_name": "Thiaw",
-      "team_name": "Newcastle",
-      "position": "Defender",
-      "price": 4.9,
-      "form": "6.0"
     }
   ],
   "most_transferred_in_this_gameweek": [
@@ -262,7 +262,7 @@
       "team_name": "Leeds",
       "position": "Forward",
       "price": 6.4,
-      "transfers_in_event": 137505
+      "transfers_in_event": 168806
     },
     {
       "player_id": 15,
@@ -270,31 +270,7 @@
       "team_name": "Arsenal",
       "position": "Midfielder",
       "price": 6.6,
-      "transfers_in_event": 92429
-    },
-    {
-      "player_id": 334,
-      "web_name": "Muharemović",
-      "team_name": "Leeds",
-      "position": "Defender",
-      "price": 5.3,
-      "transfers_in_event": 91867
-    },
-    {
-      "player_id": 79,
-      "web_name": "Evanilson",
-      "team_name": "Bournemouth",
-      "position": "Forward",
-      "price": 6.7,
-      "transfers_in_event": 90235
-    },
-    {
-      "player_id": 166,
-      "web_name": "N.Jackson",
-      "team_name": "Aston Villa",
-      "position": "Forward",
-      "price": 7.1,
-      "transfers_in_event": 89373
+      "transfers_in_event": 160418
     },
     {
       "player_id": 60,
@@ -302,7 +278,31 @@
       "team_name": "Bournemouth",
       "position": "Defender",
       "price": 5.9,
-      "transfers_in_event": 89247
+      "transfers_in_event": 142801
+    },
+    {
+      "player_id": 334,
+      "web_name": "Muharemović",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 5.4,
+      "transfers_in_event": 131634
+    },
+    {
+      "player_id": 166,
+      "web_name": "N.Jackson",
+      "team_name": "Aston Villa",
+      "position": "Forward",
+      "price": 7.1,
+      "transfers_in_event": 131033
+    },
+    {
+      "player_id": 79,
+      "web_name": "Evanilson",
+      "team_name": "Bournemouth",
+      "position": "Forward",
+      "price": 6.7,
+      "transfers_in_event": 126507
     },
     {
       "player_id": 40,
@@ -310,39 +310,15 @@
       "team_name": "Chelsea",
       "position": "Midfielder",
       "price": 8.0,
-      "transfers_in_event": 76421
+      "transfers_in_event": 102987
     },
     {
       "player_id": 366,
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.0,
-      "transfers_in_event": 67464
-    },
-    {
-      "player_id": 86,
-      "web_name": "Lewis-Potter",
-      "team_name": "Brentford",
-      "position": "Midfielder",
-      "price": 5.6,
-      "transfers_in_event": 56576
-    },
-    {
-      "player_id": 453,
-      "web_name": "Barnes",
-      "team_name": "Newcastle",
-      "position": "Midfielder",
-      "price": 6.5,
-      "transfers_in_event": 54299
-    },
-    {
-      "player_id": 156,
-      "web_name": "Neto",
-      "team_name": "Chelsea",
-      "position": "Midfielder",
-      "price": 6.5,
-      "transfers_in_event": 54045
+      "price": 8.1,
+      "transfers_in_event": 91478
     },
     {
       "player_id": 124,
@@ -350,7 +326,7 @@
       "team_name": "Brighton",
       "position": "Midfielder",
       "price": 6.3,
-      "transfers_in_event": 53284
+      "transfers_in_event": 80864
     },
     {
       "player_id": 68,
@@ -358,15 +334,31 @@
       "team_name": "Bournemouth",
       "position": "Midfielder",
       "price": 6.9,
-      "transfers_in_event": 52617
+      "transfers_in_event": 77967
     },
     {
-      "player_id": 411,
-      "web_name": "Haaland",
-      "team_name": "Man City",
-      "position": "Forward",
-      "price": 15.8,
-      "transfers_in_event": 44067
+      "player_id": 86,
+      "web_name": "Lewis-Potter",
+      "team_name": "Brentford",
+      "position": "Midfielder",
+      "price": 5.6,
+      "transfers_in_event": 73407
+    },
+    {
+      "player_id": 453,
+      "web_name": "Barnes",
+      "team_name": "Newcastle",
+      "position": "Midfielder",
+      "price": 6.5,
+      "transfers_in_event": 72117
+    },
+    {
+      "player_id": 156,
+      "web_name": "Neto",
+      "team_name": "Chelsea",
+      "position": "Midfielder",
+      "price": 6.5,
+      "transfers_in_event": 69504
     },
     {
       "player_id": 504,
@@ -374,7 +366,15 @@
       "team_name": "Brighton",
       "position": "Defender",
       "price": 5.5,
-      "transfers_in_event": 42139
+      "transfers_in_event": 67270
+    },
+    {
+      "player_id": 4,
+      "web_name": "Gabriel",
+      "team_name": "Arsenal",
+      "position": "Defender",
+      "price": 8.3,
+      "transfers_in_event": 60203
     }
   ]
 }
