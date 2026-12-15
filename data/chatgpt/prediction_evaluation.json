@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-12-14T14:59:23+00:00",
-  "evaluated_gameweeks": 13,
-  "skipped_unfinalised_gameweeks": 1,
+  "generated_at": "2026-12-15T14:01:30+00:00",
+  "evaluated_gameweeks": 14,
+  "skipped_unfinalised_gameweeks": 0,
   "finality_requirement": "finished=true and data_checked=true",
   "finality_source": "raw/latest/bootstrap-static.json",
   "latest": {
-    "gameweek": 14,
+    "gameweek": 15,
     "model_version": "player-sim-2.0",
-    "prediction_snapshot": "predictions/gw14/20261205T083113Z.csv",
-    "players_evaluated": 677,
-    "mean_absolute_error": 1.0721,
-    "quantitative_mean_absolute_error": 1.0721,
+    "prediction_snapshot": "predictions/gw15/20261212T095736Z.csv",
+    "players_evaluated": 679,
+    "mean_absolute_error": 1.0948,
+    "quantitative_mean_absolute_error": 1.0948,
     "qualitative_mae_improvement": 0.0,
-    "root_mean_squared_error": 2.1103,
-    "mean_bias": -0.1318,
-    "average_predicted_points": 1.2197,
-    "average_actual_points": 1.3516,
-    "managed_team": null
+    "root_mean_squared_error": 2.1856,
+    "mean_bias": -0.1793,
+    "average_predicted_points": 1.1815,
+    "average_actual_points": 1.3608,
+    "managed_team": {
+      "gameweek": 15,
+      "selected_xi_players_evaluated": 11,
+      "selected_xi_mean_absolute_error": 2.4551,
+      "selected_xi_mean_bias": 0.5945,
+      "starting_xi_predicted_points_before_captain": 47.54,
+      "starting_xi_actual_points_before_captain": 41.0,
+      "submitted_team_predicted_points": 52.945,
+      "submitted_team_actual_points": 47.0,
+      "official_manager_points": 47.0,
+      "captain_player_id": 411,
+      "bench_actual_points": 4.0
+    }
   },
-  "managed_team_latest": null,
+  "managed_team_latest": {
+    "gameweek": 15,
+    "selected_xi_players_evaluated": 11,
+    "selected_xi_mean_absolute_error": 2.4551,
+    "selected_xi_mean_bias": 0.5945,
+    "starting_xi_predicted_points_before_captain": 47.54,
+    "starting_xi_actual_points_before_captain": 41.0,
+    "submitted_team_predicted_points": 52.945,
+    "submitted_team_actual_points": 47.0,
+    "official_manager_points": 47.0,
+    "captain_player_id": 411,
+    "bench_actual_points": 4.0
+  },
   "history": [
     {
       "gameweek": 1,
@@ -201,6 +225,32 @@
       "average_predicted_points": 1.2197,
       "average_actual_points": 1.3516,
       "managed_team": null
+    },
+    {
+      "gameweek": 15,
+      "model_version": "player-sim-2.0",
+      "prediction_snapshot": "predictions/gw15/20261212T095736Z.csv",
+      "players_evaluated": 679,
+      "mean_absolute_error": 1.0948,
+      "quantitative_mean_absolute_error": 1.0948,
+      "qualitative_mae_improvement": 0.0,
+      "root_mean_squared_error": 2.1856,
+      "mean_bias": -0.1793,
+      "average_predicted_points": 1.1815,
+      "average_actual_points": 1.3608,
+      "managed_team": {
+        "gameweek": 15,
+        "selected_xi_players_evaluated": 11,
+        "selected_xi_mean_absolute_error": 2.4551,
+        "selected_xi_mean_bias": 0.5945,
+        "starting_xi_predicted_points_before_captain": 47.54,
+        "starting_xi_actual_points_before_captain": 41.0,
+        "submitted_team_predicted_points": 52.945,
+        "submitted_team_actual_points": 47.0,
+        "official_manager_points": 47.0,
+        "captain_player_id": 411,
+        "bench_actual_points": 4.0
+      }
     }
   ]
 }

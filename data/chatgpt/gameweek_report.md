@@ -1,43 +1,43 @@
 # FPL Gameweek 16 Deadline Report
 
 Status: ready
-Generated: 2026-12-14T14:57:39+00:00
+Generated: 2026-12-15T13:59:59+00:00
 UK deadline: 2026-12-19T11:00:00+00:00
-Hours remaining: 116.039
+Hours remaining: 93.0
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Silva
+Transfers: Slater to Gibbs-White
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.631 xPts)
-- Hill (Bournemouth, 5.625 xPts)
-- Gabriel (Arsenal, 5.53 xPts)
-- Silva (Bournemouth, 4.99 xPts)
-- Wirtz (Liverpool, 5.058 xPts)
-- Tavernier (Bournemouth, 4.876 xPts)
-- Haaland (Man City, 7.4 xPts)
-- Calvert-Lewin (Leeds, 4.831 xPts)
-- Groß (Brighton, 4.649 xPts)
-- Barry (Everton, 4.444 xPts)
-- Barnes (Newcastle, 4.43 xPts)
+- Verbruggen (Brighton, 4.665 xPts)
+- Hill (Bournemouth, 5.645 xPts)
+- Gabriel (Arsenal, 5.23 xPts)
+- Guéhi (Man City, 4.249 xPts)
+- Wirtz (Liverpool, 5.187 xPts)
+- Gibbs-White (Nott'm Forest, 4.897 xPts)
+- Haaland (Man City, 6.441 xPts)
+- Calvert-Lewin (Leeds, 4.844 xPts)
+- Groß (Brighton, 4.725 xPts)
+- Tavernier (Bournemouth, 4.467 xPts)
+- Barnes (Newcastle, 4.333 xPts)
 
-Captain: Haaland (7.4 mean xPts; strategic score 8.6937)
-Vice-captain: Wirtz (5.058 mean xPts; strategic score 5.6303)
+Captain: Haaland (6.441 mean xPts; strategic score 7.6734)
+Vice-captain: Wirtz (5.187 mean xPts; strategic score 5.7319)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Konsa (3.478 xPts)
-2. Slater (2.646 xPts)
-3. Thomas (2.336 xPts)
-4. Steele (0.01 xPts)
+1. Barry (4.216 xPts)
+2. Thomas (2.717 xPts)
+3. Konsa (2.127 xPts)
+4. Steele (0.003 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -47,12 +47,14 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Starting XI changed
+- Bench order changed
+- Transfer recommendation changed
 - Chip recommendation changed
 
 ## Warnings
 
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 57256 external-context signals have expired and are excluded.
+- [LOW] 57400 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
