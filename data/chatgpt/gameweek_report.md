@@ -1,9 +1,9 @@
 # FPL Gameweek 16 Deadline Report
 
 Status: ready
-Generated: 2026-12-17T22:09:30+00:00
+Generated: 2026-12-17T22:33:52+00:00
 UK deadline: 2026-12-19T11:00:00+00:00
-Hours remaining: 36.842
+Hours remaining: 36.436
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Triple Captain
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.7 xPts)
-- Hill (Bournemouth, 5.792 xPts)
-- Gabriel (Arsenal, 5.362 xPts)
-- Guéhi (Man City, 4.174 xPts)
-- Wirtz (Liverpool, 5.276 xPts)
-- Groß (Brighton, 4.858 xPts)
-- Haaland (Man City, 6.518 xPts)
+- Verbruggen (Brighton, 4.733 xPts)
+- Hill (Bournemouth, 5.905 xPts)
+- Gabriel (Arsenal, 5.457 xPts)
+- Guéhi (Man City, 4.31 xPts)
+- Wirtz (Liverpool, 5.287 xPts)
+- Groß (Brighton, 4.966 xPts)
+- Haaland (Man City, 6.771 xPts)
 - Evanilson (Bournemouth, 4.672 xPts)
-- Tavernier (Bournemouth, 4.598 xPts)
-- Barnes (Newcastle, 4.286 xPts)
-- Barry (Everton, 4.131 xPts)
+- Tavernier (Bournemouth, 4.71 xPts)
+- Barnes (Newcastle, 4.248 xPts)
+- Barry (Everton, 4.057 xPts)
 
-Captain: Haaland (6.518 mean xPts; strategic score 7.7754)
-Vice-captain: Wirtz (5.276 mean xPts; strategic score 5.9384)
+Captain: Haaland (6.771 mean xPts; strategic score 8.0531)
+Vice-captain: Wirtz (5.287 mean xPts; strategic score 5.9505)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Slater (2.631 xPts)
-2. Thomas (2.61 xPts)
-3. Konsa (2.209 xPts)
-4. Steele (0.005 xPts)
+1. Slater (2.598 xPts)
+2. Thomas (2.514 xPts)
+3. Konsa (2.268 xPts)
+4. Steele (0.006 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,9 +46,6 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Starting XI changed
-- Bench order changed
-- Transfer recommendation changed
 - Chip recommendation changed
 
 ## Warnings
