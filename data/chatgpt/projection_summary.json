@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:50:57+00:00",
+  "generated_at": "2026-12-17T22:09:30+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -120,14 +120,6 @@
       "expected_points_next_1": 4.897
     },
     {
-      "player_id": 346,
-      "web_name": "Calvert-Lewin",
-      "team_name": "Leeds",
-      "position": "Forward",
-      "price": 6.4,
-      "expected_points_next_1": 4.872
-    },
-    {
       "player_id": 368,
       "web_name": "Szoboszlai",
       "team_name": "Liverpool",
@@ -222,6 +214,14 @@
       "position": "Defender",
       "price": 4.5,
       "expected_points_next_1": 4.353
+    },
+    {
+      "player_id": 426,
+      "web_name": "B.Fernandes",
+      "team_name": "Man Utd",
+      "position": "Midfielder",
+      "price": 11.7,
+      "expected_points_next_1": 4.353
     }
   ],
   "top_next_three_gameweeks": [
@@ -296,14 +296,6 @@
       "position": "Midfielder",
       "price": 6.5,
       "expected_points_next_3": 14.002
-    },
-    {
-      "player_id": 346,
-      "web_name": "Calvert-Lewin",
-      "team_name": "Leeds",
-      "position": "Forward",
-      "price": 6.4,
-      "expected_points_next_3": 13.742
     },
     {
       "player_id": 95,
@@ -384,6 +376,14 @@
       "position": "Defender",
       "price": 5.2,
       "expected_points_next_3": 12.95
+    },
+    {
+      "player_id": 230,
+      "web_name": "Branthwaite",
+      "team_name": "Everton",
+      "position": "Defender",
+      "price": 5.5,
+      "expected_points_next_3": 12.855
     }
   ],
   "component_top_next_gameweek": [
@@ -418,14 +418,6 @@
       "position": "Defender",
       "price": 5.9,
       "component_expected_points_next_1": 4.463
-    },
-    {
-      "player_id": 346,
-      "web_name": "Calvert-Lewin",
-      "team_name": "Leeds",
-      "position": "Forward",
-      "price": 6.4,
-      "component_expected_points_next_1": 4.412
     },
     {
       "player_id": 79,
@@ -532,20 +524,28 @@
       "component_expected_points_next_1": 3.773
     },
     {
-      "player_id": 332,
-      "web_name": "Justin",
-      "team_name": "Leeds",
-      "position": "Defender",
-      "price": 4.6,
-      "component_expected_points_next_1": 3.743
-    },
-    {
       "player_id": 566,
       "web_name": "Silva",
       "team_name": "Bournemouth",
       "position": "Defender",
       "price": 5.2,
       "component_expected_points_next_1": 3.702
+    },
+    {
+      "player_id": 598,
+      "web_name": "Elvedi",
+      "team_name": "Leeds",
+      "position": "Defender",
+      "price": 4.5,
+      "component_expected_points_next_1": 3.695
+    },
+    {
+      "player_id": 109,
+      "web_name": "Verbruggen",
+      "team_name": "Brighton",
+      "position": "Goalkeeper",
+      "price": 4.9,
+      "component_expected_points_next_1": 3.693
     }
   ],
   "component_top_next_three_gameweeks": [
@@ -638,14 +638,6 @@
       "component_expected_points_next_3": 11.963
     },
     {
-      "player_id": 346,
-      "web_name": "Calvert-Lewin",
-      "team_name": "Leeds",
-      "position": "Forward",
-      "price": 6.4,
-      "component_expected_points_next_3": 11.887
-    },
-    {
       "player_id": 95,
       "web_name": "O.Dango",
       "team_name": "Brentford",
@@ -708,6 +700,14 @@
       "position": "Forward",
       "price": 5.7,
       "component_expected_points_next_3": 11.01
+    },
+    {
+      "player_id": 230,
+      "web_name": "Branthwaite",
+      "team_name": "Everton",
+      "position": "Defender",
+      "price": 5.5,
+      "component_expected_points_next_3": 10.845
     }
   ],
   "prediction_snapshot_created": null,
