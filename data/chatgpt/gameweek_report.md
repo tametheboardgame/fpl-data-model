@@ -1,42 +1,42 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-19T12:49:54+00:00
+Generated: 2026-12-19T17:11:46+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 166.168
+Hours remaining: 161.804
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Branthwaite
+Transfers: Guéhi to Thiaw
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.362 xPts)
-- Gabriel (Arsenal, 5.565 xPts)
-- Hill (Bournemouth, 4.966 xPts)
-- Branthwaite (Everton, 4.57 xPts)
-- Wirtz (Liverpool, 5.553 xPts)
-- Barnes (Newcastle, 4.445 xPts)
-- Haaland (Man City, 6.656 xPts)
-- Barry (Everton, 4.747 xPts)
-- Groß (Brighton, 4.388 xPts)
-- Gibbs-White (Nott'm Forest, 4.385 xPts)
-- Tavernier (Bournemouth, 3.827 xPts)
+- Verbruggen (Brighton, 4.364 xPts)
+- Gabriel (Arsenal, 5.489 xPts)
+- Hill (Bournemouth, 4.974 xPts)
+- Thiaw (Newcastle, 4.175 xPts)
+- Wirtz (Liverpool, 5.51 xPts)
+- Barnes (Newcastle, 4.456 xPts)
+- Haaland (Man City, 6.555 xPts)
+- Barry (Everton, 4.723 xPts)
+- Gibbs-White (Nott'm Forest, 4.422 xPts)
+- Groß (Brighton, 4.382 xPts)
+- Calvert-Lewin (Leeds, 4.333 xPts)
 
-Captain: Haaland (6.656 mean xPts; strategic score 7.8966)
-Vice-captain: Wirtz (5.553 mean xPts; strategic score 6.2428)
+Captain: Haaland (6.555 mean xPts; strategic score 7.7862)
+Vice-captain: Wirtz (5.51 mean xPts; strategic score 6.1956)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Calvert-Lewin (3.075 xPts)
-2. Thomas (2.755 xPts)
-3. Konsa (2.56 xPts)
+1. Tavernier (3.838 xPts)
+2. Thomas (2.814 xPts)
+3. Konsa (2.515 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -47,13 +47,18 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Starting XI changed
+- Bench order changed
+- Transfer recommendation changed
 - Chip recommendation changed
+- Availability information changed
+- Data-quality warning state changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
-- [MEDIUM] Calvert-Lewin has an availability flag (75% chance): Knock - 75% chance of playing.
+- [LOW] The starting XI contains negatively correlated opposing players: Thiaw / Haaland. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 57400 external-context signals have expired and are excluded.
+- [LOW] 57592 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
