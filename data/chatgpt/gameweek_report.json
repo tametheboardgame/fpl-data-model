@@ -1,6 +1,6 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-19T17:11:46+00:00",
+  "generated_at": "2026-12-19T17:23:06+00:00",
   "status": "ready",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
@@ -8,7 +8,7 @@
   "deadline": {
     "deadline_time": "2026-12-26T11:00:00+00:00",
     "deadline_time_uk": "2026-12-26T11:00:00+00:00",
-    "hours_remaining": 161.804
+    "hours_remaining": 161.615
   },
   "recommendation": {
     "selection_source": "registered_team",
@@ -33,7 +33,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.3,
-        "expected_points": 5.489,
+        "expected_points": 5.486,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -72,7 +72,7 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 8.1,
-        "expected_points": 5.51,
+        "expected_points": 5.508,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -85,7 +85,7 @@
         "team_name": "Newcastle",
         "position": "Midfielder",
         "price": 6.5,
-        "expected_points": 4.456,
+        "expected_points": 4.457,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -98,7 +98,7 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.8,
-        "expected_points": 6.555,
+        "expected_points": 6.551,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -111,7 +111,7 @@
         "team_name": "Everton",
         "position": "Forward",
         "price": 5.7,
-        "expected_points": 4.723,
+        "expected_points": 4.722,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -124,7 +124,7 @@
         "team_name": "Nott'm Forest",
         "position": "Midfielder",
         "price": 8.0,
-        "expected_points": 4.422,
+        "expected_points": 4.423,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -178,7 +178,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 3.9,
-        "expected_points": 2.814,
+        "expected_points": 2.816,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.6,
-        "expected_points": 2.515,
+        "expected_points": 2.513,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -218,7 +218,7 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.8,
-      "expected_points": 6.555,
+      "expected_points": 6.551,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -231,7 +231,7 @@
       "team_name": "Liverpool",
       "position": "Midfielder",
       "price": 8.1,
-      "expected_points": 5.51,
+      "expected_points": 5.508,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -253,9 +253,9 @@
     "free_transfers_before": 1,
     "hit_cost": 0,
     "bank_after": 1.3,
-    "expected_points": 59.567,
-    "net_expected_points": 59.567,
-    "six_gameweek_net_gain_vs_hold": 8.503,
+    "expected_points": 59.557,
+    "net_expected_points": 59.557,
+    "six_gameweek_net_gain_vs_hold": 8.506,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
       "opposing_pairs": [
@@ -299,20 +299,20 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 6.555,
-      "risk_adjusted_mean_input": 6.555,
-      "strategic_score": 7.7862,
+      "displayed_mean_xpts": 6.551,
+      "risk_adjusted_mean_input": 6.551,
+      "strategic_score": 7.7818,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.2312,
-        "ceiling_contribution": 0.7812,
+        "bounded_strategic_bonus": 1.2308,
+        "ceiling_contribution": 0.7808,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 88.81,
         "availability_confidence": 1.0,
-        "points_p90": 12.0015,
+        "points_p90": 11.9942,
         "probability_10_plus": 0.1733,
         "probability_15_plus": 0.0183,
         "ownership_percent": 78.5
@@ -323,20 +323,20 @@
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 366,
-      "displayed_mean_xpts": 5.51,
-      "risk_adjusted_mean_input": 5.5105,
-      "strategic_score": 6.1956,
+      "displayed_mean_xpts": 5.508,
+      "risk_adjusted_mean_input": 5.5085,
+      "strategic_score": 6.1934,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.6851,
-        "ceiling_contribution": 0.6637,
+        "bounded_strategic_bonus": 0.6849,
+        "ceiling_contribution": 0.6635,
         "rank_pressure_contribution": 0.0214,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0045,
         "expected_minutes": 87.47,
         "availability_confidence": 1.0,
-        "points_p90": 10.4404,
+        "points_p90": 10.4367,
         "probability_10_plus": 0.105,
         "probability_15_plus": 0.0167,
         "ownership_percent": 36.9
@@ -372,7 +372,7 @@
       21,
       22
     ],
-    "net_gain_vs_hold": 8.503,
+    "net_gain_vs_hold": 8.506,
     "gameweek_plan": [
       {
         "gameweek": 17,
@@ -389,8 +389,8 @@
         "free_transfers_before": 1,
         "hit_cost": 0,
         "bank_after": 1.3,
-        "lineup_expected_points": 59.567,
-        "net_expected_points": 59.567,
+        "lineup_expected_points": 59.557,
+        "net_expected_points": 59.557,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
@@ -585,7 +585,7 @@
   ],
   "source_freshness": {
     "official_fpl_generated_at": "2026-12-19T17:10:46+00:00",
-    "external_context_generated_at": "2026-12-19T17:11:46+00:00",
+    "external_context_generated_at": "2026-12-19T17:23:06+00:00",
     "active_external_signals": 2736,
     "expired_external_signals": 57592
   },
@@ -1495,160 +1495,10 @@
   },
   "advisory_only": true,
   "automatic_fpl_actions": false,
-  "material_changes": [
-    {
-      "type": "starting_xi",
-      "summary": "Starting XI changed",
-      "before": [
-        109,
-        4,
-        60,
-        230,
-        366,
-        453,
-        411,
-        249,
-        124,
-        480,
-        68
-      ],
-      "after": [
-        109,
-        4,
-        60,
-        445,
-        366,
-        453,
-        411,
-        249,
-        480,
-        124,
-        346
-      ]
-    },
-    {
-      "type": "bench",
-      "summary": "Bench order changed",
-      "before": [
-        346,
-        173,
-        31,
-        111
-      ],
-      "after": [
-        68,
-        173,
-        31,
-        111
-      ]
-    },
-    {
-      "type": "transfers",
-      "summary": "Transfer recommendation changed",
-      "before": [
-        [
-          388,
-          230
-        ]
-      ],
-      "after": [
-        [
-          388,
-          445
-        ]
-      ]
-    },
-    {
-      "type": "chip",
-      "summary": "Chip recommendation changed",
-      "before": {
-        "action": "hold",
-        "chip": null,
-        "chip_name": null,
-        "gameweek": 17,
-        "incremental_expected_points": null,
-        "reason": "No available chip has a sufficient edge in the target Gameweek.",
-        "next_planned_use": {
-          "chip": "bboost",
-          "chip_name": "Bench Boost",
-          "gameweek": 18,
-          "incremental_expected_points": 9.56
-        }
-      },
-      "after": {
-        "action": "hold",
-        "chip": null,
-        "chip_name": null,
-        "gameweek": 17,
-        "incremental_expected_points": null,
-        "reason": "No available chip has a sufficient edge in the target Gameweek.",
-        "next_planned_use": {
-          "chip": "bboost",
-          "chip_name": "Bench Boost",
-          "gameweek": 18,
-          "incremental_expected_points": 11.422
-        }
-      }
-    },
-    {
-      "type": "risks",
-      "summary": "Availability information changed",
-      "before": [
-        {
-          "player_id": 346,
-          "web_name": "Calvert-Lewin",
-          "role": "bench",
-          "severity": "medium",
-          "availability_status": "d",
-          "chance_of_playing": 75,
-          "news": "Knock - 75% chance of playing",
-          "news_added": "2026-12-17T15:30:05.764040Z"
-        }
-      ],
-      "after": []
-    },
-    {
-      "type": "warning_codes",
-      "summary": "Data-quality warning state changed",
-      "before": [
-        [
-          "expired_context",
-          "low"
-        ],
-        [
-          "player_availability",
-          "medium"
-        ],
-        [
-          "provider_plan_blocked",
-          "low"
-        ]
-      ],
-      "after": [
-        [
-          "expired_context",
-          "low"
-        ],
-        [
-          "opposing_player_correlation",
-          "low"
-        ],
-        [
-          "provider_plan_blocked",
-          "low"
-        ]
-      ]
-    },
-    {
-      "type": "lineup_correlation",
-      "summary": "Starting XI correlation exposure changed",
-      "before": 0,
-      "after": 0.3356
-    }
-  ],
-  "material_change": true,
-  "change_summary": "Starting XI changed Bench order changed Transfer recommendation changed Chip recommendation changed Availability information changed Data-quality warning state changed Starting XI correlation exposure changed",
+  "material_changes": [],
+  "material_change": false,
+  "change_summary": "No material change since the previous report.",
   "decision_fingerprint": "328d36acec360801c35536f02db5b8e68548a80f67ed57c7d2bbcdddcdb720d2",
-  "archive_created_this_run": "operations/gw17/20261219T171146Z.json",
-  "archive_markdown_created_this_run": "operations/gw17/20261219T171146Z.md"
+  "archive_created_this_run": null,
+  "archive_markdown_created_this_run": null
 }
