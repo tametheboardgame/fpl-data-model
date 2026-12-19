@@ -1,9 +1,9 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-19T17:23:06+00:00
+Generated: 2026-12-19T21:23:42+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 161.615
+Hours remaining: 157.605
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,27 +16,27 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.364 xPts)
-- Gabriel (Arsenal, 5.486 xPts)
-- Hill (Bournemouth, 4.974 xPts)
+- Verbruggen (Brighton, 4.365 xPts)
+- Gabriel (Arsenal, 5.427 xPts)
+- Hill (Bournemouth, 4.981 xPts)
 - Thiaw (Newcastle, 4.175 xPts)
-- Wirtz (Liverpool, 5.508 xPts)
-- Barnes (Newcastle, 4.457 xPts)
-- Haaland (Man City, 6.551 xPts)
-- Barry (Everton, 4.722 xPts)
-- Gibbs-White (Nott'm Forest, 4.423 xPts)
-- Groß (Brighton, 4.382 xPts)
-- Calvert-Lewin (Leeds, 4.333 xPts)
+- Wirtz (Liverpool, 5.479 xPts)
+- Barnes (Newcastle, 4.466 xPts)
+- Haaland (Man City, 6.474 xPts)
+- Barry (Everton, 4.703 xPts)
+- Gibbs-White (Nott'm Forest, 4.452 xPts)
+- Groß (Brighton, 4.378 xPts)
+- Calvert-Lewin (Leeds, 4.346 xPts)
 
-Captain: Haaland (6.551 mean xPts; strategic score 7.7818)
-Vice-captain: Wirtz (5.508 mean xPts; strategic score 6.1934)
+Captain: Haaland (6.474 mean xPts; strategic score 7.6977)
+Vice-captain: Wirtz (5.479 mean xPts; strategic score 6.1621)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Tavernier (3.838 xPts)
-2. Thomas (2.816 xPts)
-3. Konsa (2.513 xPts)
+1. Tavernier (3.846 xPts)
+2. Thomas (2.861 xPts)
+3. Konsa (2.479 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -46,13 +46,13 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- No material changes
+- Chip recommendation changed
 
 ## Warnings
 
 - [LOW] The starting XI contains negatively correlated opposing players: Thiaw / Haaland. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 57592 external-context signals have expired and are excluded.
+- [LOW] 58192 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
