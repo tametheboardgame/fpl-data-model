@@ -1,42 +1,42 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-19T21:45:48+00:00
+Generated: 2026-12-20T05:07:51+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 157.237
+Hours remaining: 149.869
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Branthwaite
+Transfers: Guéhi to Thiaw
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.365 xPts)
-- Gabriel (Arsenal, 5.556 xPts)
-- Hill (Bournemouth, 4.96 xPts)
-- Branthwaite (Everton, 4.57 xPts)
-- Wirtz (Liverpool, 5.542 xPts)
-- Barnes (Newcastle, 4.438 xPts)
-- Haaland (Man City, 6.64 xPts)
-- Barry (Everton, 4.749 xPts)
-- Groß (Brighton, 4.395 xPts)
-- Gibbs-White (Nott'm Forest, 4.385 xPts)
-- Calvert-Lewin (Leeds, 4.312 xPts)
+- Verbruggen (Brighton, 4.367 xPts)
+- Gabriel (Arsenal, 5.437 xPts)
+- Hill (Bournemouth, 4.975 xPts)
+- Thiaw (Newcastle, 4.175 xPts)
+- Wirtz (Liverpool, 5.477 xPts)
+- Barnes (Newcastle, 4.458 xPts)
+- Haaland (Man City, 6.484 xPts)
+- Barry (Everton, 4.71 xPts)
+- Gibbs-White (Nott'm Forest, 4.444 xPts)
+- Groß (Brighton, 4.385 xPts)
+- Calvert-Lewin (Leeds, 4.339 xPts)
 
-Captain: Haaland (6.64 mean xPts; strategic score 7.8791)
-Vice-captain: Wirtz (5.542 mean xPts; strategic score 6.2314)
+Captain: Haaland (6.484 mean xPts; strategic score 7.7086)
+Vice-captain: Wirtz (5.477 mean xPts; strategic score 6.1599)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Tavernier (3.832 xPts)
-2. Thomas (2.759 xPts)
-3. Konsa (2.554 xPts)
+1. Tavernier (3.848 xPts)
+2. Thomas (2.851 xPts)
+3. Konsa (2.484 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -54,6 +54,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Thiaw / Haaland. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 58368 external-context signals have expired and are excluded.
 

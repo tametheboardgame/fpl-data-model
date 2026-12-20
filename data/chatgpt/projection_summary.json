@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:45:48+00:00",
+  "generated_at": "2026-12-20T05:07:51+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -68,7 +68,7 @@
       "web_name": "Haaland",
       "team_name": "Man City",
       "position": "Forward",
-      "price": 15.8,
+      "price": 15.9,
       "expected_points_next_1": 6.008
     },
     {
@@ -108,7 +108,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "expected_points_next_1": 4.917
     },
     {
@@ -230,7 +230,7 @@
       "web_name": "Haaland",
       "team_name": "Man City",
       "position": "Forward",
-      "price": 15.8,
+      "price": 15.9,
       "expected_points_next_3": 18.013
     },
     {
@@ -278,7 +278,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "expected_points_next_3": 14.288
     },
     {
@@ -382,7 +382,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.3,
+      "price": 9.2,
       "expected_points_next_3": 12.702
     }
   ],
@@ -392,7 +392,7 @@
       "web_name": "Haaland",
       "team_name": "Man City",
       "position": "Forward",
-      "price": 15.8,
+      "price": 15.9,
       "component_expected_points_next_1": 4.878
     },
     {
@@ -400,7 +400,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "component_expected_points_next_1": 4.542
     },
     {
@@ -544,7 +544,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.3,
+      "price": 9.2,
       "component_expected_points_next_1": 3.615
     }
   ],
@@ -554,7 +554,7 @@
       "web_name": "Haaland",
       "team_name": "Man City",
       "position": "Forward",
-      "price": 15.8,
+      "price": 15.9,
       "component_expected_points_next_3": 14.375
     },
     {
@@ -602,7 +602,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.7,
+      "price": 5.8,
       "component_expected_points_next_3": 12.747
     },
     {
@@ -666,7 +666,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.3,
+      "price": 9.2,
       "component_expected_points_next_3": 11.495
     },
     {
@@ -716,7 +716,7 @@
   "prospective_snapshot_created": null,
   "gameweek_operations_status": "ready",
   "gameweek_report_material_change": true,
-  "gameweek_report_warning_count": 2,
+  "gameweek_report_warning_count": 3,
   "limitations": [
     "Production policy status is holdout_rejected. The frozen 2025/26 holdout rejected the promoted ensemble on the predeclared promotion standard, including worse rank correlation and top-10 hit rate. Production remains on the validated control model until a separately governed prospective promotion is approved.",
     "The challenger player-sim-3.0-candidate is shadow_only; its diagnostic outputs remain available for audit but do not influence production selections when live weights are zero.",
