@@ -1,43 +1,43 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-21T06:28:36+00:00
+Generated: 2026-12-21T15:31:08+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 124.523
+Hours remaining: 115.481
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Branthwaite
+Transfers: Guéhi to Thiaw
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.412 xPts)
-- Gabriel (Arsenal, 5.52 xPts)
-- Hill (Bournemouth, 4.971 xPts)
-- Branthwaite (Everton, 4.57 xPts)
-- Wirtz (Liverpool, 5.589 xPts)
-- Gibbs-White (Nott'm Forest, 4.484 xPts)
-- Haaland (Man City, 6.644 xPts)
-- Barry (Everton, 4.747 xPts)
-- Groß (Brighton, 4.443 xPts)
-- Barnes (Newcastle, 4.434 xPts)
-- Calvert-Lewin (Leeds, 4.314 xPts)
+- Verbruggen (Brighton, 4.4 xPts)
+- Gabriel (Arsenal, 5.389 xPts)
+- Hill (Bournemouth, 4.985 xPts)
+- Thiaw (Newcastle, 4.175 xPts)
+- Wirtz (Liverpool, 5.497 xPts)
+- Gibbs-White (Nott'm Forest, 4.547 xPts)
+- Haaland (Man City, 6.457 xPts)
+- Barry (Everton, 4.702 xPts)
+- Barnes (Newcastle, 4.458 xPts)
+- Groß (Brighton, 4.417 xPts)
+- Calvert-Lewin (Leeds, 4.345 xPts)
 
-Captain: Haaland (6.644 mean xPts; strategic score 7.8835)
-Vice-captain: Wirtz (5.589 mean xPts; strategic score 6.2854)
+Captain: Haaland (6.457 mean xPts; strategic score 7.6791)
+Vice-captain: Wirtz (5.497 mean xPts; strategic score 6.1841)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Tavernier (3.855 xPts)
-2. Thomas (2.752 xPts)
-3. Konsa (2.53 xPts)
-4. Steele (0.002 xPts)
+1. Tavernier (3.867 xPts)
+2. Thomas (2.863 xPts)
+3. Konsa (2.454 xPts)
+4. Steele (0.001 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -48,11 +48,13 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 - Starting XI changed
 - Transfer recommendation changed
+- Chip recommendation changed
 - Data-quality warning state changed
 - Starting XI correlation exposure changed
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Thiaw / Haaland. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 59168 external-context signals have expired and are excluded.
 
