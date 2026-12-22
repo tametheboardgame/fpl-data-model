@@ -1,9 +1,9 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-22T23:11:46+00:00
+Generated: 2026-12-22T23:36:24+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 83.804
+Hours remaining: 83.393
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.391 xPts)
-- Gabriel (Arsenal, 5.479 xPts)
-- Hill (Bournemouth, 4.86 xPts)
-- Thomas (Coventry City, 3.395 xPts)
-- Wirtz (Liverpool, 5.462 xPts)
-- Gibbs-White (Nott'm Forest, 4.605 xPts)
-- Haaland (Man City, 6.582 xPts)
-- Calvert-Lewin (Leeds, 4.943 xPts)
-- Barry (Everton, 4.61 xPts)
-- Barnes (Newcastle, 4.601 xPts)
-- Tavernier (Bournemouth, 4.275 xPts)
+- Verbruggen (Brighton, 4.414 xPts)
+- Gabriel (Arsenal, 5.644 xPts)
+- Hill (Bournemouth, 4.871 xPts)
+- Guéhi (Man City, 3.424 xPts)
+- Wirtz (Liverpool, 5.565 xPts)
+- Barnes (Newcastle, 4.581 xPts)
+- Haaland (Man City, 6.737 xPts)
+- Calvert-Lewin (Leeds, 4.874 xPts)
+- Barry (Everton, 4.643 xPts)
+- Gibbs-White (Nott'm Forest, 4.559 xPts)
+- Tavernier (Bournemouth, 4.28 xPts)
 
-Captain: Haaland (6.582 mean xPts; strategic score 7.7858)
-Vice-captain: Wirtz (5.462 mean xPts; strategic score 6.0309)
+Captain: Haaland (6.737 mean xPts; strategic score 7.9543)
+Vice-captain: Wirtz (5.565 mean xPts; strategic score 6.1422)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Groß (4.258 xPts)
-2. Guéhi (3.393 xPts)
-3. Konsa (2.639 xPts)
-4. Steele (0.002 xPts)
+1. Groß (4.239 xPts)
+2. Thomas (3.292 xPts)
+3. Konsa (2.739 xPts)
+4. Steele (0.003 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -53,6 +53,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Guéhi / Barnes. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 59392 external-context signals have expired and are excluded.
 
