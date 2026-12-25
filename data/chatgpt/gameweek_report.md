@@ -1,11 +1,11 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-25T07:05:23+00:00
+Generated: 2026-12-25T13:54:17+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 27.91
-Advice level: provisional
-Firm advice allowed: False
+Hours remaining: 21.095
+Advice level: firm
+Firm advice allowed: True
 
 ## Recommended action
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.432 xPts)
-- Gabriel (Arsenal, 5.671 xPts)
-- Hill (Bournemouth, 4.91 xPts)
-- Guéhi (Man City, 3.352 xPts)
-- Wirtz (Liverpool, 5.543 xPts)
-- Barnes (Newcastle, 4.67 xPts)
-- Haaland (Man City, 6.866 xPts)
-- Calvert-Lewin (Leeds, 4.894 xPts)
-- Barry (Everton, 4.672 xPts)
-- Gibbs-White (Nott'm Forest, 4.594 xPts)
-- Tavernier (Bournemouth, 4.26 xPts)
+- Verbruggen (Brighton, 4.413 xPts)
+- Gabriel (Arsenal, 5.535 xPts)
+- Hill (Bournemouth, 4.9 xPts)
+- Thomas (Coventry City, 3.376 xPts)
+- Wirtz (Liverpool, 5.467 xPts)
+- Barnes (Newcastle, 4.666 xPts)
+- Haaland (Man City, 6.708 xPts)
+- Calvert-Lewin (Leeds, 4.933 xPts)
+- Gibbs-White (Nott'm Forest, 4.632 xPts)
+- Barry (Everton, 4.626 xPts)
+- Tavernier (Bournemouth, 4.266 xPts)
 
-Captain: Haaland (6.866 mean xPts; strategic score 8.0945)
-Vice-captain: Wirtz (5.543 mean xPts; strategic score 6.1184)
+Captain: Haaland (6.708 mean xPts; strategic score 7.9228)
+Vice-captain: Wirtz (5.467 mean xPts; strategic score 6.0363)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Groß (4.253 xPts)
-2. Thomas (3.287 xPts)
-3. Konsa (2.752 xPts)
-4. Steele (0.004 xPts)
+1. Groß (4.262 xPts)
+2. Guéhi (3.343 xPts)
+3. Konsa (2.671 xPts)
+4. Steele (0.003 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -49,17 +49,18 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 - Starting XI changed
 - Bench order changed
 - Data-quality warning state changed
+- Deadline advice stage changed
+- Firm-advice safety gate changed
 - Starting XI correlation exposure changed
 
 ## Warnings
 
-- [LOW] The starting XI contains negatively correlated opposing players: Guéhi / Barnes. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 59392 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
-Status: not_due
+Status: required_before_action
 API-Football is plan-blocked, so check official club news and trusted predicted line-ups before applying the recommendation.
 
 ## Deadline snapshot
