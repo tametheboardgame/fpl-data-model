@@ -1,9 +1,9 @@
 # FPL Gameweek 18 Deadline Report
 
 Status: ready
-Generated: 2026-12-26T13:49:02+00:00
+Generated: 2026-12-26T21:55:16+00:00
 UK deadline: 2026-12-29T18:00:00+00:00
-Hours remaining: 76.183
+Hours remaining: 68.079
 Advice level: provisional
 Firm advice allowed: False
 
@@ -17,26 +17,26 @@ Chip: Hold
 ## Starting XI
 
 - Trafford (Leeds, 4.087 xPts)
-- Gabriel (Arsenal, 5.329 xPts)
-- Hill (Bournemouth, 5.163 xPts)
+- Gabriel (Arsenal, 5.218 xPts)
+- Hill (Bournemouth, 5.12 xPts)
 - Silva (Bournemouth, 4.718 xPts)
-- Barnes (Newcastle, 5.285 xPts)
-- Wirtz (Liverpool, 5.269 xPts)
-- Haaland (Man City, 6.649 xPts)
-- Calvert-Lewin (Leeds, 5.14 xPts)
-- Tavernier (Bournemouth, 4.81 xPts)
-- Gibbs-White (Nott'm Forest, 4.621 xPts)
-- Groß (Brighton, 4.064 xPts)
+- Barnes (Newcastle, 5.276 xPts)
+- Wirtz (Liverpool, 5.213 xPts)
+- Haaland (Man City, 6.581 xPts)
+- Calvert-Lewin (Leeds, 5.113 xPts)
+- Tavernier (Bournemouth, 4.767 xPts)
+- Gibbs-White (Nott'm Forest, 4.632 xPts)
+- Groß (Brighton, 4.074 xPts)
 
-Captain: Haaland (6.649 mean xPts; strategic score 7.8422)
-Vice-captain: Barnes (5.285 mean xPts; strategic score 5.9189)
+Captain: Haaland (6.581 mean xPts; strategic score 7.7688)
+Vice-captain: Barnes (5.276 mean xPts; strategic score 5.909)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (3.826 xPts)
-2. Thomas (3.378 xPts)
-3. Konsa (2.655 xPts)
+1. Barry (3.856 xPts)
+2. Thomas (3.42 xPts)
+3. Konsa (2.587 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -51,7 +51,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Warnings
 
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 59392 external-context signals have expired and are excluded.
+- [LOW] 60912 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
