@@ -1,62 +1,6 @@
 {
-  "generated_at": "2026-12-26T07:48:30+00:00",
+  "generated_at": "2026-12-26T13:11:06+00:00",
   "current": {
-    "id": 16,
-    "name": "Gameweek 16",
-    "deadline_time": "2026-12-19T11:00:00Z",
-    "release_time": null,
-    "average_entry_score": 68,
-    "finished": true,
-    "data_checked": true,
-    "highest_scoring_entry": 8236386,
-    "deadline_time_epoch": 1797678000,
-    "deadline_time_game_offset": 0,
-    "highest_score": 155,
-    "is_previous": false,
-    "is_current": true,
-    "is_next": false,
-    "cup_leagues_created": true,
-    "h2h_ko_matches_created": true,
-    "can_enter": false,
-    "can_manage": false,
-    "released": true,
-    "ranked_count": 11391204,
-    "overrides": {
-      "rules": {},
-      "scoring": {},
-      "element_types": [],
-      "pick_multiplier": null
-    },
-    "chip_plays": [
-      {
-        "chip_name": "bboost",
-        "num_played": 374590
-      },
-      {
-        "chip_name": "freehit",
-        "num_played": 165107
-      },
-      {
-        "chip_name": "wildcard",
-        "num_played": 109706
-      },
-      {
-        "chip_name": "3xc",
-        "num_played": 574561
-      }
-    ],
-    "most_selected": 411,
-    "most_transferred_in": 15,
-    "top_element": 453,
-    "top_element_info": {
-      "id": 453,
-      "points": 18
-    },
-    "transfers_made": 9297576,
-    "most_captained": 411,
-    "most_vice_captained": 1
-  },
-  "next": {
     "id": 17,
     "name": "Gameweek 17",
     "deadline_time": "2026-12-26T11:00:00Z",
@@ -69,12 +13,12 @@
     "deadline_time_game_offset": 0,
     "highest_score": null,
     "is_previous": false,
-    "is_current": false,
-    "is_next": true,
+    "is_current": true,
+    "is_next": false,
     "cup_leagues_created": true,
     "h2h_ko_matches_created": true,
-    "can_enter": true,
-    "can_manage": true,
+    "can_enter": false,
+    "can_manage": false,
     "released": true,
     "ranked_count": 0,
     "overrides": {
@@ -86,26 +30,65 @@
     "chip_plays": [
       {
         "chip_name": "bboost",
-        "num_played": 89388
+        "num_played": 412125
       },
       {
         "chip_name": "freehit",
-        "num_played": 55470
+        "num_played": 308430
       },
       {
         "chip_name": "wildcard",
-        "num_played": 41119
+        "num_played": 202579
       },
       {
         "chip_name": "3xc",
-        "num_played": 46584
+        "num_played": 225092
       }
     ],
+    "most_selected": 411,
+    "most_transferred_in": 165,
+    "top_element": 166,
+    "top_element_info": {
+      "id": 166,
+      "points": 8
+    },
+    "transfers_made": 12014981,
+    "most_captained": 411,
+    "most_vice_captained": 1
+  },
+  "next": {
+    "id": 18,
+    "name": "Gameweek 18",
+    "deadline_time": "2026-12-29T18:00:00Z",
+    "release_time": null,
+    "average_entry_score": 0,
+    "finished": false,
+    "data_checked": false,
+    "highest_scoring_entry": null,
+    "deadline_time_epoch": 1798567200,
+    "deadline_time_game_offset": 0,
+    "highest_score": null,
+    "is_previous": false,
+    "is_current": false,
+    "is_next": true,
+    "cup_leagues_created": false,
+    "h2h_ko_matches_created": false,
+    "can_enter": true,
+    "can_manage": true,
+    "released": true,
+    "ranked_count": 0,
+    "overrides": {
+      "rules": {},
+      "scoring": {},
+      "element_types": [],
+      "pick_multiplier": null
+    },
+    "chip_plays": [],
     "most_selected": null,
     "most_transferred_in": null,
     "top_element": null,
     "top_element_info": null,
-    "transfers_made": 2635655,
+    "transfers_made": 0,
     "most_captained": null,
     "most_vice_captained": null
   }
