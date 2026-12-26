@@ -1,9 +1,9 @@
 # FPL Gameweek 17 Deadline Report
 
 Status: ready
-Generated: 2026-12-25T23:00:00+00:00
+Generated: 2026-12-26T05:58:57+00:00
 UK deadline: 2026-12-26T11:00:00+00:00
-Hours remaining: 12.0
+Hours remaining: 5.018
 Advice level: firm
 Firm advice allowed: True
 
@@ -16,27 +16,27 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.425 xPts)
-- Gabriel (Arsenal, 5.616 xPts)
-- Hill (Bournemouth, 4.9 xPts)
-- Guéhi (Man City, 3.347 xPts)
-- Wirtz (Liverpool, 5.619 xPts)
-- Gibbs-White (Nott'm Forest, 4.673 xPts)
-- Haaland (Man City, 6.78 xPts)
-- Calvert-Lewin (Leeds, 4.924 xPts)
-- Barnes (Newcastle, 4.668 xPts)
-- Barry (Everton, 4.637 xPts)
-- Groß (Brighton, 4.263 xPts)
+- Verbruggen (Brighton, 4.407 xPts)
+- Gabriel (Arsenal, 5.49 xPts)
+- Hill (Bournemouth, 4.893 xPts)
+- Thomas (Coventry City, 3.394 xPts)
+- Wirtz (Liverpool, 5.523 xPts)
+- Gibbs-White (Nott'm Forest, 4.693 xPts)
+- Haaland (Man City, 6.639 xPts)
+- Calvert-Lewin (Leeds, 4.957 xPts)
+- Barnes (Newcastle, 4.665 xPts)
+- Barry (Everton, 4.598 xPts)
+- Groß (Brighton, 4.27 xPts)
 
-Captain: Haaland (6.78 mean xPts; strategic score 8.001)
-Vice-captain: Wirtz (5.619 mean xPts; strategic score 6.1995)
+Captain: Haaland (6.639 mean xPts; strategic score 7.8477)
+Vice-captain: Wirtz (5.523 mean xPts; strategic score 6.0957)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Tavernier (4.258 xPts)
-2. Thomas (3.309 xPts)
-3. Konsa (2.71 xPts)
+1. Tavernier (4.265 xPts)
+2. Guéhi (3.338 xPts)
+3. Konsa (2.637 xPts)
 4. Steele (0.003 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -47,10 +47,13 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Starting XI changed
+- Bench order changed
+- Chip recommendation changed
+- Data-quality warning state changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
-- [LOW] The starting XI contains negatively correlated opposing players: Guéhi / Barnes. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 59392 external-context signals have expired and are excluded.
 
@@ -61,7 +64,7 @@ API-Football is plan-blocked, so check official club news and trusted predicted 
 
 ## Deadline snapshot
 
-Freeze status: waiting_for_freeze_window
-Immutable snapshot: Not yet available
+Freeze status: frozen
+Immutable snapshot: prospective/gw17/20261226T055857Z.json
 
 This report is advisory only. No transfers, chips or team changes are made automatically.
