@@ -1,42 +1,42 @@
 # FPL Gameweek 18 Deadline Report
 
 Status: ready
-Generated: 2026-12-27T14:03:35+00:00
+Generated: 2026-12-27T22:20:53+00:00
 UK deadline: 2026-12-29T18:00:00+00:00
-Hours remaining: 51.94
+Hours remaining: 43.652
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Silva, Verbruggen to Trafford
+Transfers: Guéhi to Silva, Verbruggen to Tzolakis
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Trafford (Leeds, 4.087 xPts)
-- Gabriel (Arsenal, 5.437 xPts)
-- Hill (Bournemouth, 5.152 xPts)
+- Tzolakis (Hull City, 4.02 xPts)
+- Gabriel (Arsenal, 5.295 xPts)
+- Hill (Bournemouth, 5.111 xPts)
 - Silva (Bournemouth, 4.718 xPts)
-- Barnes (Newcastle, 5.283 xPts)
-- Wirtz (Liverpool, 5.248 xPts)
-- Haaland (Man City, 6.652 xPts)
-- Calvert-Lewin (Leeds, 5.108 xPts)
-- Tavernier (Bournemouth, 4.811 xPts)
-- Gibbs-White (Nott'm Forest, 4.644 xPts)
+- Barnes (Newcastle, 5.275 xPts)
+- Wirtz (Liverpool, 5.194 xPts)
+- Haaland (Man City, 6.583 xPts)
+- Calvert-Lewin (Leeds, 5.089 xPts)
+- Tavernier (Bournemouth, 4.767 xPts)
+- Gibbs-White (Nott'm Forest, 4.72 xPts)
 - Groß (Brighton, 4.103 xPts)
 
-Captain: Haaland (6.652 mean xPts; strategic score 7.8455)
-Vice-captain: Barnes (5.283 mean xPts; strategic score 5.9167)
+Captain: Haaland (6.583 mean xPts; strategic score 7.7709)
+Vice-captain: Barnes (5.275 mean xPts; strategic score 5.9079)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (3.812 xPts)
-2. Thomas (3.373 xPts)
-3. Konsa (2.709 xPts)
+1. Barry (3.847 xPts)
+2. Thomas (3.483 xPts)
+3. Konsa (2.625 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -53,8 +53,9 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Tzolakis / Calvert-Lewin. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 61160 external-context signals have expired and are excluded.
+- [LOW] 61704 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
