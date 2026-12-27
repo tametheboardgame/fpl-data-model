@@ -1,42 +1,42 @@
 # FPL Gameweek 18 Deadline Report
 
 Status: ready
-Generated: 2026-12-26T22:29:50+00:00
+Generated: 2026-12-27T05:52:00+00:00
 UK deadline: 2026-12-29T18:00:00+00:00
-Hours remaining: 67.503
+Hours remaining: 60.133
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Guéhi to Silva, Verbruggen to Trafford
+Transfers: Guéhi to Silva, Verbruggen to Tzolakis
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Trafford (Leeds, 4.087 xPts)
-- Gabriel (Arsenal, 5.446 xPts)
-- Hill (Bournemouth, 5.159 xPts)
+- Tzolakis (Hull City, 4.02 xPts)
+- Gabriel (Arsenal, 5.315 xPts)
+- Hill (Bournemouth, 5.12 xPts)
 - Silva (Bournemouth, 4.718 xPts)
-- Barnes (Newcastle, 5.287 xPts)
-- Wirtz (Liverpool, 5.252 xPts)
-- Haaland (Man City, 6.633 xPts)
-- Calvert-Lewin (Leeds, 5.111 xPts)
-- Tavernier (Bournemouth, 4.817 xPts)
-- Gibbs-White (Nott'm Forest, 4.636 xPts)
-- Groß (Brighton, 4.116 xPts)
+- Barnes (Newcastle, 5.279 xPts)
+- Wirtz (Liverpool, 5.202 xPts)
+- Haaland (Man City, 6.575 xPts)
+- Calvert-Lewin (Leeds, 5.093 xPts)
+- Tavernier (Bournemouth, 4.776 xPts)
+- Gibbs-White (Nott'm Forest, 4.642 xPts)
+- Groß (Brighton, 4.113 xPts)
 
-Captain: Haaland (6.633 mean xPts; strategic score 7.8249)
-Vice-captain: Barnes (5.287 mean xPts; strategic score 5.9211)
+Captain: Haaland (6.575 mean xPts; strategic score 7.7623)
+Vice-captain: Barnes (5.279 mean xPts; strategic score 5.9123)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (3.82 xPts)
-2. Thomas (3.373 xPts)
-3. Konsa (2.713 xPts)
+1. Barry (3.85 xPts)
+2. Thomas (3.413 xPts)
+3. Konsa (2.636 xPts)
 4. Steele (0.001 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -46,12 +46,16 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- No material changes
+- Starting XI changed
+- Transfer recommendation changed
+- Data-quality warning state changed
+- Starting XI correlation exposure changed
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Tzolakis / Calvert-Lewin. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 60912 external-context signals have expired and are excluded.
+- [LOW] 61160 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 

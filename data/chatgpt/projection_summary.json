@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:29:50+00:00",
+  "generated_at": "2026-12-27T05:52:00+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -48,15 +48,15 @@
   },
   "simulations_per_player_fixture": 600,
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
-  "player_feature_rows": 686,
+  "player_feature_rows": 689,
   "team_feature_rows": 20,
   "raw_fixture_history_rows": 10636,
   "completed_fixture_history_rows": 10636,
-  "fixture_projection_rows": 4116,
-  "player_horizon_rows": 686,
+  "fixture_projection_rows": 4134,
+  "player_horizon_rows": 689,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 63344,
-  "active_external_context_signal_rows": 2432,
+  "active_external_context_signal_rows": 2184,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -116,7 +116,7 @@
       "web_name": "Gabriel",
       "team_name": "Arsenal",
       "position": "Defender",
-      "price": 8.3,
+      "price": 8.4,
       "expected_points_next_1": 4.9
     },
     {
@@ -148,7 +148,7 @@
       "web_name": "Tavernier",
       "team_name": "Bournemouth",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.7,
       "expected_points_next_1": 4.65
     },
     {
@@ -172,7 +172,7 @@
       "web_name": "Evanilson",
       "team_name": "Bournemouth",
       "position": "Forward",
-      "price": 6.7,
+      "price": 6.6,
       "expected_points_next_1": 4.407
     },
     {
@@ -204,7 +204,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.2,
+      "price": 9.1,
       "expected_points_next_1": 4.225
     },
     {
@@ -278,7 +278,7 @@
       "web_name": "Gabriel",
       "team_name": "Arsenal",
       "position": "Defender",
-      "price": 8.3,
+      "price": 8.4,
       "expected_points_next_3": 14.713
     },
     {
@@ -326,7 +326,7 @@
       "web_name": "Evanilson",
       "team_name": "Bournemouth",
       "position": "Forward",
-      "price": 6.7,
+      "price": 6.6,
       "expected_points_next_3": 13.053
     },
     {
@@ -334,7 +334,7 @@
       "web_name": "Tavernier",
       "team_name": "Bournemouth",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.7,
       "expected_points_next_3": 13.033
     },
     {
@@ -374,7 +374,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.2,
+      "price": 9.1,
       "expected_points_next_3": 12.73
     },
     {
@@ -440,7 +440,7 @@
       "web_name": "Gabriel",
       "team_name": "Arsenal",
       "position": "Defender",
-      "price": 8.3,
+      "price": 8.4,
       "component_expected_points_next_1": 4.117
     },
     {
@@ -480,7 +480,7 @@
       "web_name": "Evanilson",
       "team_name": "Bournemouth",
       "position": "Forward",
-      "price": 6.7,
+      "price": 6.6,
       "component_expected_points_next_1": 3.902
     },
     {
@@ -504,7 +504,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.2,
+      "price": 9.1,
       "component_expected_points_next_1": 3.745
     },
     {
@@ -520,7 +520,7 @@
       "web_name": "Tavernier",
       "team_name": "Bournemouth",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.7,
       "component_expected_points_next_1": 3.728
     },
     {
@@ -610,7 +610,7 @@
       "web_name": "Gabriel",
       "team_name": "Arsenal",
       "position": "Defender",
-      "price": 8.3,
+      "price": 8.4,
       "component_expected_points_next_3": 12.048
     },
     {
@@ -626,7 +626,7 @@
       "web_name": "Isak",
       "team_name": "Liverpool",
       "position": "Forward",
-      "price": 9.2,
+      "price": 9.1,
       "component_expected_points_next_3": 11.45
     },
     {
@@ -634,7 +634,7 @@
       "web_name": "Evanilson",
       "team_name": "Bournemouth",
       "position": "Forward",
-      "price": 6.7,
+      "price": 6.6,
       "component_expected_points_next_3": 11.41
     },
     {
@@ -674,7 +674,7 @@
       "web_name": "Tavernier",
       "team_name": "Bournemouth",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.7,
       "component_expected_points_next_3": 11.202
     },
     {
@@ -715,8 +715,8 @@
   "prospective_evaluated_gameweeks": 14,
   "prospective_snapshot_created": null,
   "gameweek_operations_status": "ready",
-  "gameweek_report_material_change": false,
-  "gameweek_report_warning_count": 2,
+  "gameweek_report_material_change": true,
+  "gameweek_report_warning_count": 3,
   "limitations": [
     "Production policy status is holdout_rejected. The frozen 2025/26 holdout rejected the promoted ensemble on the predeclared promotion standard, including worse rank correlation and top-10 hit rate. Production remains on the validated control model until a separately governed prospective promotion is approved.",
     "The challenger player-sim-3.0-candidate is shadow_only; its diagnostic outputs remain available for audit but do not influence production selections when live weights are zero.",
