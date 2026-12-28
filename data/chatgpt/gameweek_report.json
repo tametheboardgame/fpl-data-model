@@ -1,6 +1,6 @@
 {
   "operations_version": "fpl-gameweek-operations-1.9",
-  "generated_at": "2026-12-28T06:44:13+00:00",
+  "generated_at": "2026-12-28T07:30:16+00:00",
   "status": "ready",
   "decision_status": "ready",
   "decision_version": "fpl-decisions-2.7",
@@ -8,19 +8,19 @@
   "deadline": {
     "deadline_time": "2026-12-29T18:00:00+00:00",
     "deadline_time_uk": "2026-12-29T18:00:00+00:00",
-    "hours_remaining": 35.263
+    "hours_remaining": 34.496
   },
   "recommendation": {
     "selection_source": "registered_team",
     "starting_xi": [
       {
-        "player_id": 572,
-        "web_name": "Tzolakis",
-        "team_id": 11,
-        "team_name": "Hull City",
+        "player_id": 109,
+        "web_name": "Verbruggen",
+        "team_id": 5,
+        "team_name": "Brighton",
         "position": "Goalkeeper",
-        "price": 4.7,
-        "expected_points": 4.02,
+        "price": 5.0,
+        "expected_points": 3.907,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -33,7 +33,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 8.4,
-        "expected_points": 5.317,
+        "expected_points": 5.47,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -46,7 +46,7 @@
         "team_name": "Bournemouth",
         "position": "Defender",
         "price": 6.0,
-        "expected_points": 5.098,
+        "expected_points": 5.123,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -72,7 +72,7 @@
         "team_name": "Newcastle",
         "position": "Midfielder",
         "price": 6.7,
-        "expected_points": 5.293,
+        "expected_points": 5.286,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -85,7 +85,7 @@
         "team_name": "Liverpool",
         "position": "Midfielder",
         "price": 8.1,
-        "expected_points": 5.203,
+        "expected_points": 5.225,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -98,7 +98,7 @@
         "team_name": "Man City",
         "position": "Forward",
         "price": 15.9,
-        "expected_points": 6.601,
+        "expected_points": 6.712,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -111,7 +111,7 @@
         "team_name": "Leeds",
         "position": "Forward",
         "price": 6.5,
-        "expected_points": 5.09,
+        "expected_points": 5.166,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -124,7 +124,7 @@
         "team_name": "Bournemouth",
         "position": "Midfielder",
         "price": 6.7,
-        "expected_points": 4.755,
+        "expected_points": 4.771,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -137,7 +137,7 @@
         "team_name": "Nott'm Forest",
         "position": "Midfielder",
         "price": 7.9,
-        "expected_points": 4.68,
+        "expected_points": 4.657,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -150,7 +150,7 @@
         "team_name": "Brighton",
         "position": "Midfielder",
         "price": 6.4,
-        "expected_points": 4.104,
+        "expected_points": 4.103,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -165,7 +165,7 @@
         "team_name": "Everton",
         "position": "Forward",
         "price": 5.7,
-        "expected_points": 3.84,
+        "expected_points": 3.798,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -178,7 +178,7 @@
         "team_name": "Coventry City",
         "position": "Defender",
         "price": 3.9,
-        "expected_points": 3.469,
+        "expected_points": 3.413,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -191,7 +191,7 @@
         "team_name": "Arsenal",
         "position": "Defender",
         "price": 4.5,
-        "expected_points": 2.638,
+        "expected_points": 2.732,
         "availability_status": "a",
         "chance_of_playing": 100,
         "news": "",
@@ -204,7 +204,7 @@
         "team_name": "Brighton",
         "position": "Goalkeeper",
         "price": 3.8,
-        "expected_points": 0.0,
+        "expected_points": 0.002,
         "availability_status": "a",
         "chance_of_playing": null,
         "news": "",
@@ -218,7 +218,7 @@
       "team_name": "Man City",
       "position": "Forward",
       "price": 15.9,
-      "expected_points": 6.601,
+      "expected_points": 6.712,
       "availability_status": "a",
       "chance_of_playing": 100,
       "news": "",
@@ -231,7 +231,7 @@
       "team_name": "Newcastle",
       "position": "Midfielder",
       "price": 6.7,
-      "expected_points": 5.293,
+      "expected_points": 5.286,
       "availability_status": "a",
       "chance_of_playing": null,
       "news": "",
@@ -247,41 +247,20 @@
         "buy": "Silva",
         "sell_price": 5.8,
         "buy_price": 5.3
-      },
-      {
-        "sell_player_id": 109,
-        "sell": "Verbruggen",
-        "buy_player_id": 572,
-        "buy": "Tzolakis",
-        "sell_price": 5.0,
-        "buy_price": 4.7
       }
     ],
     "transfer_action": "make_transfers",
     "free_transfers_before": 2,
     "hit_cost": 0,
-    "bank_after": 1.1,
-    "expected_points": 61.548,
-    "net_expected_points": 61.548,
-    "six_gameweek_net_gain_vs_hold": 6.995,
+    "bank_after": 0.8,
+    "expected_points": 61.982,
+    "net_expected_points": 61.982,
+    "six_gameweek_net_gain_vs_hold": 6.822,
     "six_gameweek_total_hit_cost": 0,
     "lineup_correlation": {
-      "opposing_pairs": [
-        {
-          "fixture_id": 176,
-          "defender_player_id": 572,
-          "defender": "Tzolakis",
-          "defender_team_id": 11,
-          "attacker_player_id": 346,
-          "attacker": "Calvert-Lewin",
-          "attacker_team_id": 13,
-          "clean_sheet_expected_points": 0.7467,
-          "attacking_return_probability": 0.3867,
-          "negative_correlation_exposure": 0.2887
-        }
-      ],
-      "opposing_pair_count": 1,
-      "negative_correlation_exposure": 0.2887,
+      "opposing_pairs": [],
+      "opposing_pair_count": 0,
+      "negative_correlation_exposure": 0,
       "principle": "Opposing attackers and defenders do not change mean expected points, but they reduce line-up variance and ceiling. Balanced selection keeps mean points primary; aggressive selection applies a bounded exposure penalty."
     },
     "squad_player_ids": [
@@ -289,6 +268,7 @@
       31,
       60,
       68,
+      109,
       111,
       124,
       173,
@@ -298,8 +278,7 @@
       411,
       453,
       480,
-      566,
-      572
+      566
     ]
   },
   "captaincy_audit": {
@@ -307,20 +286,20 @@
     "captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 411,
-      "displayed_mean_xpts": 6.601,
-      "risk_adjusted_mean_input": 6.601,
-      "strategic_score": 7.7904,
+      "displayed_mean_xpts": 6.712,
+      "risk_adjusted_mean_input": 6.712,
+      "strategic_score": 7.9103,
       "selection_basis": "route_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 1.1894,
-        "ceiling_contribution": 0.7394,
+        "bounded_strategic_bonus": 1.1983,
+        "ceiling_contribution": 0.7483,
         "rank_pressure_contribution": 0.45,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 88.77,
         "availability_confidence": 1.0,
-        "points_p90": 11.349,
+        "points_p90": 11.5399,
         "probability_10_plus": 0.1833,
         "probability_15_plus": 0.0383,
         "ownership_percent": 79.1
@@ -331,20 +310,20 @@
     "vice_captain": {
       "utility_version": "strategic-captain-1.0",
       "player_id": 453,
-      "displayed_mean_xpts": 5.293,
-      "risk_adjusted_mean_input": 5.293,
-      "strategic_score": 5.9277,
+      "displayed_mean_xpts": 5.286,
+      "risk_adjusted_mean_input": 5.286,
+      "strategic_score": 5.92,
       "selection_basis": "decision_strategic_utility",
       "components": {
-        "bounded_strategic_bonus": 0.6347,
-        "ceiling_contribution": 0.6347,
+        "bounded_strategic_bonus": 0.634,
+        "ceiling_contribution": 0.634,
         "rank_pressure_contribution": 0.0,
         "position_uncertainty_penalty": 0.0,
         "defensive_exception_margin": 0.0,
         "selection_risk_penalty": 0.0,
         "expected_minutes": 86.68,
         "availability_confidence": 1.0,
-        "points_p90": 10.0761,
+        "points_p90": 10.0628,
         "probability_10_plus": 0.1067,
         "probability_15_plus": 0.0067,
         "ownership_percent": 26.8
@@ -380,7 +359,7 @@
       22,
       23
     ],
-    "net_gain_vs_hold": 6.995,
+    "net_gain_vs_hold": 6.822,
     "gameweek_plan": [
       {
         "gameweek": 18,
@@ -392,25 +371,17 @@
             "buy_price": 5.3,
             "sell": "Guéhi",
             "buy": "Silva"
-          },
-          {
-            "sell_player_id": 109,
-            "buy_player_id": 572,
-            "sell_price": 5.0,
-            "buy_price": 4.7,
-            "sell": "Verbruggen",
-            "buy": "Tzolakis"
           }
         ],
         "free_transfers_before": 2,
         "hit_cost": 0,
-        "bank_after": 1.1,
-        "lineup_expected_points": 61.548,
-        "net_expected_points": 61.548,
+        "bank_after": 0.8,
+        "lineup_expected_points": 61.982,
+        "net_expected_points": 61.982,
         "captain_player_id": 411,
         "captain": "Haaland",
         "starter_player_ids": [
-          572,
+          109,
           4,
           60,
           566,
@@ -425,8 +396,17 @@
       },
       {
         "gameweek": 19,
-        "transfers": [],
-        "free_transfers_before": 1,
+        "transfers": [
+          {
+            "sell_player_id": 109,
+            "buy_player_id": 572,
+            "sell_price": 5.0,
+            "buy_price": 4.7,
+            "sell": "Verbruggen",
+            "buy": "Tzolakis"
+          }
+        ],
+        "free_transfers_before": 2,
         "hit_cost": 0,
         "bank_after": 1.1,
         "lineup_expected_points": 61.08,
@@ -548,11 +528,6 @@
   "availability_risks": [],
   "warnings": [
     {
-      "code": "opposing_player_correlation",
-      "severity": "low",
-      "message": "The starting XI contains negatively correlated opposing players: Tzolakis / Calvert-Lewin. This affects variance, not mean expected points."
-    },
-    {
       "code": "provider_plan_blocked",
       "severity": "low",
       "message": "API-Football is unavailable under the current plan; recommendations use the remaining sources."
@@ -568,7 +543,7 @@
       "file": "odds_api_status.json",
       "provider": "The Odds API",
       "status": "ok",
-      "generated_at": "2026-12-27T22:27:59+00:00",
+      "generated_at": "2026-12-28T06:55:47+00:00",
       "required_action": null,
       "error": null
     },
@@ -583,8 +558,8 @@
   ],
   "source_freshness": {
     "official_fpl_generated_at": "2026-12-28T06:42:51+00:00",
-    "external_context_generated_at": "2026-12-28T06:44:13+00:00",
-    "active_external_signals": 1824,
+    "external_context_generated_at": "2026-12-28T07:30:16+00:00",
+    "active_external_signals": 1984,
     "expired_external_signals": 61976
   },
   "fixture_schedule_monitor": {
@@ -1498,7 +1473,7 @@
       "type": "starting_xi",
       "summary": "Starting XI changed",
       "before": [
-        385,
+        572,
         4,
         60,
         566,
@@ -1511,7 +1486,7 @@
         124
       ],
       "after": [
-        572,
+        109,
         4,
         60,
         566,
@@ -1534,17 +1509,13 @@
         ],
         [
           109,
-          385
+          572
         ]
       ],
       "after": [
         [
           388,
           566
-        ],
-        [
-          109,
-          572
         ]
       ]
     },
@@ -1557,6 +1528,10 @@
           "low"
         ],
         [
+          "opposing_player_correlation",
+          "low"
+        ],
+        [
           "provider_plan_blocked",
           "low"
         ]
@@ -1564,10 +1539,6 @@
       "after": [
         [
           "expired_context",
-          "low"
-        ],
-        [
-          "opposing_player_correlation",
           "low"
         ],
         [
@@ -1579,13 +1550,13 @@
     {
       "type": "lineup_correlation",
       "summary": "Starting XI correlation exposure changed",
-      "before": 0,
-      "after": 0.2887
+      "before": 0.2887,
+      "after": 0
     }
   ],
   "material_change": true,
   "change_summary": "Starting XI changed Transfer recommendation changed Data-quality warning state changed Starting XI correlation exposure changed",
-  "decision_fingerprint": "f48118027c41db0b89dfdbd8353093cfe30d63c53e8c2b69165b8ba6abb6d8fa",
-  "archive_created_this_run": "operations/gw18/20261228T064413Z.json",
-  "archive_markdown_created_this_run": "operations/gw18/20261228T064413Z.md"
+  "decision_fingerprint": "15100b8a3209277f8169a9f0b3113a0fd3d2756166dfa36878be575aa642ffbb",
+  "archive_created_this_run": "operations/gw18/20261228T073016Z.json",
+  "archive_markdown_created_this_run": "operations/gw18/20261228T073016Z.md"
 }
