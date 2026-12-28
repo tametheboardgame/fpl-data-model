@@ -1,46 +1,46 @@
 {
   "prospective_version": "fpl-prospective-1.1",
-  "generated_at": "2026-12-28T07:32:06+00:00",
+  "generated_at": "2026-12-28T22:34:53+00:00",
   "status": "ready",
-  "evaluated_gameweeks": 14,
-  "skipped_unfinalised_gameweeks": 1,
+  "evaluated_gameweeks": 15,
+  "skipped_unfinalised_gameweeks": 0,
   "minimum_gameweeks_for_evidence": 10,
   "arms": [
     {
       "arm_id": "full_context_selection",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 775.0,
-      "average_actual_points": 55.357
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 826.0,
+      "average_actual_points": 55.067
     },
     {
       "arm_id": "no_external_selection",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 777.0,
-      "average_actual_points": 55.5
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 828.0,
+      "average_actual_points": 55.2
     },
     {
       "arm_id": "no_odds_selection",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 777.0,
-      "average_actual_points": 55.5
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 828.0,
+      "average_actual_points": 55.2
     },
     {
       "arm_id": "ownership_baseline",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 785.0,
-      "average_actual_points": 56.071
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 836.0,
+      "average_actual_points": 55.733
     },
     {
       "arm_id": "quantitative_only_selection",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 777.0,
-      "average_actual_points": 55.5
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 828.0,
+      "average_actual_points": 55.2
     },
     {
       "arm_id": "system_strategy",
-      "evaluated_gameweeks": 14,
-      "total_actual_points": 840.0,
-      "average_actual_points": 60.0
+      "evaluated_gameweeks": 15,
+      "total_actual_points": 891.0,
+      "average_actual_points": 59.4
     }
   ],
   "comparisons": [
@@ -48,8 +48,8 @@
       "comparison_id": "all_context_value",
       "treatment": "full_context_selection",
       "control": "no_external_selection",
-      "paired_gameweeks": 14,
-      "average_points_delta": -0.143,
+      "paired_gameweeks": 15,
+      "average_points_delta": -0.133,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -57,8 +57,8 @@
       "comparison_id": "odds_value",
       "treatment": "full_context_selection",
       "control": "no_odds_selection",
-      "paired_gameweeks": 14,
-      "average_points_delta": -0.143,
+      "paired_gameweeks": 15,
+      "average_points_delta": -0.133,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -66,7 +66,7 @@
       "comparison_id": "qualitative_value",
       "treatment": "no_external_selection",
       "control": "quantitative_only_selection",
-      "paired_gameweeks": 14,
+      "paired_gameweeks": 15,
       "average_points_delta": 0.0,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
@@ -75,8 +75,8 @@
       "comparison_id": "model_vs_ownership",
       "treatment": "full_context_selection",
       "control": "ownership_baseline",
-      "paired_gameweeks": 14,
-      "average_points_delta": -0.714,
+      "paired_gameweeks": 15,
+      "average_points_delta": -0.667,
       "treatment_win_rate": 0.0,
       "status": "inconclusive"
     },
@@ -84,13 +84,13 @@
       "comparison_id": "strategy_vs_ownership",
       "treatment": "system_strategy",
       "control": "ownership_baseline",
-      "paired_gameweeks": 14,
-      "average_points_delta": 3.929,
-      "treatment_win_rate": 0.6429,
+      "paired_gameweeks": 15,
+      "average_points_delta": 3.667,
+      "treatment_win_rate": 0.6,
       "status": "positive_evidence"
     }
   ],
-  "latest_gameweek": 16,
+  "latest_gameweek": 17,
   "finality_requirement": "finished=true and data_checked=true",
   "finality_source": "raw/latest/bootstrap-static.json",
   "governance": "Evidence is reported prospectively; source weights are not changed automatically."
