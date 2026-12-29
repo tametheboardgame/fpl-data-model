@@ -1,9 +1,9 @@
 # FPL Gameweek 19 Deadline Report
 
 Status: ready
-Generated: 2026-12-29T20:01:31+00:00
+Generated: 2026-12-29T20:30:27+00:00
 UK deadline: 2027-01-01T18:30:00+00:00
-Hours remaining: 70.475
+Hours remaining: 69.993
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.952 xPts)
-- Gabriel (Arsenal, 5.495 xPts)
+- Verbruggen (Brighton, 3.964 xPts)
+- Gabriel (Arsenal, 5.71 xPts)
 - De Cuyper (Brighton, 5.305 xPts)
-- Hill (Bournemouth, 4.681 xPts)
-- Wirtz (Liverpool, 5.1 xPts)
-- Gibbs-White (Nott'm Forest, 5.064 xPts)
-- Haaland (Man City, 6.496 xPts)
-- Calvert-Lewin (Leeds, 5.04 xPts)
-- Barnes (Newcastle, 4.717 xPts)
-- Groß (Brighton, 4.689 xPts)
-- Tavernier (Bournemouth, 4.172 xPts)
+- Hill (Bournemouth, 4.753 xPts)
+- Wirtz (Liverpool, 5.293 xPts)
+- Gibbs-White (Nott'm Forest, 4.982 xPts)
+- Haaland (Man City, 6.65 xPts)
+- Calvert-Lewin (Leeds, 4.97 xPts)
+- Groß (Brighton, 4.75 xPts)
+- Barnes (Newcastle, 4.71 xPts)
+- Tavernier (Bournemouth, 4.268 xPts)
 
-Captain: Haaland (6.496 mean xPts; strategic score 7.6889)
-Vice-captain: Wirtz (5.1 mean xPts; strategic score 5.8388)
+Captain: Haaland (6.65 mean xPts; strategic score 7.8561)
+Vice-captain: Wirtz (5.293 mean xPts; strategic score 6.0552)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (4.17 xPts)
-2. Thomas (2.698 xPts)
-3. Mfuni (2.616 xPts)
-4. Petrović (2.985 xPts)
+1. Barry (4.109 xPts)
+2. Thomas (2.536 xPts)
+3. Mfuni (2.455 xPts)
+4. Petrović (3.022 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,16 +46,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Target Gameweek changed
-- Deadline changed
 - Starting XI changed
-- Bench order changed
-- Vice-captain changed
-- Transfer recommendation changed
-- Chip recommendation changed
-- Fixture information changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
 
 ## Warnings
 
