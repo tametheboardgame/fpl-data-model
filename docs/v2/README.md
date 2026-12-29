@@ -1,6 +1,6 @@
 # Project Oracle | FPL V2
 
-**Planning record opened 29 December 2026.** The next step is research. V1 continues to provide all live advice. This plan starts no jobs and grants no permission to change the model, publish forecasts or act on an FPL account.
+**Planning record opened 29 December 2026.** [Research](research.md) is under way. See the [register](plan.json) for the current task. V1 continues to provide all live advice. This plan starts no jobs and grants no permission to change the model, publish forecasts or act on an FPL account.
 
 The question for January is which changes help a manager make better decisions with the squad, money and information actually available at each deadline. A simpler model, a targeted repair or keeping part of V1 are all valid findings. Research can change the architecture, scope, order, dates and even whether a full rebuild is worthwhile.
 
@@ -9,7 +9,7 @@ The question for January is which changes help a manager make better decisions w
 1. Read [AGENTS.md](../../AGENTS.md), [PROJECT_STATE.md](../../PROJECT_STATE.md), [ROADMAP.md](../../ROADMAP.md) and the [production policy](../../data/model/ensemble_production_policy.json) on current `main`. Check the branch head, open PRs and CI for newer work.
 2. Open the [task register](plan.json). It is the source for Oracle task status, dependencies, target dates and output paths. All paths in it are relative to the repository root. Output paths are prospective until a report is saved. Check linked work and open PRs before starting a task.
 3. **`Start ORACLE-NEXT`** means resume your unfinished brief or take the first ready research or review task whose dependencies are complete, in register order. **`Start ORACLE-R4`**, for example, selects the optimisation brief directly. The seven briefs can be undertaken independently. [Read the briefs](research.md) and the [dated V1 findings](baseline.md) first.
-4. Work on the selected brief only. For shared work, record `in_progress`, the contributor or work link and the next step so others can avoid duplicating it. Record the findings at its output path. When saving progress, update its status and evidence reference in the register, then update both root handover files for material changes. Leave a specific next step for unfinished work. Preserve other contributors' changes.
+4. For a single-brief request, stay with that brief. For a programme-wide request, save each investigation separately and continue in scope. For shared work, record `in_progress`, the contributor or work link and the next step so others can avoid duplicating it. Record the findings at its output path. When saving progress, update its status and evidence reference in the register, then update both root handover files for material changes. Leave a specific next step for unfinished work. Preserve other contributors' changes.
 5. If no research or review task is eligible, report the outstanding dependencies or the decision needed. A date passing cannot unlock implementation. `FPL-NEXT` and `FPL-22E` retain their live gameweek meaning.
 
 ## Target calendar

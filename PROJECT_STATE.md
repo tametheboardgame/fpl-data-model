@@ -25,7 +25,9 @@ When receiving one of those commands:
 
 ## Project Oracle | Separate research track
 
-Planning recorded on 29 December 2026. The [GW18 review](docs/v2/baseline.md) identified affordability, fixture-specific availability and replay issues. The [seven research briefs](docs/v2/research.md) are ready to start. None has been completed. Synthesis and independent review come before any development decision.
+Research completed so far: [R1](docs/v2/research/R1.md). Next eligible task: R2.
+
+Planning recorded on 29 December 2026. The [GW18 review](docs/v2/baseline.md) identified affordability, fixture-specific availability and replay issues. The [research briefs](docs/v2/research.md) and [task register](docs/v2/plan.json) track evidence and open work. Synthesis and independent review come before any development decision.
 
 The proposed build window is 8 to 15 January 2027. Research can change the scope and calendar. V1 continues to provide live advice under the existing production policy. No model change, automated research, parallel run or release has been initiated by this plan.
 

@@ -4,7 +4,7 @@
   "track": "FPL V2",
   "as_of": "2026-12-29",
   "time_zone": "Europe/London",
-  "status": "planning",
+  "status": "research_in_progress",
   "baseline_commit": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
   "entry_point": "docs/v2/README.md",
   "findings": "docs/v2/baseline.md",
@@ -65,10 +65,12 @@
       "id": "R1",
       "title": "Football match prediction",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r1-football-match-prediction",
-      "output": "docs/v2/research/R1.md"
+      "output": "docs/v2/research/R1.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R1.md"
     },
     {
       "id": "R2",
@@ -203,6 +205,15 @@
     {
       "date": "2026-12-29",
       "change": "Proposed calendar and research briefs recorded. Architecture, scope and dates open to revision at S1 and S2."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R1 recorded an exploratory score and clean-sheet comparison. The default data budget is £0."
     }
-  ]
+  ],
+  "budget": {
+    "default_spend_gbp": 0,
+    "paid_access_authorised": false,
+    "preference": "Prefer existing public data or free access. Record any paid alternative separately with an explicit decision before use."
+  }
 }

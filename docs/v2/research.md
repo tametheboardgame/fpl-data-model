@@ -2,7 +2,7 @@
 
 [Plan](README.md) | [Task status and output paths](plan.json) | [V1 findings](baseline.md)
 
-Each brief can be given to a separate researcher. Use the same evidence standard across all seven so a later review can compare them. The reports are future deliverables. No findings are assumed.
+Each brief can be given to a separate researcher. Use the same evidence standard across all seven so a later review can compare them. [The register](plan.json) tracks which reports have been written. Research covers the whole programme. Each brief has a separate output.
 
 ## Instructions for each investigation
 

@@ -229,6 +229,8 @@ Do not inherit `Haaland` captain / `João Pedro` vice, `roll_or_hold`, or any pr
 
 ## Project Oracle | FPL V2 research and proposed rebuild
 
+Research completed so far: [R1](docs/v2/research/R1.md). Next eligible task: R2.
+
 **Planning only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
 
 1. **29 December 2026 to 3 January 2027.** R1 to R7 cover match prediction, player availability and returns, FPL scoring, optimisation, data, evaluation and AI-assisted news. Use `Start ORACLE-R1` to request a particular brief, substituting its ID.
