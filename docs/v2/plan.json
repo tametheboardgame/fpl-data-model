@@ -4,11 +4,11 @@
   "track": "FPL V2",
   "as_of": "2026-12-29",
   "time_zone": "Europe/London",
-  "status": "synthesis_ready",
+  "status": "independent_review_pending",
   "baseline_commit": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
   "entry_point": "docs/v2/README.md",
   "findings": "docs/v2/baseline.md",
-  "scope": "Documentation only. Research, implementation and release require separate instructions. No live model or account changes.",
+  "scope": "Research and synthesis recorded. Independent review is next. Implementation and release require separate instruction. No live model or account changes.",
   "resume": {
     "command": "Start ORACLE-NEXT",
     "select": "Resume your unfinished brief or take the first ready task in list order with all dependencies complete. Limit to research and review windows.",
@@ -28,11 +28,14 @@
   "windows": {
     "research": {
       "start": "2026-12-29",
-      "end": "2027-01-03"
+      "end": "2027-01-03",
+      "completed_on": "2026-12-29"
     },
     "review": {
       "start": "2027-01-04",
-      "end": "2027-01-07"
+      "end": "2027-01-07",
+      "synthesis_completed_on": "2026-12-29",
+      "condition": "S2 may start early. Keep 4 to 7 January for independent review and planning."
     },
     "build": {
       "start": "2027-01-08",
@@ -202,25 +205,30 @@
       "brief": "docs/v2/research.md#r13-player-forecasts-against-recent-form",
       "output": "docs/v2/research/R13.md",
       "completed_on": "2026-12-29",
-      "evidence": "docs/v2/research/R13.md"
+      "evidence": "docs/v2/research/R13.md",
+      "results": "docs/v2/research/R13-results.json"
     },
     {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
-      "status": "ready",
+      "status": "complete",
       "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13"],
       "brief": "docs/v2/research.md#s1-synthesis",
-      "output": "docs/v2/decisions.md"
+      "output": "docs/v2/decisions.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/decisions.md"
     },
     {
       "id": "S2",
       "title": "Independent challenge",
       "window": "review",
-      "status": "waiting",
+      "status": "ready",
       "depends_on": ["S1"],
       "brief": "docs/v2/research.md#s2-independent-challenge",
-      "output": "docs/v2/review.md"
+      "output": "docs/v2/review.md",
+      "requires_independent_reviewer": true,
+      "instructions": "docs/v2/review-brief.md"
     },
     {
       "id": "B1",
@@ -228,7 +236,8 @@
       "window": "build",
       "status": "proposed",
       "depends_on": ["S2"],
-      "brief": "docs/v2/README.md#candidate-build-sequence"
+      "brief": "docs/v2/README.md#candidate-build-sequence",
+      "requires_implementation_instruction": true
     },
     {
       "id": "B2",
@@ -323,11 +332,37 @@
     {
       "date": "2026-12-29",
       "change": "R13 compared V1 with three-week form on 8,595 player-weeks. Retain the points benchmark and investigate minutes separately."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "S1 proposes keeping V1 as control, prioritising legal replay and testing fixture-level minutes. S2 awaits an independent reviewer. No build is authorised."
     }
   ],
   "budget": {
     "default_spend_gbp": 0,
     "paid_access_authorised": false,
     "preference": "Prefer existing public data or free access. Record any paid alternative separately with an explicit decision before use."
+  },
+  "decision_record": "docs/v2/decisions.md",
+  "review_instructions": "docs/v2/review-brief.md",
+  "first_experiment": "Compare V1, three-week minutes and fixture-specific availability and minutes under identical scoring and financial assumptions.",
+  "build_priority": [
+    "B1 identity, time, permissions and finances",
+    "B2 legal replay and scoring regression tests",
+    "B3 fixture-specific minutes, limited B4 comparison",
+    "B5 and B6 small transfer and chip test cases",
+    "B7 isolated shadow if ready"
+  ],
+  "additional_data_pilot": {
+    "candidate": "football-data.org",
+    "use": "Champions League matches for fixture congestion",
+    "status": "proposed_unverified_token_access",
+    "dependencies": [
+      "terms review",
+      "coverage check",
+      "zero incremental cost",
+      "measured gain"
+    ],
+    "fallback": "Existing data with rest unknown where coverage is incomplete"
   }
 }

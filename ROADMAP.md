@@ -229,13 +229,13 @@ Do not inherit `Haaland` captain / `João Pedro` vice, `roll_or_hold`, or any pr
 
 ## Project Oracle | FPL V2 research and proposed rebuild
 
-Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R6](docs/v2/research/R6.md), [R7](docs/v2/research/R7.md), [R8](docs/v2/research/R8.md), [R9](docs/v2/research/R9.md), [R10](docs/v2/research/R10.md), [R11](docs/v2/research/R11.md), [R12](docs/v2/research/R12.md), [R13](docs/v2/research/R13.md). Next eligible task: S1.
+[All 13 research reports](docs/v2/research.md) and [S1 decisions](docs/v2/decisions.md) are complete. [S2 independent review](docs/v2/review-brief.md) is ready. Use `Start ORACLE-NEXT` in a fresh review context. The £0 data plan adds no live dependencies.
 
-**Planning only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
+**Research and design only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
 
-1. **29 December 2026 to 3 January 2027.** R1 to R7 cover match prediction, player availability and returns, FPL scoring, optimisation, data, evaluation and AI-assisted news. Use `Start ORACLE-R1` to request a particular brief, substituting its ID.
-2. **4 to 7 January.** S1 synthesises evidence and revises the plan. S2 independently challenges it. Record the decision before development.
-3. **8 to 15 January.** Proposed build and historical validation window, subject to the review and separate instruction.
+1. **29 December 2026 to 3 January 2027.** Seven original reports, six follow-ups and synthesis completed early. The [free feed assessment](docs/v2/research/R5.md) recommends a fixture congestion pilot after permission and coverage checks.
+2. **4 to 7 January.** S2 independently challenges the S1 recommendations. Record the decision before development.
+3. **8 to 15 January.** If reviewed and authorised, reconstruct affordable decisions and legal replay first. Test a fixture-specific minutes challenger in isolation. Defer a full rebuild pending evidence.
 4. **16 to 31 January.** Target independent forecasts for GW21 to GW23 while V1 remains live. Review final scores and transfers on 1 to 4 February.
 5. **GW24 onwards.** Consider release only if evidence and production governance support it. Otherwise extend testing, revise or stop.
 

@@ -25,11 +25,11 @@ When receiving one of those commands:
 
 ## Project Oracle | Separate research track
 
-Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R6](docs/v2/research/R6.md), [R7](docs/v2/research/R7.md), [R8](docs/v2/research/R8.md), [R9](docs/v2/research/R9.md), [R10](docs/v2/research/R10.md), [R11](docs/v2/research/R11.md), [R12](docs/v2/research/R12.md), [R13](docs/v2/research/R13.md). Next eligible task: S1.
+[All 13 research reports](docs/v2/research.md) and [S1 decisions](docs/v2/decisions.md) are complete. [S2 independent review](docs/v2/review-brief.md) is ready. Use `Start ORACLE-NEXT` in a fresh review context. The £0 data plan adds no live dependencies.
 
-Planning recorded on 29 December 2026. The [GW18 review](docs/v2/baseline.md) identified affordability, fixture-specific availability and replay issues. The [research briefs](docs/v2/research.md) and [task register](docs/v2/plan.json) track evidence and open work. Synthesis and independent review come before any development decision.
+Research completed on 29 December 2026. [V1 beat simple form on player points](docs/v2/research/R13.md) but predicted minutes less accurately among regulars. Prioritise financial reconstruction, legal replay and fixture-specific availability. Check [public export permissions](docs/v2/research/R11.md) separately. Leave the model and deadlines unchanged.
 
-The proposed build window is 8 to 15 January 2027. Research can change the scope and calendar. V1 continues to provide live advice under the existing production policy. No model change, automated research, parallel run or release has been initiated by this plan.
+The proposed build window is 8 to 15 January 2027. Research can change the scope and calendar. V1 continues to provide live advice under the existing production policy. No build, parallel run or release has started.
 
 ## Strategic objective
 

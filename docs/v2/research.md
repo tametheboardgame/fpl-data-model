@@ -2,7 +2,25 @@
 
 [Plan](README.md) | [Task status and output paths](plan.json) | [V1 findings](baseline.md)
 
-Each brief can be given to a separate researcher. Use the same evidence standard across all seven so a later review can compare them. [The register](plan.json) tracks which reports have been written. Research covers the whole programme. Each brief has a separate output.
+Each brief can be given to a separate researcher. Use the same evidence standard across all investigations so a later review can compare them. [The register](plan.json) tracks which reports have been written. Research covers the whole programme. Each brief has a separate output.
+
+## Completed investigations
+
+- [R1 | Football match prediction](research/R1.md)
+- [R2 | Player returns and availability](research/R2.md)
+- [R3 | FPL scoring and existing models](research/R3.md)
+- [R4 | Squad optimisation and strategy](research/R4.md)
+- [R5 | Data sources and reliability](research/R5.md)
+- [R6 | Evaluation and decision quality](research/R6.md)
+- [R7 | AI-assisted news and automation](research/R7.md)
+- [R8 | Club line-ups and replacement minutes](research/R8.md)
+- [R9 | Season scoring reconciliation](research/R9.md)
+- [R10 | Deadlines and historical identity](research/R10.md)
+- [R11 | Publication and storage review](research/R11.md)
+- [R12 | Simulation precision and decision stability](research/R12.md)
+- [R13 | Player forecasts against recent form](research/R13.md)
+
+[Forecast comparison data](research/R13-results.json) · [S1 decisions](decisions.md) · [S2 review brief](review-brief.md)
 
 ## Instructions for each investigation
 
