@@ -4,7 +4,7 @@
   "track": "FPL V2",
   "as_of": "2026-12-29",
   "time_zone": "Europe/London",
-  "status": "research_in_progress",
+  "status": "synthesis_ready",
   "baseline_commit": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
   "entry_point": "docs/v2/README.md",
   "findings": "docs/v2/baseline.md",
@@ -164,10 +164,12 @@
       "id": "R10",
       "title": "Deadlines and historical identity",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r10-deadlines-and-historical-identity",
-      "output": "docs/v2/research/R10.md"
+      "output": "docs/v2/research/R10.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R10.md"
     },
     {
       "id": "R11",
@@ -184,16 +186,18 @@
       "id": "R12",
       "title": "Simulation precision and decision stability",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r12-simulation-precision-and-decision-stability",
-      "output": "docs/v2/research/R12.md"
+      "output": "docs/v2/research/R12.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R12.md"
     },
     {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
-      "status": "waiting",
+      "status": "ready",
       "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12"],
       "brief": "docs/v2/research.md#s1-synthesis",
       "output": "docs/v2/decisions.md"
@@ -300,6 +304,10 @@
     {
       "date": "2026-12-29",
       "change": "R8 checked 340 club line-ups. R9 reconciled 11,327 player-fixture records with 15,562 points and verified BPS tie handling."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R10 verified time and identity joins. R12 measured rare event resolution. All 12 research reports are recorded for synthesis."
     }
   ],
   "budget": {

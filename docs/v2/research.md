@@ -6,7 +6,7 @@ Each brief can be given to a separate researcher. Use the same evidence standard
 
 ## Instructions for each investigation
 
-Use `Start ORACLE-R1` through `Start ORACLE-R7` with the corresponding brief. Read the [prediction contract](../prediction_contract.md) and inspect the relevant implementation. Investigate published research, reproducible implementations and credible counterexamples. Distinguish evidence about predicting football from evidence that a method improves FPL decisions. Identify what was actually known at the time of each prediction.
+Use `Start ORACLE-R1` through `Start ORACLE-R12` with the corresponding brief. Read the [prediction contract](../prediction_contract.md) and inspect the relevant implementation. Investigate published research, reproducible implementations and credible counterexamples. Distinguish evidence about predicting football from evidence that a method improves FPL decisions. Identify what was actually known at the time of each prediction.
 
 Write a Markdown report at the path in the register. Include these sections.
 
@@ -69,7 +69,7 @@ Measure the scale of random sampling error in the current forecasts, including r
 
 ## S1. Synthesis
 
-Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
+Read the seven original reports and the five additional investigations, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
 
 ## S2. Independent challenge
 
