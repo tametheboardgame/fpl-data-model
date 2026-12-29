@@ -13,7 +13,7 @@ A new project chat can simply say:
 
 - `Start FPL-NEXT` — continue the first incomplete item in `ROADMAP.md`; **currently FPL-22E**.
 - `Start FPL-22E` — fresh actionable-Gameweek reassessment from current production outputs plus independent current-news checks.
-- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
+- `Start ORACLE-NEXT` checks the [Oracle register](docs/v2/plan.json). [S2 is complete](docs/v2/review.md). Report the pending B1 and B2 build decision and stop unless a new research brief is ready. The live gameweek process stays separate.
 
 When receiving one of those commands:
 
@@ -25,11 +25,11 @@ When receiving one of those commands:
 
 ## Project Oracle | Separate research track
 
-[All 13 research reports](docs/v2/research.md) and [S1 decisions](docs/v2/decisions.md) are complete. [S2 independent review](docs/v2/review-brief.md) is ready. Use `Start ORACLE-NEXT` in a fresh review context. The £0 data plan adds no live dependencies.
+**29 December 2026. [S2 verdict](docs/v2/review.md) is revise.** R1–R13, S1 and S2 are complete. No research brief is ready. The next decision is whether to authorise an offline £0 B1 and B2 build for 8–15 January 2027. No implementation, parallel run or promotion has started. Keep V1 live.
 
-Research completed on 29 December 2026. [V1 beat simple form on player points](docs/v2/research/R13.md) but predicted minutes less accurately among regulars. Prioritise financial reconstruction, legal replay and fixture-specific availability. Check [public export permissions](docs/v2/research/R11.md) separately. Leave the model and deadlines unchanged.
+[The original forecast commits](docs/v2/research/S2-results.json) show 62 of 86 first-time dated absence cases played in weeks two to six despite zero projected minutes. The GW8 strategy missed 18 substitution points. The 07:44 GW18 pair at the reviewed revision exceeded inferred buying power by £0.2m. These are historical checks only. Verify sale proceeds separately before relying on any live transfer route.
 
-The proposed build window is 8 to 15 January 2027. Research can change the scope and calendar. V1 continues to provide live advice under the existing production policy. No build, parallel run or release has started.
+Read the [revised scope](docs/v2/decisions.md#s2-response-and-revised-scope) and [test criteria](docs/v2/review-protocol.md). B3 and later work need follow-up decisions. Review [existing publication permissions](docs/v2/research/R11.md) separately. No new source or spend is required.
 
 ## Strategic objective
 

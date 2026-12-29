@@ -8,7 +8,7 @@ For ongoing ChatGPT project work, the repository itself is the handoff source of
 
 - [`PROJECT_STATE.md`](PROJECT_STATE.md) — current production/model state, completed safeguards and active PR/work.
 - [`ROADMAP.md`](ROADMAP.md) — executable next phases and acceptance gates.
-- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
+- `Start ORACLE-NEXT` checks the [Oracle register](docs/v2/plan.json). [S2 is complete](docs/v2/review.md). Report the pending B1 and B2 build decision and stop unless a new research brief is ready. The live gameweek process stays separate.
 
 A fresh project chat can simply say **`Start FPL-NEXT`** to continue the first incomplete roadmap item, or **`Start FPL-22A`**, **`Start FPL-22B`**, etc. to request a specific phase. The assistant should read both files from `main`, check live GitHub/CI state, satisfy prerequisites and update the handoff docs after material progress.
 

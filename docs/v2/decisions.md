@@ -4,6 +4,8 @@
 
 **Recommendation for independent review.** Keep the existing points forecast as the control. Rebuild the way we establish which decisions were possible, score them and test them. Then change one prediction component at a time, beginning with availability and minutes. Keep incremental provider spend at **£0**. This is a proposal for S2. No model, account, data collection or deployment change follows from this record.
 
+**Review completed.** The [S2 response](#s2-response-and-revised-scope) supersedes the work order below. The original S1 proposal and dates are retained for comparison.
+
 ## Why the priorities changed
 
 [Thirteen weekly forecasts](research/R13.md) supplied 8,595 player-weeks comparable with a simple trailing form forecast. Among regular players V1 had lower points error (2.29 versus 2.69) but higher minutes error (17.55 versus 16.82 minutes). Results varied by position. The [weekly XI comparison](research/R6.md) against ownership tied on score 12 times and lost three times. These answer different questions. A better individual points estimate can coexist with poor squad decisions.
@@ -45,3 +47,15 @@ Use identical frozen inputs, player rate estimates, season rules, decision budge
 The initial experiment uses existing data and offline computation. Record wall time, memory and marginal runner cost before scheduling. External credentials, private storage, hosted AI and new subscriptions are outside this research. No fee is authorised. Use synthetic events where evidence is missing and label them. If the required historical input could not have been observed then, collect fresh evidence instead.
 
 The unresolved questions for independent review are whether historical financial state is reconstructible, whether publication is permitted, whether full-season comparison has adequate independent observations, and how much January work can safely fit. The next task is [S2](review-brief.md). Implementation, release and promotion are separate decisions.
+
+## S2 response and revised scope
+
+**29 December 2026. Revise.** [Independent review](review.md) · [Evidence](research/S2-results.json) · [Prospective protocol](review-protocol.md)
+
+- **Keep** the control points model, the £0 budget and the original 8–15 January window as a proposal. The archived 13-week comparison held up, including the inputs recovered at each forecast. Regulars' absolute minutes error and squared error favour different models.
+- **Narrow the build decision** to offline B1 and B2. Profit sharing changed the example GW18 budget by £0.3m. The GW8 strategy score omitted 18 valid bench points. Reconcile finances, legal scores and dated manager state before changing forecasts. Use 8–10 January for inputs and purchase history, 11–13 January for scoring and replay cases, and 14–15 January for testing if authorised. Carry over unfinished work.
+- **Change the first forecast question.** Of 86 first qualifying players with a dated absence, 50 reached 60 minutes in at least one of the next five rounds after the immediate one. Evaluate the third-round probability directly. A blanket reset to recent minutes worsened absolute error on the paired cases. Keep the as-served audit. Require separate approval for B3 after B2.
+- **Defer** the fixture feed, broad model replacement, solver and joint strategy changes. The permissions review remains open. No restricted inputs should enter new exports.
+- **Revise the calendar.** S2 finished before the 4–7 January review window. Use that window for the scope decision. GW21–23 can check operations only if separately approved. By 1–4 February only the first of those three third-round outcomes can be final. Defer the original GW24 release consideration. Insufficient evidence means V1 continues.
+
+The next instruction required is a decision on B1 and B2 implementation. No build, publication, account action or change in production policy follows from S2.

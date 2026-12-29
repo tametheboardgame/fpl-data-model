@@ -20,7 +20,7 @@ Each brief can be given to a separate researcher. Use the same evidence standard
 - [R12 | Simulation precision and decision stability](research/R12.md)
 - [R13 | Player forecasts against recent form](research/R13.md)
 
-[Forecast comparison data](research/R13-results.json) · [S1 decisions](decisions.md) · [S2 review brief](review-brief.md)
+[Forecast comparison data](research/R13-results.json) · [S1 decisions](decisions.md) · [S2 review brief](review-brief.md) · [Independent verdict](review.md) · [Replication results](research/S2-results.json) · [Proposed test](review-protocol.md)
 
 ## Instructions for each investigation
 

@@ -8,7 +8,7 @@ Use one of these commands:
 
 - `Start FPL-NEXT` — inspect GitHub and continue the first incomplete FPL phase. The active operational phase is FPL-22E.
 - `Start FPL-22E` — fresh actionable-Gameweek reassessment after the engineering phases are green.
-- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
+- `Start ORACLE-NEXT` checks the [Oracle register](docs/v2/plan.json). [S2 is complete](docs/v2/review.md). Report the pending B1 and B2 build decision and stop unless a new research brief is ready. The live gameweek process stays separate.
 
 A requested phase must not bypass incomplete prerequisites. Always read `PROJECT_STATE.md`, re-check current GitHub/CI state, and update both handoff files after material progress.
 
@@ -227,19 +227,17 @@ Do not inherit `Haaland` captain / `João Pedro` vice, `roll_or_hold`, or any pr
 
 ---
 
-## Project Oracle | FPL V2 research and proposed rebuild
+## Project Oracle | FPL V2
 
-[All 13 research reports](docs/v2/research.md) and [S1 decisions](docs/v2/decisions.md) are complete. [S2 independent review](docs/v2/review-brief.md) is ready. Use `Start ORACLE-NEXT` in a fresh review context. The £0 data plan adds no live dependencies.
+**Research and independent review complete, 29 December 2026.** [S2 verdict and evidence](docs/v2/review.md) · [Decision history](docs/v2/decisions.md) · [Task register](docs/v2/plan.json) · [Acceptance criteria](docs/v2/review-protocol.md)
 
-**Research and design only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
+1. **29 December 2026 to 3 January 2027.** All [13 investigations](docs/v2/research.md), synthesis and S2 finished early. Verdict is revise. V1 remains the control and live adviser.
+2. **4 to 7 January.** Decide whether to authorise B1 and B2 only. Resolve permitted use before any new export. No paid service, new API or scheduled job is needed.
+3. **8 to 15 January, if authorised.** B1 reconstructs dated inputs, registrations, sale proceeds, bank and free transfers. B2 checks legal scoring, substitutions, captain fallback, chip limits and reversion. Require exact fixture tests and an isolated repeat run. Stop for review before B3.
+4. **16 to 31 January.** GW21–23 are optional operational checks only, subject to separate approval and readiness. Never backfill. The first proposed forecast test targets temporary absences in the third round ahead. Defer broader forecasting and optimisation.
+5. **1 to 4 February.** Review coverage, transfer registrations and final results available. The original GW24 release consideration is deferred. A three-week check cannot establish superiority. Require fresh evidence, existing policy gates, tested rollback and an explicit decision.
 
-1. **29 December 2026 to 3 January 2027.** Seven original reports, six follow-ups and synthesis completed early. The [free feed assessment](docs/v2/research/R5.md) recommends a fixture congestion pilot after permission and coverage checks.
-2. **4 to 7 January.** S2 independently challenges the S1 recommendations. Record the decision before development.
-3. **8 to 15 January.** If reviewed and authorised, reconstruct affordable decisions and legal replay first. Test a fixture-specific minutes challenger in isolation. Defer a full rebuild pending evidence.
-4. **16 to 31 January.** Target independent forecasts for GW21 to GW23 while V1 remains live. Review final scores and transfers on 1 to 4 February.
-5. **GW24 onwards.** Consider release only if evidence and production governance support it. Otherwise extend testing, revise or stop.
-
-Research may replace the proposed methods, change the order, move dates or narrow the rebuild. These targets start no jobs. Keep this track separate from deadline operations.
+No implementation is authorised by the register or calendar. Keep Oracle separate from FPL-22E.
 
 ## Later research backlog
 

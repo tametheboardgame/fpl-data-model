@@ -1,12 +1,12 @@
 # Project Oracle | FPL V2
 
-**29 December 2026.** All 13 [research reports](research.md) and the [S1 decision record](decisions.md) are complete. Next is [S2 independent review](review-brief.md). See the [register](plan.json) for task status. V1 continues to provide all live advice. This plan starts no jobs and grants no permission to change the model, publish forecasts or act on an FPL account.
+**29 December 2026. [S2 recommends revision](review.md).** All 13 [investigations](research.md), [S1](decisions.md) and independent review are complete. No research or review brief is ready. The [register](plan.json) stops at a decision on an offline £0 B1 and B2 build. V1 remains live. No implementation, new feed, forecast job or release is authorised.
 
 The question for January is which changes help a manager make better decisions with the squad, money and information actually available at each deadline. A simpler model, a targeted repair or keeping part of V1 are all valid findings. Research can change the architecture, scope, order, dates and even whether a full rebuild is worthwhile.
 
 ## What the research changed
 
-Keep V1 as the points benchmark. First reconstruct legal squads and finances, then test availability and minutes by fixture. [The archived forecast comparison](research/R13.md) explains why. [The free data assessment](research/R5.md) recommends a European fixture pilot with no additional spend, subject to coverage and [publication checks](research/R11.md). [January priorities and proposed tests](decisions.md) are open to revision in S2.
+Keep V1 as the points benchmark. Reconstruct sale proceeds and legal scores first. [Original forecast records](research/S2-results.json) show a specific gap after temporary absences, while V1 beats simple form on regulars' minutes RMSE. Test later fixtures separately if authorised. [The revised scope](decisions.md#s2-response-and-revised-scope) defers new sources, broader search and strategy changes. Review [publication permissions](research/R11.md) independently.
 
 ## Pick up the work
 
@@ -21,21 +21,21 @@ Keep V1 as the points benchmark. First reconstruct legal squads and finances, th
 All dates are inclusive in UK time. Recheck the [fixture schedule](../../data/chatgpt/fixtures.csv) and official deadlines when work resumes. The [January transfer window](https://www.premierleague.com/en/news/4508636) runs from 1 January to 23:00 GMT on 1 February 2027.
 
 - **29 December 2026 to 3 January 2027 | Research.** R1 to R7 and follow-up investigations R8 to R13 completed on 29 December. See [all results](research.md).
-- **4 to 7 January | Synthesis and challenge.** S1 was completed early on 29 December. S2 independently tests the proposed design and acceptance criteria and may start early. Decide what to keep, change, defer or drop before committing to a build.
-- **8 to 15 January | Provisional development window.** GW20 currently ends on 7 January and GW21 starts on 16 January. If authorised, prioritise a reproducible baseline, legal replay and the smallest testable improvement. Move unfinished work to a later window.
-- **16 to 31 January | Parallel forecasts.** Aim to freeze separate V1 and V2 forecasts before the GW21, GW22 and GW23 deadlines. Skip any missed deadline. Score each week only after official finality, including GW23 matches on 1 February.
-- **1 to 4 February | Review.** After the transfer window closes, reconcile transfers, roles and eligibility. Review results and unresolved risks. Defer the decision if results are incomplete.
-- **GW24 onwards | Earliest possible production consideration.** Three live comparisons are an initial operational check. They cannot establish superiority on their own. Extend shadow testing as needed. Only an explicit, evidence-backed production decision can change the live model.
+- **4 to 7 January | Build decision.** S1 and S2 finished on 29 December. Consider the narrower B1 and B2 scope and review permissions.
+- **8 to 15 January | Provisional development window.** If authorised, complete financial reconstruction and legal replay checks. Reserve the final two days for testing and stop for review.
+- **16 to 31 January | Optional operational checks.** GW21–23 require separate readiness and approval. Skip any missed deadline. Score only after official finality.
+- **1 to 4 February | Reconciliation.** Review transfers, coverage and available outcomes. The proposed third-round test for the first three origins needs results through GW25.
+- **Release consideration deferred.** The original GW24 checkpoint cannot establish a forecast gain. See the [prospective design and stopping rules](review-protocol.md). Retain V1 unless sufficient independent evidence and explicit governance approval support a change.
 
 ## How research changes the roadmap
 
-The [S1 decision record](decisions.md) links proposals to supporting and conflicting evidence, costs, alternatives and tests. For S2, have an independent reviewer try to disprove the case. Document disagreements and any changes before implementation. Revise this page, the register and the root handovers together. Keep the original target dates and the reason for any revision in the decision record.
+The [S1 record](decisions.md) preserves the original case and dates. The [independent review](review.md) records objections, counterexamples and revised priorities. Record any future changes here, in the register and in both root handovers.
 
 Before evaluating candidates, specify the comparison periods, minimum evidence, metrics, thresholds and failure conditions. Honour the [existing validation restrictions](../backtesting.md), including the closed 2025/26 holdout and exposed FPL-22C evidence. Keep genuinely unseen observations for prospective evaluation. Never relax a gate because a preferred candidate failed.
 
 ## Candidate build sequence
 
-These packages describe the longer-term scope. The [S1 work order](decisions.md#proposed-january-work-order) narrows the first build, subject to S2. Use the eight-day window for the highest priorities and replan any remaining packages.
+The packages below describe the longer-term scope. [S2](review.md) limits the proposed first build to B1 and B2. The review requires a separate decision before proceeding to the next package.
 
 - **B1 | Data and squad state.** Reconstruct prices, finances, club changes, chip history and the information available at each deadline. Flag unknowns. Keep confirmed actions distinct from published picks.
 - **B2 | Legal replay.** Carry the same squad forward through a season, enforce the applicable rules and reconcile example weeks with official scores. Establish V1 and simple benchmarks before tuning.

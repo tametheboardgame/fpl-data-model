@@ -4,11 +4,11 @@
   "track": "FPL V2",
   "as_of": "2026-12-29",
   "time_zone": "Europe/London",
-  "status": "independent_review_pending",
+  "status": "awaiting_build_decision",
   "baseline_commit": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
   "entry_point": "docs/v2/README.md",
   "findings": "docs/v2/baseline.md",
-  "scope": "Research and synthesis recorded. Independent review is next. Implementation and release require separate instruction. No live model or account changes.",
+  "scope": "R1–R13, S1 and S2 complete. S2 recommends revision. Await an explicit decision on offline B1 and B2 only. No live changes, new providers or spend.",
   "resume": {
     "command": "Start ORACLE-NEXT",
     "select": "Resume your unfinished brief or take the first ready task in list order with all dependencies complete. Limit to research and review windows.",
@@ -22,7 +22,8 @@
       "deferred",
       "dropped"
     ],
-    "completion": "Link the output and evidence, record unresolved questions and update newly eligible review tasks. Stop after S2 for a build decision."
+    "completion": "Link the output and evidence, record unresolved questions and update newly eligible review tasks. Stop after S2 for a build decision.",
+    "next_step": "Report the pending decision on a £0 offline B1 and B2 build and stop. No research or review task is ready. Never start implementation from ORACLE-NEXT."
   },
   "dates_are_provisional": true,
   "windows": {
@@ -35,12 +36,13 @@
       "start": "2027-01-04",
       "end": "2027-01-07",
       "synthesis_completed_on": "2026-12-29",
-      "condition": "S2 may start early. Keep 4 to 7 January for independent review and planning."
+      "condition": "S2 finished early. Retain 4 to 7 January for the build decision and permissions review.",
+      "completed_on": "2026-12-29"
     },
     "build": {
       "start": "2027-01-08",
       "end": "2027-01-15",
-      "condition": "Revised scope, agreed tests and explicit implementation instruction"
+      "condition": "Explicit approval of the revised B1 and B2 scope and tests. Stop for review before B3."
     },
     "shadow": {
       "start": "2027-01-16",
@@ -50,17 +52,19 @@
         22,
         23
       ],
-      "condition": "Candidate ready before each deadline. Score only after official finality."
+      "condition": "Optional operational checks only if separately authorised and ready. Record missed deadlines and wait for finality. No B7 activation."
     },
     "reconcile": {
       "start": "2027-02-01",
       "end": "2027-02-04",
-      "condition": "Review B7 after transfers and final results are available. Extend if needed."
+      "condition": "Reconcile transfers, coverage and available results. Third-round outcomes for GW21–23 require GW23–25 finality."
     },
     "release_review": {
-      "earliest_gameweek": 24,
+      "earliest_gameweek": null,
       "automatic": false,
-      "condition": "Sufficient independent evidence, existing policy gates, explicit approval and a tested rollback. Otherwise retain V1."
+      "condition": "No GW24 promotion target. Require sufficient independent evidence, existing policy gates, explicit approval and a tested rollback. Otherwise retain V1.",
+      "original_earliest_gameweek": 24,
+      "status": "deferred"
     }
   },
   "tasks": [
@@ -223,12 +227,17 @@
       "id": "S2",
       "title": "Independent challenge",
       "window": "review",
-      "status": "ready",
+      "status": "complete",
       "depends_on": ["S1"],
       "brief": "docs/v2/research.md#s2-independent-challenge",
       "output": "docs/v2/review.md",
       "requires_independent_reviewer": true,
-      "instructions": "docs/v2/review-brief.md"
+      "instructions": "docs/v2/review-brief.md",
+      "completed_on": "2026-12-29",
+      "verdict": "revise",
+      "evidence": "docs/v2/review.md",
+      "results": "docs/v2/research/S2-results.json",
+      "protocol": "docs/v2/review-protocol.md"
     },
     {
       "id": "B1",
@@ -253,7 +262,8 @@
       "window": "build",
       "status": "proposed",
       "depends_on": ["B2"],
-      "brief": "docs/v2/README.md#candidate-build-sequence"
+      "brief": "docs/v2/README.md#candidate-build-sequence",
+      "requires_implementation_instruction": true
     },
     {
       "id": "B4",
@@ -336,6 +346,10 @@
     {
       "date": "2026-12-29",
       "change": "S1 proposes keeping V1 as control, prioritising legal replay and testing fixture-level minutes. S2 awaits an independent reviewer. No build is authorised."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "S2 reproduced the forecast and scoring checks, found persistent absences and missing substitution points, and narrowed the proposed build to B1 and B2. Release review deferred. No build authorised."
     }
   ],
   "budget": {
@@ -345,18 +359,16 @@
   },
   "decision_record": "docs/v2/decisions.md",
   "review_instructions": "docs/v2/review-brief.md",
-  "first_experiment": "Compare V1, three-week minutes and fixture-specific availability and minutes under identical scoring and financial assumptions.",
+  "first_experiment": "After separate approval, compare third-round 60+ probabilities for dated absences against V1 and trailing form. Keep the control and unchanged scoring assumptions. See review-protocol.md.",
   "build_priority": [
-    "B1 identity, time, permissions and finances",
-    "B2 legal replay and scoring regression tests",
-    "B3 fixture-specific minutes, limited B4 comparison",
-    "B5 and B6 small transfer and chip test cases",
-    "B7 isolated shadow if ready"
+    "B1 dated inputs, permissions, registration, sale prices, bank and transfer state",
+    "B2 scoring, automatic substitutions, vice-captain, chip limits, reversion and legal replay",
+    "Stop for review and a separate decision before B3"
   ],
   "additional_data_pilot": {
     "candidate": "football-data.org",
     "use": "Champions League matches for fixture congestion",
-    "status": "proposed_unverified_token_access",
+    "status": "deferred_unverified_token_access",
     "dependencies": [
       "terms review",
       "coverage check",
@@ -364,5 +376,16 @@
       "measured gain"
     ],
     "fallback": "Existing data with rest unknown where coverage is incomplete"
+  },
+  "review": "docs/v2/review.md",
+  "review_protocol": "docs/v2/review-protocol.md",
+  "build_decision": {
+    "status": "pending",
+    "proposed_scope": [
+      "B1",
+      "B2"
+    ],
+    "implementation_authorised": false,
+    "condition": "Review B1 and B2 before separately deciding on any later package."
   }
 }
