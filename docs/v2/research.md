@@ -51,6 +51,10 @@ Can structured extraction from club reports, press conferences and transfer news
 
 Check expected starts by club and by fixture against available slots. Quantify missing mass, identify problems with replacements and registrations, and compare constrained line-ups with independent player estimates. Avoid assigning absent players zero replacement cost or inflating everyone indiscriminately.
 
+## R9. Season scoring reconciliation
+
+Reconstruct points from final event rows for GW1 to GW17. Check exceptions, defensive contributions and tied bonus totals. Separate deterministic accounting errors from event forecast errors and define tests for unobserved edge cases.
+
 ## S1. Synthesis
 
 Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
