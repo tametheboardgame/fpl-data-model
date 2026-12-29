@@ -142,19 +142,23 @@
       "id": "R8",
       "title": "Club line-ups and replacement minutes",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r8-club-line-ups-and-replacement-minutes",
-      "output": "docs/v2/research/R8.md"
+      "output": "docs/v2/research/R8.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R8.md"
     },
     {
       "id": "R9",
       "title": "Season scoring reconciliation",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r9-season-scoring-reconciliation",
-      "output": "docs/v2/research/R9.md"
+      "output": "docs/v2/research/R9.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R9.md"
     },
     {
       "id": "R10",
@@ -292,6 +296,10 @@
     {
       "date": "2026-12-29",
       "change": "R7 classified 211 player news rows. Percentage text duplicated the structured field in 27 of 27 cases."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R8 checked 340 club line-ups. R9 reconciled 11,327 player-fixture records with 15,562 points and verified BPS tie handling."
     }
   ],
   "budget": {
