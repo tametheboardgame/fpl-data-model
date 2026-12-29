@@ -120,10 +120,12 @@
       "id": "R6",
       "title": "Evaluation and decision quality",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r6-evaluation-and-decision-quality",
-      "output": "docs/v2/research/R6.md"
+      "output": "docs/v2/research/R6.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R6.md"
     },
     {
       "id": "R7",
@@ -173,11 +175,20 @@
       "evidence": "docs/v2/research/R11.md"
     },
     {
+      "id": "R12",
+      "title": "Simulation precision and decision stability",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r12-simulation-precision-and-decision-stability",
+      "output": "docs/v2/research/R12.md"
+    },
+    {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
       "status": "waiting",
-      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11"],
+      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12"],
       "brief": "docs/v2/research.md#s1-synthesis",
       "output": "docs/v2/decisions.md"
     },
@@ -271,6 +282,10 @@
     {
       "date": "2026-12-29",
       "change": "R5 tested a free fixture source and prioritised a £0 congestion pilot. Added R11 on permitted storage and publication."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R6 audited 61,976 market observations by FPL deadline and found three non-tied weeks versus ownership. Added R12 for simulation precision."
     }
   ],
   "budget": {

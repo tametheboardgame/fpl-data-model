@@ -25,7 +25,7 @@ When receiving one of those commands:
 
 ## Project Oracle | Separate research track
 
-Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R11](docs/v2/research/R11.md). Next eligible task: R6.
+Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R6](docs/v2/research/R6.md), [R11](docs/v2/research/R11.md). Next eligible task: R7.
 
 Planning recorded on 29 December 2026. The [GW18 review](docs/v2/baseline.md) identified affordability, fixture-specific availability and replay issues. The [research briefs](docs/v2/research.md) and [task register](docs/v2/plan.json) track evidence and open work. Synthesis and independent review come before any development decision.
 

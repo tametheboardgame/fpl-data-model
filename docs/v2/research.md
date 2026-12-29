@@ -63,6 +63,10 @@ Investigate conflicting deadline records, old-season data and stable player or f
 
 Compare permitted access, retention and publication with the actual workflow paths. Design a no-cost fallback for sources where public redistribution has not been confirmed.
 
+## R12. Simulation precision and decision stability
+
+Measure the scale of random sampling error in the current forecasts, including repeatability of player and route comparisons. Propose low-cost numerical checks and separate statistical precision from genuine predictive uncertainty.
+
 ## S1. Synthesis
 
 Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
