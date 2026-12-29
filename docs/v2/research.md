@@ -55,6 +55,10 @@ Check expected starts by club and by fixture against available slots. Quantify m
 
 Reconstruct points from final event rows for GW1 to GW17. Check exceptions, defensive contributions and tied bonus totals. Separate deterministic accounting errors from event forecast errors and define tests for unobserved edge cases.
 
+## R10. Deadlines and historical identity
+
+Investigate conflicting deadline records, old-season data and stable player or fixture keys. Establish the authority of each time field and safe replay rules for postponed games, transfers and new registrations.
+
 ## S1. Synthesis
 
 Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
