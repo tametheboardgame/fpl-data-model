@@ -131,10 +131,12 @@
       "id": "R7",
       "title": "AI-assisted news and automation",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r7-ai-assisted-news-and-automation",
-      "output": "docs/v2/research/R7.md"
+      "output": "docs/v2/research/R7.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R7.md"
     },
     {
       "id": "R8",
@@ -286,6 +288,10 @@
     {
       "date": "2026-12-29",
       "change": "R6 audited 61,976 market observations by FPL deadline and found three non-tied weeks versus ownership. Added R12 for simulation precision."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R7 classified 211 player news rows. Percentage text duplicated the structured field in 27 of 27 cases."
     }
   ],
   "budget": {
