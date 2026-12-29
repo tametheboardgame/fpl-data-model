@@ -1,42 +1,42 @@
 # FPL Gameweek 18 Deadline Report
 
 Status: ready
-Generated: 2026-12-28T23:02:58+00:00
+Generated: 2026-12-29T07:14:20+00:00
 UK deadline: 2026-12-29T18:00:00+00:00
-Hours remaining: 18.951
+Hours remaining: 10.761
 Advice level: firm
 Firm advice allowed: True
 
 ## Recommended action
 
-Transfers: Verbruggen to Trafford, Guéhi to De Cuyper
+Transfers: Verbruggen to Tzolakis, Guéhi to De Cuyper
 Recommendation source: registered_team
 Hit cost: 0 points
-Chip: Bench Boost
+Chip: Hold
 
 ## Starting XI
 
-- Trafford (Leeds, 4.147 xPts)
-- Hill (Bournemouth, 5.293 xPts)
-- Gabriel (Arsenal, 5.196 xPts)
+- Tzolakis (Hull City, 4.11 xPts)
+- Hill (Bournemouth, 5.275 xPts)
+- Gabriel (Arsenal, 5.07 xPts)
 - De Cuyper (Brighton, 4.88 xPts)
-- Barnes (Newcastle, 5.489 xPts)
-- Wirtz (Liverpool, 4.744 xPts)
-- Haaland (Man City, 6.629 xPts)
-- Calvert-Lewin (Leeds, 4.918 xPts)
-- Gibbs-White (Nott'm Forest, 4.593 xPts)
-- Tavernier (Bournemouth, 4.522 xPts)
-- Groß (Brighton, 4.211 xPts)
+- Barnes (Newcastle, 5.429 xPts)
+- Wirtz (Liverpool, 4.691 xPts)
+- Haaland (Man City, 6.515 xPts)
+- Calvert-Lewin (Leeds, 4.885 xPts)
+- Gibbs-White (Nott'm Forest, 4.619 xPts)
+- Tavernier (Bournemouth, 4.459 xPts)
+- Groß (Brighton, 4.232 xPts)
 
-Captain: Haaland (6.629 mean xPts; strategic score 7.8341)
-Vice-captain: Barnes (5.489 mean xPts; strategic score 6.0223)
+Captain: Haaland (6.515 mean xPts; strategic score 7.7102)
+Vice-captain: Barnes (5.429 mean xPts; strategic score 5.9576)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (4.105 xPts)
-2. Thomas (3.25 xPts)
-3. Konsa (1.952 xPts)
+1. Barry (4.16 xPts)
+2. Thomas (3.32 xPts)
+3. Konsa (1.883 xPts)
 4. Steele (0.0 xPts)
 
 ## Blank/Double Gameweek monitor
@@ -54,6 +54,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Warnings
 
+- [LOW] The starting XI contains negatively correlated opposing players: Tzolakis / Calvert-Lewin. This affects variance, not mean expected points.
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
 - [LOW] 61976 external-context signals have expired and are excluded.
 
