@@ -59,6 +59,10 @@ Reconstruct points from final event rows for GW1 to GW17. Check exceptions, defe
 
 Investigate conflicting deadline records, old-season data and stable player or fixture keys. Establish the authority of each time field and safe replay rules for postponed games, transfers and new registrations.
 
+## R11. Publication and storage review
+
+Compare permitted access, retention and publication with the actual workflow paths. Design a no-cost fallback for sources where public redistribution has not been confirmed.
+
 ## S1. Synthesis
 
 Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.

@@ -109,10 +109,12 @@
       "id": "R5",
       "title": "Data sources and reliability",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r5-data-sources-and-reliability",
-      "output": "docs/v2/research/R5.md"
+      "output": "docs/v2/research/R5.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R5.md"
     },
     {
       "id": "R6",
@@ -160,11 +162,22 @@
       "output": "docs/v2/research/R10.md"
     },
     {
+      "id": "R11",
+      "title": "Publication and storage review",
+      "window": "research",
+      "status": "complete",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r11-publication-and-storage-review",
+      "output": "docs/v2/research/R11.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R11.md"
+    },
+    {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
       "status": "waiting",
-      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10"],
+      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11"],
       "brief": "docs/v2/research.md#s1-synthesis",
       "output": "docs/v2/decisions.md"
     },
@@ -254,6 +267,10 @@
     {
       "date": "2026-12-29",
       "change": "R4 enumerated 422 budget-filtered pairs. Added R10 after finding conflicting calendar data."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R5 tested a free fixture source and prioritised a £0 congestion pilot. Added R11 on permitted storage and publication."
     }
   ],
   "budget": {
