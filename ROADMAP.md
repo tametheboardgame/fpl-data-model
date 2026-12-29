@@ -229,7 +229,7 @@ Do not inherit `Haaland` captain / `João Pedro` vice, `roll_or_hold`, or any pr
 
 ## Project Oracle | FPL V2 research and proposed rebuild
 
-Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R6](docs/v2/research/R6.md), [R7](docs/v2/research/R7.md), [R8](docs/v2/research/R8.md), [R9](docs/v2/research/R9.md), [R10](docs/v2/research/R10.md), [R11](docs/v2/research/R11.md), [R12](docs/v2/research/R12.md). Next eligible task: S1.
+Research completed so far: [R1](docs/v2/research/R1.md), [R2](docs/v2/research/R2.md), [R3](docs/v2/research/R3.md), [R4](docs/v2/research/R4.md), [R5](docs/v2/research/R5.md), [R6](docs/v2/research/R6.md), [R7](docs/v2/research/R7.md), [R8](docs/v2/research/R8.md), [R9](docs/v2/research/R9.md), [R10](docs/v2/research/R10.md), [R11](docs/v2/research/R11.md), [R12](docs/v2/research/R12.md), [R13](docs/v2/research/R13.md). Next eligible task: S1.
 
 **Planning only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
 

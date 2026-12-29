@@ -194,11 +194,22 @@
       "evidence": "docs/v2/research/R12.md"
     },
     {
+      "id": "R13",
+      "title": "Player forecasts against recent form",
+      "window": "research",
+      "status": "complete",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r13-player-forecasts-against-recent-form",
+      "output": "docs/v2/research/R13.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R13.md"
+    },
+    {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
       "status": "ready",
-      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12"],
+      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10", "R11", "R12", "R13"],
       "brief": "docs/v2/research.md#s1-synthesis",
       "output": "docs/v2/decisions.md"
     },
@@ -308,6 +319,10 @@
     {
       "date": "2026-12-29",
       "change": "R10 verified time and identity joins. R12 measured rare event resolution. All 12 research reports are recorded for synthesis."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R13 compared V1 with three-week form on 8,595 player-weeks. Retain the points benchmark and investigate minutes separately."
     }
   ],
   "budget": {

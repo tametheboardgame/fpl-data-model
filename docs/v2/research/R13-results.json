@@ -1,0 +1,265 @@
+{
+  "analysis": "R13",
+  "snapshot": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
+  "use": "Exploratory development evidence only. Paired player forecasts, not a squad or season simulation.",
+  "sources": [
+    "data/chatgpt/prediction_evaluation.json",
+    "data/chatgpt/player_gameweeks.csv"
+  ],
+  "prediction_files": [
+    "data/predictions/gw04/20260912T111821Z.csv",
+    "data/predictions/gw05/20260918T164545Z.csv",
+    "data/predictions/gw06/20261010T062748Z.csv",
+    "data/predictions/gw07/20261017T050358Z.csv",
+    "data/predictions/gw08/20261023T171225Z.csv",
+    "data/predictions/gw09/20261031T062157Z.csv",
+    "data/predictions/gw10/20261106T150124Z.csv",
+    "data/predictions/gw11/20261121T074554Z.csv",
+    "data/predictions/gw12/20261127T142425Z.csv",
+    "data/predictions/gw14/20261205T083113Z.csv",
+    "data/predictions/gw15/20261212T095736Z.csv",
+    "data/predictions/gw16/20261219T054734Z.csv",
+    "data/predictions/gw17/20261226T064730Z.csv"
+  ],
+  "metrics_order": [
+    "rows",
+    "v1_points_mae",
+    "v1_points_rmse",
+    "v1_points_bias",
+    "v1_minutes_mae",
+    "form_points_mae",
+    "form_points_rmse",
+    "form_points_bias",
+    "form_minutes_mae"
+  ],
+  "all": [
+    8595,
+    1.0701,
+    2.0894,
+    -0.1605,
+    12.7016,
+    1.2241,
+    2.3326,
+    0.0043,
+    12.6793
+  ],
+  "previous_180_minutes": [
+    2389,
+    2.2879,
+    3.0714,
+    -0.1438,
+    17.5512,
+    2.6865,
+    3.5231,
+    0.4417,
+    16.8224
+  ],
+  "previous_180_minutes_by_position": {
+    "Goalkeeper": [
+      259,
+      2.3149,
+      2.9628,
+      -0.1956,
+      7.6657,
+      2.5109,
+      3.2726,
+      0.045,
+      4.018
+    ],
+    "Defender": [
+      949,
+      2.4358,
+      3.0525,
+      -0.0214,
+      19.6205,
+      2.7587,
+      3.4675,
+      0.4594,
+      17.8037
+    ],
+    "Midfielder": [
+      979,
+      2.0584,
+      2.9726,
+      -0.165,
+      18.1288,
+      2.5781,
+      3.4797,
+      0.5284,
+      18.9111
+    ],
+    "Forward": [
+      202,
+      2.6714,
+      3.7034,
+      -0.5497,
+      17.7051,
+      3.0974,
+      4.2302,
+      0.4472,
+      18.5066
+    ]
+  },
+  "weekly": [
+    {
+      "gameweek": 4,
+      "evaluated": 656,
+      "paired": 610,
+      "prior_180": 185,
+      "v1_top15_points": 88,
+      "form_top15_points": 68,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 5,
+      "evaluated": 659,
+      "paired": 626,
+      "prior_180": 194,
+      "v1_top15_points": 58,
+      "form_top15_points": 75,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 1
+    },
+    {
+      "gameweek": 6,
+      "evaluated": 667,
+      "paired": 654,
+      "prior_180": 189,
+      "v1_top15_points": 61,
+      "form_top15_points": 49,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 1
+    },
+    {
+      "gameweek": 7,
+      "evaluated": 667,
+      "paired": 659,
+      "prior_180": 186,
+      "v1_top15_points": 69,
+      "form_top15_points": 65,
+      "v1_top15_no_minutes": 1,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 8,
+      "evaluated": 668,
+      "paired": 667,
+      "prior_180": 185,
+      "v1_top15_points": 64,
+      "form_top15_points": 29,
+      "v1_top15_no_minutes": 1,
+      "form_top15_no_minutes": 1
+    },
+    {
+      "gameweek": 9,
+      "evaluated": 669,
+      "paired": 667,
+      "prior_180": 174,
+      "v1_top15_points": 69,
+      "form_top15_points": 78,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 2
+    },
+    {
+      "gameweek": 10,
+      "evaluated": 670,
+      "paired": 668,
+      "prior_180": 186,
+      "v1_top15_points": 78,
+      "form_top15_points": 69,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 11,
+      "evaluated": 672,
+      "paired": 669,
+      "prior_180": 188,
+      "v1_top15_points": 58,
+      "form_top15_points": 77,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 12,
+      "evaluated": 674,
+      "paired": 670,
+      "prior_180": 180,
+      "v1_top15_points": 79,
+      "form_top15_points": 60,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 14,
+      "evaluated": 677,
+      "paired": 674,
+      "prior_180": 180,
+      "v1_top15_points": 60,
+      "form_top15_points": 38,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 1
+    },
+    {
+      "gameweek": 15,
+      "evaluated": 679,
+      "paired": 675,
+      "prior_180": 180,
+      "v1_top15_points": 60,
+      "form_top15_points": 63,
+      "v1_top15_no_minutes": 1,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 16,
+      "evaluated": 683,
+      "paired": 677,
+      "prior_180": 180,
+      "v1_top15_points": 90,
+      "form_top15_points": 95,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 0
+    },
+    {
+      "gameweek": 17,
+      "evaluated": 686,
+      "paired": 679,
+      "prior_180": 182,
+      "v1_top15_points": 68,
+      "form_top15_points": 65,
+      "v1_top15_no_minutes": 0,
+      "form_top15_no_minutes": 2
+    }
+  ],
+  "calibration": [
+    {
+      "band": "mid",
+      "n": 2106,
+      "predicted_points": 2.95822,
+      "observed_points": 3.09972,
+      "observed_minutes": 71.34046
+    },
+    {
+      "band": "low",
+      "n": 2805,
+      "predicted_points": 0.91246,
+      "observed_points": 1.23815,
+      "observed_minutes": 25.56007
+    },
+    {
+      "band": "high",
+      "n": 361,
+      "predicted_points": 4.52199,
+      "observed_points": 4.74238,
+      "observed_minutes": 83.39889
+    },
+    {
+      "band": "zero",
+      "n": 3323,
+      "predicted_points": 0,
+      "observed_points": 0.02648,
+      "observed_minutes": 0.51791
+    }
+  ]
+}

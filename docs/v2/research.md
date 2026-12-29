@@ -6,7 +6,7 @@ Each brief can be given to a separate researcher. Use the same evidence standard
 
 ## Instructions for each investigation
 
-Use `Start ORACLE-R1` through `Start ORACLE-R12` with the corresponding brief. Read the [prediction contract](../prediction_contract.md) and inspect the relevant implementation. Investigate published research, reproducible implementations and credible counterexamples. Distinguish evidence about predicting football from evidence that a method improves FPL decisions. Identify what was actually known at the time of each prediction.
+Use `Start ORACLE-R1` through `Start ORACLE-R13` with the corresponding brief. Read the [prediction contract](../prediction_contract.md) and inspect the relevant implementation. Investigate published research, reproducible implementations and credible counterexamples. Distinguish evidence about predicting football from evidence that a method improves FPL decisions. Identify what was actually known at the time of each prediction.
 
 Write a Markdown report at the path in the register. Include these sections.
 
@@ -67,9 +67,13 @@ Compare permitted access, retention and publication with the actual workflow pat
 
 Measure the scale of random sampling error in the current forecasts, including repeatability of player and route comparisons. Propose low-cost numerical checks and separate statistical precision from genuine predictive uncertainty.
 
+## R13. Player forecasts against recent form
+
+Compare archived control points and minutes with a three-week baseline. Measure likely starters, position differences, shortlist performance and the effect of including zero-minute players. Keep forecast evaluation separate from a legal squad replay.
+
 ## S1. Synthesis
 
-Read the seven original reports and the five additional investigations, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
+Read the seven original reports and the six additional investigations, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
 
 ## S2. Independent challenge
 
