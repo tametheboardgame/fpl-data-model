@@ -76,10 +76,12 @@
       "id": "R2",
       "title": "Player returns and availability",
       "window": "research",
-      "status": "ready",
+      "status": "complete",
       "depends_on": [],
       "brief": "docs/v2/research.md#r2-player-returns-and-availability",
-      "output": "docs/v2/research/R2.md"
+      "output": "docs/v2/research/R2.md",
+      "completed_on": "2026-12-29",
+      "evidence": "docs/v2/research/R2.md"
     },
     {
       "id": "R3",
@@ -127,11 +129,20 @@
       "output": "docs/v2/research/R7.md"
     },
     {
+      "id": "R8",
+      "title": "Club line-ups and replacement minutes",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r8-club-line-ups-and-replacement-minutes",
+      "output": "docs/v2/research/R8.md"
+    },
+    {
       "id": "S1",
       "title": "Synthesis and proposed design",
       "window": "review",
       "status": "waiting",
-      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7"],
+      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8"],
       "brief": "docs/v2/research.md#s1-synthesis",
       "output": "docs/v2/decisions.md"
     },
@@ -209,6 +220,10 @@
     {
       "date": "2026-12-29",
       "change": "R1 recorded an exploratory score and clean-sheet comparison. The default data budget is £0."
+    },
+    {
+      "date": "2026-12-29",
+      "change": "R2 found a shortfall of 11.8688 expected starts across GW18. Added R8 to investigate club coverage and replacement minutes."
     }
   ],
   "budget": {

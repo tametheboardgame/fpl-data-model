@@ -47,6 +47,10 @@ How can we tell whether an improvement survives real deadlines? Design walk-forw
 
 Can structured extraction from club reports, press conferences and transfer news add reliable evidence beyond simpler rules? Compare manual review, deterministic parsing and language models. Specify source links, publication and observation times, player identity, confidence, expiry, conflicts, corrections, abstention and review. Test stale news, speculation, ambiguous names, fabricated claims and instructions embedded in source text. Measure extraction accuracy and downstream value separately. Require traceable evidence for every material change and a safe fallback on failure.
 
+## R8. Club line-ups and replacement minutes
+
+Check expected starts by club and by fixture against available slots. Quantify missing mass, identify problems with replacements and registrations, and compare constrained line-ups with independent player estimates. Avoid assigning absent players zero replacement cost or inflating everyone indiscriminately.
+
 ## S1. Synthesis
 
 Read all seven reports, including contrary evidence. Resolve differences in seasons, metrics, data availability and cost. Produce a prioritised decision record with dependencies, a feasible first experiment, a revised calendar and measurable acceptance criteria. Document rejected alternatives. Mark gaps explicitly and postpone dependent work if necessary.
