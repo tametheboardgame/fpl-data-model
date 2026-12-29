@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "project": "Project Oracle",
+  "track": "FPL V2",
+  "as_of": "2026-12-29",
+  "time_zone": "Europe/London",
+  "status": "planning",
+  "baseline_commit": "e8b13ca0a6db96d595e39ddd7262368b39b8b2b2",
+  "entry_point": "docs/v2/README.md",
+  "findings": "docs/v2/baseline.md",
+  "scope": "Documentation only. Research, implementation and release require separate instructions. No live model or account changes.",
+  "resume": {
+    "command": "Start ORACLE-NEXT",
+    "select": "Resume your unfinished brief or take the first ready task in list order with all dependencies complete. Limit to research and review windows.",
+    "named_task": "Start ORACLE-<id>",
+    "status_values": [
+      "ready",
+      "in_progress",
+      "waiting",
+      "complete",
+      "proposed",
+      "deferred",
+      "dropped"
+    ],
+    "completion": "Link the output and evidence, record unresolved questions and update newly eligible review tasks. Stop after S2 for a build decision."
+  },
+  "dates_are_provisional": true,
+  "windows": {
+    "research": {
+      "start": "2026-12-29",
+      "end": "2027-01-03"
+    },
+    "review": {
+      "start": "2027-01-04",
+      "end": "2027-01-07"
+    },
+    "build": {
+      "start": "2027-01-08",
+      "end": "2027-01-15",
+      "condition": "Revised scope, agreed tests and explicit implementation instruction"
+    },
+    "shadow": {
+      "start": "2027-01-16",
+      "end": "2027-01-31",
+      "forecast_gameweeks": [
+        21,
+        22,
+        23
+      ],
+      "condition": "Candidate ready before each deadline. Score only after official finality."
+    },
+    "reconcile": {
+      "start": "2027-02-01",
+      "end": "2027-02-04",
+      "condition": "Review B7 after transfers and final results are available. Extend if needed."
+    },
+    "release_review": {
+      "earliest_gameweek": 24,
+      "automatic": false,
+      "condition": "Sufficient independent evidence, existing policy gates, explicit approval and a tested rollback. Otherwise retain V1."
+    }
+  },
+  "tasks": [
+    {
+      "id": "R1",
+      "title": "Football match prediction",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r1-football-match-prediction",
+      "output": "docs/v2/research/R1.md"
+    },
+    {
+      "id": "R2",
+      "title": "Player returns and availability",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r2-player-returns-and-availability",
+      "output": "docs/v2/research/R2.md"
+    },
+    {
+      "id": "R3",
+      "title": "FPL scoring and existing models",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r3-fpl-scoring-and-existing-models",
+      "output": "docs/v2/research/R3.md"
+    },
+    {
+      "id": "R4",
+      "title": "Squad optimisation and strategy",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r4-squad-optimisation-and-strategy",
+      "output": "docs/v2/research/R4.md"
+    },
+    {
+      "id": "R5",
+      "title": "Data sources and reliability",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r5-data-sources-and-reliability",
+      "output": "docs/v2/research/R5.md"
+    },
+    {
+      "id": "R6",
+      "title": "Evaluation and decision quality",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r6-evaluation-and-decision-quality",
+      "output": "docs/v2/research/R6.md"
+    },
+    {
+      "id": "R7",
+      "title": "AI-assisted news and automation",
+      "window": "research",
+      "status": "ready",
+      "depends_on": [],
+      "brief": "docs/v2/research.md#r7-ai-assisted-news-and-automation",
+      "output": "docs/v2/research/R7.md"
+    },
+    {
+      "id": "S1",
+      "title": "Synthesis and proposed design",
+      "window": "review",
+      "status": "waiting",
+      "depends_on": ["R1", "R2", "R3", "R4", "R5", "R6", "R7"],
+      "brief": "docs/v2/research.md#s1-synthesis",
+      "output": "docs/v2/decisions.md"
+    },
+    {
+      "id": "S2",
+      "title": "Independent challenge",
+      "window": "review",
+      "status": "waiting",
+      "depends_on": ["S1"],
+      "brief": "docs/v2/research.md#s2-independent-challenge",
+      "output": "docs/v2/review.md"
+    },
+    {
+      "id": "B1",
+      "title": "Data and squad state",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["S2"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B2",
+      "title": "Legal replay",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["B1"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B3",
+      "title": "Football intelligence",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["B2"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B4",
+      "title": "Forecasts",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["B3"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B5",
+      "title": "Squad decisions",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["B4"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B6",
+      "title": "Strategy",
+      "window": "build",
+      "status": "proposed",
+      "depends_on": ["B5"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    },
+    {
+      "id": "B7",
+      "title": "Validation and release review",
+      "window": "shadow",
+      "status": "proposed",
+      "depends_on": ["B6"],
+      "brief": "docs/v2/README.md#candidate-build-sequence"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "change": "Proposed calendar and research briefs recorded. Architecture, scope and dates open to revision at S1 and S2."
+    }
+  ]
+}

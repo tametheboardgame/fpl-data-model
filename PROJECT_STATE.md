@@ -2,7 +2,7 @@
 
 This file is the fresh-chat handoff for the repository. Read it before starting new model-development work.
 
-Last updated: 2026-11-07
+Last updated: 2026-12-29
 Repository: `tametheboardgame/fpl-data-model`
 FPL team ID: `39395`
 Season: `2026/27`
@@ -13,6 +13,7 @@ A new project chat can simply say:
 
 - `Start FPL-NEXT` — continue the first incomplete item in `ROADMAP.md`; **currently FPL-22E**.
 - `Start FPL-22E` — fresh actionable-Gameweek reassessment from current production outputs plus independent current-news checks.
+- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
 
 When receiving one of those commands:
 
@@ -21,6 +22,12 @@ When receiving one of those commands:
 3. Treat `data/model/ensemble_production_policy.json` as authoritative for production model governance.
 4. Do not repeat a completed phase; continue to the next incomplete prerequisite/package.
 5. Update this file and `ROADMAP.md` whenever a material phase is completed, rejected or replaced.
+
+## Project Oracle | Separate research track
+
+Planning recorded on 29 December 2026. The [GW18 review](docs/v2/baseline.md) identified affordability, fixture-specific availability and replay issues. The [seven research briefs](docs/v2/research.md) are ready to start. None has been completed. Synthesis and independent review come before any development decision.
+
+The proposed build window is 8 to 15 January 2027. Research can change the scope and calendar. V1 continues to provide live advice under the existing production policy. No model change, automated research, parallel run or release has been initiated by this plan.
 
 ## Strategic objective
 
@@ -219,6 +226,6 @@ Do not repeat these without new evidence or a materially different hypothesis:
 
 FPL-22E must reassess the actionable Gameweek from fresh production outputs and independent current-news/fixture checks. Do not inherit any earlier captain, vice, transfer, chip or lineup result merely because it appeared during engineering validation.
 
-After FPL-22E, later research is optional and evidence-driven, including prospective 2026/27 challenger evidence and bounded rival/mini-league exposure modelling.
+Oracle research can proceed independently of the recurring FPL-22E checks. Existing challenger and mini-league research should be assessed against the new briefs before duplicating earlier work.
 
 See `ROADMAP.md` for exact scope and acceptance gates.

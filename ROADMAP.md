@@ -6,8 +6,9 @@ This is the executable roadmap for fresh ChatGPT project chats. Pair it with `PR
 
 Use one of these commands:
 
-- `Start FPL-NEXT` — inspect GitHub and continue the first incomplete phase below. **As of 2026-09-17 this resolves to FPL-22E.**
+- `Start FPL-NEXT` — inspect GitHub and continue the first incomplete FPL phase. The active operational phase is FPL-22E.
 - `Start FPL-22E` — fresh actionable-Gameweek reassessment after the engineering phases are green.
+- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
 
 A requested phase must not bypass incomplete prerequisites. Always read `PROJECT_STATE.md`, re-check current GitHub/CI state, and update both handoff files after material progress.
 
@@ -225,6 +226,18 @@ Reassess the currently actionable Gameweek from scratch after the captain model 
 Do not inherit `Haaland` captain / `João Pedro` vice, `roll_or_hold`, or any previous live-week result simply because it appeared in an earlier validation build. Recompute from fresh inputs.
 
 ---
+
+## Project Oracle | FPL V2 research and proposed rebuild
+
+**Planning only, 29 December 2026.** [Handover and dates](docs/v2/README.md) · [GW18 evidence](docs/v2/baseline.md) · [Briefs](docs/v2/research.md) · [Task register](docs/v2/plan.json)
+
+1. **29 December 2026 to 3 January 2027.** R1 to R7 cover match prediction, player availability and returns, FPL scoring, optimisation, data, evaluation and AI-assisted news. Use `Start ORACLE-R1` to request a particular brief, substituting its ID.
+2. **4 to 7 January.** S1 synthesises evidence and revises the plan. S2 independently challenges it. Record the decision before development.
+3. **8 to 15 January.** Proposed build and historical validation window, subject to the review and separate instruction.
+4. **16 to 31 January.** Target independent forecasts for GW21 to GW23 while V1 remains live. Review final scores and transfers on 1 to 4 February.
+5. **GW24 onwards.** Consider release only if evidence and production governance support it. Otherwise extend testing, revise or stop.
+
+Research may replace the proposed methods, change the order, move dates or narrow the rebuild. These targets start no jobs. Keep this track separate from deadline operations.
 
 ## Later research backlog
 

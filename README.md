@@ -8,6 +8,7 @@ For ongoing ChatGPT project work, the repository itself is the handoff source of
 
 - [`PROJECT_STATE.md`](PROJECT_STATE.md) — current production/model state, completed safeguards and active PR/work.
 - [`ROADMAP.md`](ROADMAP.md) — executable next phases and acceptance gates.
+- `Start ORACLE-NEXT` opens the [FPL V2 research plan](docs/v2/README.md) and selects the next ready brief from the [task register](docs/v2/plan.json). The existing live gameweek process stays in place.
 
 A fresh project chat can simply say **`Start FPL-NEXT`** to continue the first incomplete roadmap item, or **`Start FPL-22A`**, **`Start FPL-22B`**, etc. to request a specific phase. The assistant should read both files from `main`, check live GitHub/CI state, satisfy prerequisites and update the handoff docs after material progress.
 
@@ -120,7 +121,7 @@ Phase 20 adds a strict 2026/27 launch gate and budget-legal initial-squad optimi
 
 Phase 21 adds live Gameweek operations and deadline reporting, with Phase 21.2 hardening deadline-specific refresh/recovery behaviour. See [`docs/phase21_gameweek_operations.md`](docs/phase21_gameweek_operations.md) and [`docs/phase21_2_operational_hardening.md`](docs/phase21_2_operational_hardening.md).
 
-The active post-launch engineering plan is maintained in [`ROADMAP.md`](ROADMAP.md), beginning with the FPL-22 captaincy-consistency and unified strategic-captain work.
+[`ROADMAP.md`](ROADMAP.md) separates ongoing gameweek reviews from the proposed January 2027 research and rebuild.
 
 `.github/workflows/backtest-fpl-model.yml` runs monthly and whenever the historical archive or model changes. It performs a gameweek-by-gameweek reconstruction using only prior information. Development candidate evidence remains separate from explicit production approval.
 
