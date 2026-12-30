@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:30:27+00:00",
+  "generated_at": "2026-12-30T06:36:03+00:00",
   "model_version": "player-sim-2.0",
   "control_model_version": "player-sim-2.0",
   "challenger_model_version": "player-sim-3.0-candidate",
@@ -48,15 +48,15 @@
   },
   "simulations_per_player_fixture": 600,
   "method": "Production uses player-sim-2.0 for mean and haul-probability forecasts. Production policy is holdout_rejected; challenger player-sim-3.0-candidate is shadow_only with mean weight 0.000 and 6+/10+/15+ weights 0.000/0.000/0.000. Qualitative and timestamped external context remain separately audited decision layers.",
-  "player_feature_rows": 691,
+  "player_feature_rows": 692,
   "team_feature_rows": 20,
   "raw_fixture_history_rows": 11327,
   "completed_fixture_history_rows": 11327,
-  "fixture_projection_rows": 4146,
-  "player_horizon_rows": 691,
+  "fixture_projection_rows": 4152,
+  "player_horizon_rows": 692,
   "scouting_observation_rows": 0,
   "external_context_signal_rows": 64424,
-  "active_external_context_signal_rows": 2448,
+  "active_external_context_signal_rows": 1912,
   "decision_support_status": "ready",
   "initial_squad_status": "not_applicable_after_gameweek_1",
   "launch_validation_status": null,
@@ -76,7 +76,7 @@
       "web_name": "B.Fernandes",
       "team_name": "Man Utd",
       "position": "Midfielder",
-      "price": 11.7,
+      "price": 11.8,
       "expected_points_next_1": 5.383
     },
     {
@@ -84,7 +84,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.8,
+      "price": 5.9,
       "expected_points_next_1": 5.305
     },
     {
@@ -100,7 +100,7 @@
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
       "position": "Forward",
-      "price": 6.5,
+      "price": 6.6,
       "expected_points_next_1": 5.157
     },
     {
@@ -132,7 +132,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.1,
+      "price": 8.0,
       "expected_points_next_1": 4.803
     },
     {
@@ -204,7 +204,7 @@
       "web_name": "Tzolakis",
       "team_name": "Hull City",
       "position": "Goalkeeper",
-      "price": 4.7,
+      "price": 4.8,
       "expected_points_next_1": 4.433
     },
     {
@@ -238,7 +238,7 @@
       "web_name": "B.Fernandes",
       "team_name": "Man Utd",
       "position": "Midfielder",
-      "price": 11.7,
+      "price": 11.8,
       "expected_points_next_3": 17.055
     },
     {
@@ -246,7 +246,7 @@
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
       "position": "Forward",
-      "price": 6.5,
+      "price": 6.6,
       "expected_points_next_3": 14.693
     },
     {
@@ -294,7 +294,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.8,
+      "price": 5.9,
       "expected_points_next_3": 14.125
     },
     {
@@ -310,7 +310,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.1,
+      "price": 8.0,
       "expected_points_next_3": 13.923
     },
     {
@@ -318,7 +318,7 @@
       "web_name": "Barry",
       "team_name": "Everton",
       "position": "Forward",
-      "price": 5.7,
+      "price": 5.6,
       "expected_points_next_3": 13.663
     },
     {
@@ -416,7 +416,7 @@
       "web_name": "B.Fernandes",
       "team_name": "Man Utd",
       "position": "Midfielder",
-      "price": 11.7,
+      "price": 11.8,
       "component_expected_points_next_1": 4.623
     },
     {
@@ -424,7 +424,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.8,
+      "price": 5.9,
       "component_expected_points_next_1": 4.51
     },
     {
@@ -432,7 +432,7 @@
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
       "position": "Forward",
-      "price": 6.5,
+      "price": 6.6,
       "component_expected_points_next_1": 4.463
     },
     {
@@ -440,7 +440,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.1,
+      "price": 8.0,
       "component_expected_points_next_1": 4.308
     },
     {
@@ -528,7 +528,7 @@
       "web_name": "\u00d8degaard",
       "team_name": "Arsenal",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.9,
       "component_expected_points_next_1": 3.642
     },
     {
@@ -536,7 +536,7 @@
       "web_name": "Barry",
       "team_name": "Everton",
       "position": "Forward",
-      "price": 5.7,
+      "price": 5.6,
       "component_expected_points_next_1": 3.622
     },
     {
@@ -562,7 +562,7 @@
       "web_name": "B.Fernandes",
       "team_name": "Man Utd",
       "position": "Midfielder",
-      "price": 11.7,
+      "price": 11.8,
       "component_expected_points_next_3": 14.535
     },
     {
@@ -586,7 +586,7 @@
       "web_name": "Wirtz",
       "team_name": "Liverpool",
       "position": "Midfielder",
-      "price": 8.1,
+      "price": 8.0,
       "component_expected_points_next_3": 12.755
     },
     {
@@ -594,7 +594,7 @@
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
       "position": "Forward",
-      "price": 6.5,
+      "price": 6.6,
       "component_expected_points_next_3": 12.743
     },
     {
@@ -626,7 +626,7 @@
       "web_name": "De Cuyper",
       "team_name": "Brighton",
       "position": "Defender",
-      "price": 5.8,
+      "price": 5.9,
       "component_expected_points_next_3": 12.422
     },
     {
@@ -666,7 +666,7 @@
       "web_name": "Barry",
       "team_name": "Everton",
       "position": "Forward",
-      "price": 5.7,
+      "price": 5.6,
       "component_expected_points_next_3": 11.097
     },
     {
@@ -698,7 +698,7 @@
       "web_name": "\u00d8degaard",
       "team_name": "Arsenal",
       "position": "Midfielder",
-      "price": 6.8,
+      "price": 6.9,
       "component_expected_points_next_3": 10.578
     },
     {
