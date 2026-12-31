@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-31T07:30:42+00:00",
+  "generated_at": "2026-12-31T19:55:51+00:00",
   "evaluation_version": "external-context-evaluation-1.0",
-  "evaluated_signals": 61976,
+  "evaluated_signals": 63872,
   "skipped_at_or_after_kickoff": 0,
-  "skipped_unfinalised": 2832,
+  "skipped_unfinalised": 936,
   "by_source_and_type": [
     {
       "source_id": "odds_api_market",
       "signal_type": "clean_sheet_probability",
       "metric": "brier_score",
-      "evaluated_signals": 15494,
-      "score": 0.192189
+      "evaluated_signals": 15968,
+      "score": 0.191869
     },
     {
       "source_id": "odds_api_market",
       "signal_type": "match_win_probability",
       "metric": "brier_score",
-      "evaluated_signals": 15494,
-      "score": 0.207439
+      "evaluated_signals": 15968,
+      "score": 0.20564
     },
     {
       "source_id": "odds_api_market",
       "signal_type": "team_expected_goals",
       "metric": "brier_score",
-      "evaluated_signals": 15494,
-      "score": 1.396865
+      "evaluated_signals": 15968,
+      "score": 1.411626
     },
     {
       "source_id": "odds_api_market",
       "signal_type": "team_score_probability",
       "metric": "brier_score",
-      "evaluated_signals": 15494,
-      "score": 0.192189
+      "evaluated_signals": 15968,
+      "score": 0.191869
     }
   ],
   "principle": "Only signals timestamped before kickoff are scored, and production evaluation waits for finished=true and data_checked=true.",
