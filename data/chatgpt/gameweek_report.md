@@ -1,9 +1,9 @@
 # FPL Gameweek 19 Deadline Report
 
 Status: ready
-Generated: 2026-12-31T06:29:30+00:00
+Generated: 2026-12-31T07:28:59+00:00
 UK deadline: 2027-01-01T18:30:00+00:00
-Hours remaining: 36.008
+Hours remaining: 35.017
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.946 xPts)
-- Gabriel (Arsenal, 5.523 xPts)
+- Verbruggen (Brighton, 3.872 xPts)
+- Gabriel (Arsenal, 5.747 xPts)
 - De Cuyper (Brighton, 5.305 xPts)
-- Guéhi (Man City, 3.946 xPts)
-- Wirtz (Liverpool, 5.134 xPts)
-- Gibbs-White (Nott'm Forest, 5.134 xPts)
-- Haaland (Man City, 6.405 xPts)
-- Calvert-Lewin (Leeds, 5.064 xPts)
-- Barnes (Newcastle, 4.716 xPts)
-- Groß (Brighton, 4.694 xPts)
-- Tavernier (Bournemouth, 4.179 xPts)
+- Guéhi (Man City, 3.966 xPts)
+- Wirtz (Liverpool, 5.323 xPts)
+- Gibbs-White (Nott'm Forest, 5.084 xPts)
+- Haaland (Man City, 6.488 xPts)
+- Calvert-Lewin (Leeds, 5.039 xPts)
+- Barnes (Newcastle, 4.686 xPts)
+- Groß (Brighton, 4.662 xPts)
+- Tavernier (Bournemouth, 4.252 xPts)
 
-Captain: Haaland (6.405 mean xPts; strategic score 7.5901)
-Vice-captain: Wirtz (5.134 mean xPts; strategic score 5.8893)
+Captain: Haaland (6.488 mean xPts; strategic score 7.6802)
+Vice-captain: Wirtz (5.323 mean xPts; strategic score 6.1012)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (4.143 xPts)
-2. Thomas (2.721 xPts)
-3. Mfuni (2.65 xPts)
-4. Petrović (3.002 xPts)
+1. Barry (4.098 xPts)
+2. Thomas (2.565 xPts)
+3. Mfuni (2.496 xPts)
+4. Petrović (2.992 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,8 +46,7 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Starting XI changed
-- Transfer recommendation changed
+- No material changes
 
 ## Warnings
 
