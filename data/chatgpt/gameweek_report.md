@@ -1,43 +1,43 @@
 # FPL Gameweek 19 Deadline Report
 
 Status: ready
-Generated: 2026-12-30T19:56:54+00:00
+Generated: 2026-12-31T06:29:30+00:00
 UK deadline: 2027-01-01T18:30:00+00:00
-Hours remaining: 46.552
+Hours remaining: 36.008
 Advice level: provisional
 Firm advice allowed: False
 
 ## Recommended action
 
-Transfers: Roll or hold the transfer
+Transfers: Hill to De Cuyper
 Recommendation source: registered_team
 Hit cost: 0 points
 Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 3.954 xPts)
-- Gabriel (Arsenal, 5.715 xPts)
-- Hill (Bournemouth, 4.771 xPts)
-- Guéhi (Man City, 3.967 xPts)
-- Wirtz (Liverpool, 5.3 xPts)
-- Gibbs-White (Nott'm Forest, 5.047 xPts)
-- Haaland (Man City, 6.493 xPts)
-- Calvert-Lewin (Leeds, 5.018 xPts)
-- Groß (Brighton, 4.736 xPts)
-- Barnes (Newcastle, 4.71 xPts)
-- Tavernier (Bournemouth, 4.262 xPts)
+- Verbruggen (Brighton, 3.946 xPts)
+- Gabriel (Arsenal, 5.523 xPts)
+- De Cuyper (Brighton, 5.305 xPts)
+- Guéhi (Man City, 3.946 xPts)
+- Wirtz (Liverpool, 5.134 xPts)
+- Gibbs-White (Nott'm Forest, 5.134 xPts)
+- Haaland (Man City, 6.405 xPts)
+- Calvert-Lewin (Leeds, 5.064 xPts)
+- Barnes (Newcastle, 4.716 xPts)
+- Groß (Brighton, 4.694 xPts)
+- Tavernier (Bournemouth, 4.179 xPts)
 
-Captain: Haaland (6.493 mean xPts; strategic score 7.6856)
-Vice-captain: Wirtz (5.3 mean xPts; strategic score 6.0642)
+Captain: Haaland (6.405 mean xPts; strategic score 7.5901)
+Vice-captain: Wirtz (5.134 mean xPts; strategic score 5.8893)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
-1. Barry (4.078 xPts)
-2. Thomas (2.561 xPts)
-3. Mfuni (2.487 xPts)
-4. Petrović (3.042 xPts)
+1. Barry (4.143 xPts)
+2. Thomas (2.721 xPts)
+3. Mfuni (2.65 xPts)
+4. Petrović (3.002 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -47,11 +47,12 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 ## Changes since previous report
 
 - Starting XI changed
+- Transfer recommendation changed
 
 ## Warnings
 
 - [LOW] API-Football is unavailable under the current plan; recommendations use the remaining sources.
-- [LOW] 62512 external-context signals have expired and are excluded.
+- [LOW] 63872 external-context signals have expired and are excluded.
 
 ## Manual late-news check
 
