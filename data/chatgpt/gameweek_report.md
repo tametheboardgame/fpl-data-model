@@ -1,9 +1,9 @@
 # FPL Gameweek 20 Deadline Report
 
 Status: ready
-Generated: 2027-01-01T19:56:03+00:00
+Generated: 2027-01-01T20:34:00+00:00
 UK deadline: 2027-01-05T18:00:00+00:00
-Hours remaining: 94.066
+Hours remaining: 93.433
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.088 xPts)
-- Gabriel (Arsenal, 4.535 xPts)
-- Guéhi (Man City, 3.809 xPts)
-- Thomas (Coventry City, 3.802 xPts)
-- Barnes (Newcastle, 5.306 xPts)
-- Gibbs-White (Nott'm Forest, 5.186 xPts)
-- Haaland (Man City, 5.44 xPts)
-- Groß (Brighton, 4.894 xPts)
-- Calvert-Lewin (Leeds, 4.843 xPts)
-- Wirtz (Liverpool, 4.824 xPts)
+- Verbruggen (Brighton, 4.152 xPts)
+- Gabriel (Arsenal, 4.656 xPts)
+- Guéhi (Man City, 3.852 xPts)
+- Thomas (Coventry City, 3.746 xPts)
+- Barnes (Newcastle, 5.385 xPts)
+- Gibbs-White (Nott'm Forest, 5.252 xPts)
+- Haaland (Man City, 5.468 xPts)
+- Groß (Brighton, 4.934 xPts)
+- Wirtz (Liverpool, 4.878 xPts)
+- Calvert-Lewin (Leeds, 4.788 xPts)
 - Szoboszlai (Liverpool, 4.698 xPts)
 
-Captain: Haaland (5.44 mean xPts; strategic score 6.5436)
-Vice-captain: Gibbs-White (5.186 mean xPts; strategic score 5.8497)
+Captain: Haaland (5.468 mean xPts; strategic score 6.5744)
+Vice-captain: Barnes (5.385 mean xPts; strategic score 5.9312)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
 1. Silva (3.858 xPts)
-2. Barry (3.775 xPts)
-3. Mfuni (3.691 xPts)
-4. Petrović (2.549 xPts)
+2. Barry (3.755 xPts)
+3. Mfuni (3.635 xPts)
+4. Petrović (2.525 xPts)
 
 ## Blank/Double Gameweek monitor
 
@@ -46,18 +46,8 @@ Captaincy note: strategic utility selects who is doubled; strategic bonuses are 
 
 ## Changes since previous report
 
-- Target Gameweek changed
-- Deadline changed
 - Starting XI changed
-- Bench order changed
 - Vice-captain changed
-- Transfer recommendation changed
-- Chip recommendation changed
-- Fixture information changed
-- Data-quality warning state changed
-- Deadline advice stage changed
-- Firm-advice safety gate changed
-- Starting XI correlation exposure changed
 
 ## Warnings
 
