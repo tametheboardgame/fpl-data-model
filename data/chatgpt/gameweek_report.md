@@ -1,9 +1,9 @@
 # FPL Gameweek 20 Deadline Report
 
 Status: ready
-Generated: 2027-01-02T06:27:46+00:00
+Generated: 2027-01-02T07:16:10+00:00
 UK deadline: 2027-01-05T18:00:00+00:00
-Hours remaining: 83.537
+Hours remaining: 82.731
 Advice level: provisional
 Firm advice allowed: False
 
@@ -16,28 +16,28 @@ Chip: Hold
 
 ## Starting XI
 
-- Verbruggen (Brighton, 4.096 xPts)
-- Gabriel (Arsenal, 4.554 xPts)
-- Thomas (Coventry City, 3.796 xPts)
-- Guéhi (Man City, 3.785 xPts)
-- Barnes (Newcastle, 5.318 xPts)
-- Gibbs-White (Nott'm Forest, 5.196 xPts)
-- Haaland (Man City, 5.403 xPts)
-- Groß (Brighton, 4.903 xPts)
-- Calvert-Lewin (Leeds, 4.862 xPts)
-- Wirtz (Liverpool, 4.831 xPts)
+- Verbruggen (Brighton, 4.151 xPts)
+- Gabriel (Arsenal, 4.656 xPts)
+- Guéhi (Man City, 3.817 xPts)
+- Thomas (Coventry City, 3.743 xPts)
+- Barnes (Newcastle, 5.376 xPts)
+- Gibbs-White (Nott'm Forest, 5.247 xPts)
+- Haaland (Man City, 5.425 xPts)
+- Groß (Brighton, 4.936 xPts)
+- Wirtz (Liverpool, 4.888 xPts)
+- Calvert-Lewin (Leeds, 4.822 xPts)
 - Szoboszlai (Liverpool, 4.698 xPts)
 
-Captain: Haaland (5.403 mean xPts; strategic score 6.5028)
-Vice-captain: Gibbs-White (5.196 mean xPts; strategic score 5.8607)
+Captain: Haaland (5.425 mean xPts; strategic score 6.5271)
+Vice-captain: Barnes (5.376 mean xPts; strategic score 5.9214)
 Captaincy note: strategic utility selects who is doubled; strategic bonuses are not added to displayed xPts.
 
 ## Bench order
 
 1. Silva (3.858 xPts)
-2. Barry (3.772 xPts)
-3. Mfuni (3.686 xPts)
-4. Petrović (2.543 xPts)
+2. Barry (3.719 xPts)
+3. Mfuni (3.631 xPts)
+4. Petrović (2.523 xPts)
 
 ## Blank/Double Gameweek monitor
 
